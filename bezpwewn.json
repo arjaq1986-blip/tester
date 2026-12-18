@@ -1,0 +1,352 @@
+[
+    {
+      "id": 601,
+      "pytanie": "Gdzie mieści się główna siedziba Urzędu Dzielnicy Żoliborz m.st. Warszawy, w której wykonywane są zadania na tym stanowisku?",
+      "opcje": {
+        "A": "ul. Słowackiego 6/8",
+        "B": "Pl. Bankowy 3/5",
+        "C": "ul. Marymoncka 1"
+      },
+      "poprawna": "A"
+    },
+    {
+      "id": 602,
+      "pytanie": "Kto sprawuje funkcję Burmistrza Dzielnicy Żoliborz m.st. Warszawy?",
+      "opcje": {
+        "A": "Renata Kozłowska",
+        "B": "Grzegorz Pietruczuk",
+        "C": "Krzysztof Strzałkowski"
+      },
+      "poprawna": "A"
+    },
+    {
+      "id": 603,
+      "pytanie": "Czy Dzielnica Żoliborz posiada odrębną od m.st. Warszawy osobowość prawną?",
+      "opcje": {
+        "A": "Tak, każda dzielnica jest odrębną jednostką samorządu terytorialnego",
+        "B": "Nie, Dzielnica Żoliborz jest jednostką pomocniczą m.st. Warszawy i osobowość prawną posiada wyłącznie m.st. Warszawa",
+        "C": "Tak, ale tylko w zakresie gospodarki finansowej i zarządzania mieniem"
+      },
+      "poprawna": "B"
+    },
+    {
+      "id": 604,
+      "pytanie": "Zgodnie z ustawą o zarządzaniu kryzysowym, kto jest organem właściwym w sprawach zarządzania kryzysowego na terenie miasta stołecznego Warszawy?",
+      "opcje": {
+        "A": "Prezydent m.st. Warszawy",
+        "B": "Wojewoda Mazowiecki",
+        "C": "Burmistrz Dzielnicy Żoliborz"
+      },
+      "poprawna": "A"
+    },
+    {
+      "id": 605,
+      "pytanie": "Zgodnie z ustawą o stanie klęski żywiołowej, kto i na jaki maksymalny okres może wprowadzić stan klęski żywiołowej na obszarze części województwa mazowieckiego?",
+      "opcje": {
+        "A": "Wojewoda Mazowiecki na czas nie dłuższy niż 14 dni",
+        "B": "Rada Ministrów w drodze rozporządzenia na czas określony, nie dłuższy niż 30 dni",
+        "C": "Prezydent m.st. Warszawy w drodze zarządzenia na czas nieokreślony"
+      },
+      "poprawna": "B"
+    },
+    {
+      "id": 606,
+      "pytanie": "Jak często, zgodnie z przepisami o ochronie przeciwpożarowej, należy dokonywać aktualizacji Instrukcji Bezpieczeństwa Pożarowego (IBP) dla budynku urzędu?",
+      "opcje": {
+        "A": "Co najmniej raz na rok",
+        "B": "Co najmniej raz na 2 lata, a także po zmianach sposobu użytkowania obiektu",
+        "C": "Co najmniej raz na 5 lat"
+      },
+      "poprawna": "B"
+    },
+    {
+      "id": 607,
+      "pytanie": "Jak często w obiekcie biurowym Urzędu ze stałą obsadą powyżej 50 osób należy przeprowadzać praktyczny sprawdzian organizacji i warunków ewakuacji (ćwiczenia ewakuacyjne)?",
+      "opcje": {
+        "A": "Co najmniej raz w roku",
+        "B": "Co najmniej raz na 2 lata",
+        "C": "Raz na 3 lata"
+      },
+      "poprawna": "B"
+    },
+    {
+      "id": 608,
+      "pytanie": "Do jakiej maksymalnej odległości z dowolnego miejsca w budynku przeznaczonego na pobyt ludzi nie powinna odległość do najbliższej gaśnicy przenośnej przekraczać?",
+      "opcje": {
+        "A": "15 metrów",
+        "B": "30 metrów",
+        "C": "50 metrów"
+      },
+      "poprawna": "B"
+    },
+    {
+      "id": 609,
+      "pytanie": "Okresowa kontrola stanu technicznego instalacji elektrycznej i odgromowej w budynku urzędu (zgodnie z Prawem Budowlanym) powinna być przeprowadzana co najmniej:",
+      "opcje": {
+        "A": "Raz w roku",
+        "B": "Raz na 2 lata",
+        "C": "Raz na 5 lat"
+      },
+      "poprawna": "C"
+    },
+    {
+      "id": 610,
+      "pytanie": "Zgodnie z Kodeksem postępowania administracyjnego (KPA), jaki jest podstawowy termin załatwienia sprawy wymagającej postępowania wyjaśniającego?",
+      "opcje": {
+        "A": "Nie później niż w ciągu 14 dni",
+        "B": "Nie później niż w ciągu miesiąca, a sprawy szczególnie skomplikowanej – nie później niż w ciągu dwóch miesięcy",
+        "C": "Zawsze 30 dni od daty wpływu wniosku"
+      },
+      "poprawna": "B"
+    },
+    {
+      "id": 611,
+      "pytanie": "W jakim terminie służy stronie prawo do wniesienia odwołania od decyzji administracyjnej wydanej w pierwszej instancji, licząc od dnia jej doręczenia?",
+      "opcje": {
+        "A": "7 dni",
+        "B": "14 dni",
+        "C": "30 dni"
+      },
+      "poprawna": "B"
+    },
+    {
+      "id": 612,
+      "pytanie": "Co w żargonie technicznym i procedurach budynkowych oznacza skrót SZR w kontekście zasilania elektroenergetycznego obiektu Urzędu?",
+      "opcje": {
+        "A": "Samoczynne Załączenie Rezerwy (system automatycznego przełączania zasilania na agregat/drugie łącze)",
+        "B": "System Zabezpieczeń Radiowych",
+        "C": "Stacja Zasilania Awaryjnego Ratusza"
+      },
+      "poprawna": "A"
+    },
+    {
+      "id": 613,
+      "pytanie": "Zgodnie z opisem warunków pracy w ogłoszeniu, drzwi na korytarz na I piętrze budynku przy ul. Słowackiego 6/8 posiadają dostęp elektroniczny. Jaki system odpowiada za ich autoryzację?",
+      "opcje": {
+        "A": "System Kontroli Dostępności / Dostępu (SKD)",
+        "B": "System Telemetrii Pożarowej (STP)",
+        "C": "System Sygnalizacji Włamania i Napadu (SSWiN)"
+      },
+      "poprawna": "A"
+    },
+    {
+      "id": 614,
+      "pytanie": "W procedurach bezpieczeństwa wewnętrznego, zjawisko 'Blackoutu' oznacza:",
+      "opcje": {
+        "A": "Atak hakerski na stronę internetową Urzędu",
+        "B": "Wielkoskalową, długotrwałą awarię zasilania elektroenergetycznego",
+        "C": "Wyciek danych osobowych do sieci publicznej"
+      },
+      "poprawna": "B"
+    },
+    {
+      "id": 615,
+      "pytanie": "Czy kwalifikowany pracownik ochrony fizycznej świadczący usługi na rzecz Urzędu ma prawo do ujęcia osoby stwarzającej bezpośrednie zagrożenie dla życia lub mienia?",
+      "opcje": {
+        "A": "Tak, w granicach chronionego obiektu i ma obowiązek niezwłocznego przekazania jej Policji",
+        "B": "Nie, prawo ujęcia posiada wyłącznie Policja i Straż Miejska",
+        "C": "Tak, pod warunkiem uzyskania pisemnej zgody Burmistrza Dzielnicy"
+      },
+      "poprawna": "A"
+    },
+    {
+      "id": 616,
+      "pytanie": "Kto powołuje Zespół Zarządzania Kryzysowego na poziomie miasta stołecznego Warszawy?",
+      "opcje": {
+        "A": "Prezydent m.st. Warszawy",
+        "B": "Rada m.st. Warszawy",
+        "C": "Minister właściwy do spraw wewnętrznych"
+      },
+      "poprawna": "A"
+    },
+    {
+      "id": 617,
+      "pytanie": "Ewakuacja I stopnia w ramach działań ochrony ludności i obrony cywilnej polega na:",
+      "opcje": {
+        "A": "Niezwłocznym przemieszczeniu ludności z rejonu przyległego do obiektu/strefy bezpośredniego zagrożenia natychmiast po jego wystąpieniu (np. pożar, awaria gazowa)",
+        "B": "Planowej ewakuacji ludności na przypadek wystąpienia wojny",
+        "C": "Ewakuacji mienia i archiwaliów urzędu poza granice województwa"
+      },
+      "poprawna": "A"
+    },
+    {
+      "id": 618,
+      "pytanie": "Co określa System Zarządzania Bezpieczeństwem Informacji (SZBI) wdrażany w urzędzie w myśl przepisów o KRI?",
+      "opcje": {
+        "A": "Komplet procedur, instrukcji i środków organizacyjno-technicznych zapewniających poufność, integralność i dostępność informacji",
+        "B": "Harmonogram urlopów pracowników pionu IT",
+        "C": "Regulamin wynagradzania i nagród jubileuszowych"
+      },
+      "poprawna": "A"
+    },
+    {
+      "id": 619,
+      "pytanie": "Nadzór nad wykonywaniem umów zewnętrznych na ochronę fizyczną i monitoring obiektu polega na:",
+      "opcje": {
+        "A": "Bieżącej weryfikacji należytego wykonania usługi, obsady posterunków, uprawnień pracowników oraz zgodności z umową i SIWZ",
+        "B": "Samodzielnym pełnieniu dyżurów nocnych na portierni",
+        "C": "Corocznym zatwierdzaniu taryf energetycznych dostawcy prądu"
+      },
+      "poprawna": "A"
+    },
+    {
+      "id": 620,
+      "pytanie": "Zgodnie z KPA, jeżeli strona w postępowaniu administracyjnym nie wniesie odwołania w terminie 14 dni od doręczenia decyzji, decyzja staje się:",
+      "opcje": {
+        "A": "Ostateczna i prawomocna",
+        "B": "Nieważna z mocy prawa",
+        "C": "Wstrzymana do ponownego rozpatrzenia"
+      },
+      "poprawna": "A"
+    },
+    {
+      "id": 621,
+      "pytanie": "Znaki bezpieczeństwa określające drogi ewakuacyjne i wyjścia ewakuacyjne zgodne z normami PN-EN ISO 7010 posiadają kolorystykę:",
+      "opcje": {
+        "A": "Czerwoną z białym piktogramem",
+        "B": "Zieloną z białym piktogramem",
+        "C": "Żółtą z czarnym piktogramem"
+      },
+      "poprawna": "B"
+    },
+    {
+      "id": 622,
+      "pytanie": "Na kogo ustawa o ochronie przeciwpożarowej nakłada bezpośrednią odpowiedzialność za realizację obowiązków z zakresu ochrony ppoż. w budynku?",
+      "opcje": {
+        "A": "Na właściciela, zarządcę lub użytkownika budynku, strefy pożarowej lub terenu",
+        "B": "Wyłącznie na Komendanta Miejskiego Państwowej Straży Pożarnej",
+        "C": "Na firmę dostarczającą gaśnice"
+      },
+      "poprawna": "A"
+    },
+    {
+      "id": 623,
+      "pytanie": "Czy w stanie klęski żywiołowej organ kierujący działaniami (np. wójt/burmistrz/prezydent) może nakazać ewakuację z określonych miejsc i obiektów?",
+      "opcje": {
+        "A": "Tak, nakaz ewakuacji jest jednym z dopuszczalnych prawem ograniczeń wolności i praw człowieka w tym stanie",
+        "B": "Nie, ewakuacja ma zawsze charakter wyłącznie dobrowolny",
+        "C": "Tak, ale wyłącznie za pisemną zgodą Prokuratora Rejonowego"
+      },
+      "poprawna": "A"
+    },
+    {
+      "id": 624,
+      "pytanie": "Zasada 'wiedzy koniecznej' (Need-to-Know) w bezpieczeństwie wewnętrznym urzędu oznacza, że:",
+      "opcje": {
+        "A": "Pracownik otrzymuje dostęp wyłącznie do tych informacji i pomieszczeń, które są mu niezbędne do wykonywania obowiązków służbowych",
+        "B": "Każdy urzędnik ma dostęp do wszystkich akt w Wydziale",
+        "C": "Informacje niejawne są publicznie udostępniane w Biuletynie Informacji Publicznej"
+      },
+      "poprawna": "A"
+    },
+    {
+      "id": 625,
+      "pytanie": "W przypadku ujawnienia w kancelarii Urzędu przesyłki listowej nieznanego pochodzenia, z której wysypuje się biały proszek, pierwszorzędnym działaniem jest:",
+      "opcje": {
+        "A": "Nie otwierać, nie potrząsać, pozostawić w miejscu znalezienia, odizolować pomieszczenie, wyłączyć wentylację i powiadomić Policję oraz Straż Pożarną",
+        "B": "Odmieść proszek do kosza i wyrzucić kopertę",
+        "C": "Zanieść przesyłkę bezpośrednio do gabinetu Burmistrza"
+      },
+      "poprawna": "A"
+    },
+    {
+      "id": 626,
+      "pytanie": "Zgodnie z ustawą o pracownikach samorządowych, jeżeli polecenie przełożonego w ocenie urzędnika jest niezgodne z prawem, pracownik powinien:",
+      "opcje": {
+        "A": "Poinformować przełożonego na pismem o zastrzeżeniach; w przypadku pisemnego potwierdzenia polecenia ma obowiązek je wykonać (chyba że prowadziłoby do przestępstwa)",
+        "B": "Brak reakcji i porzucenie pracy",
+        "C": "Wykończyć polecenie bez słowa sprzeciwu"
+      },
+      "poprawna": "A"
+    },
+    {
+      "id": 627,
+      "pytanie": "Kto dokonuje wyboru Zarządu Dzielnicy Żoliborz (w tym Burmistrza)?",
+      "opcje": {
+        "A": "Rada Dzielnicy Żoliborz w drodze uchwały",
+        "B": "Mieszkańcy Żoliborza w wyborach bezpośrednich",
+        "C": "Wojewoda Mazowiecki"
+      },
+      "poprawna": "A"
+    },
+    {
+      "id": 628,
+      "pytanie": "Jaki sygnał akustyczny emitowany przez syreny alarmowe oznacza ogłoszenie alarmu dla ludności?",
+      "opcje": {
+        "A": "Sygnał modulowany trwający 3 minuty",
+        "B": "Sygnał ciągły trwający 3 minuty",
+        "C": "Krótkie sygnały przerywane trwające 1 minutę"
+      },
+      "poprawna": "A"
+    },
+    {
+      "id": 629,
+      "pytanie": "Jaki sygnał akustyczny emitowany przez syreny oznacza odwołanie alarmu?",
+      "opcje": {
+        "A": "Sygnał ciągły trwający 3 minuty",
+        "B": "Sygnał modulowany trwający 5 minut",
+        "C": "Trzykrotny sygnał syreny pojazdu uprzywilejowanego"
+      },
+      "poprawna": "A"
+    },
+    {
+      "id": 630,
+      "pytanie": "Co to jest system monitoringu pożarowego (telemonitoring PPOŻ) w obiekcie urzędu?",
+      "opcje": {
+        "A": "System automatycznego przekazywania meldunku o pożarze z centrali w budynku bezpośrednio do Stanowiska Kierowania Komendanta Miejskiego PSP",
+        "B": "Kamera zainstalowana na dachu budynku skierowana na parking",
+        "C": "Aplikacja na telefonie komórkowym komendanta straży"
+      },
+      "poprawna": "A"
+    },
+    {
+      "id": 631,
+      "pytanie": "Zgodnie z przepisami BHP, objętość pomieszczenia pracy na każdego z pracowników jednocześnie w nim przebywających powinna wynosić co najmniej:",
+      "opcje": {
+        "A": "13 m3 wolnej objętości pomieszczenia",
+        "B": "5 m3 wolnej objętości pomieszczenia",
+        "C": "25 m3 wolnej objętości pomieszczenia"
+      },
+      "poprawna": "A"
+    },
+    {
+      "id": 632,
+      "pytanie": "Zgodnie z KPA, ponaglenie na bezczynność lub przewlekłość postępowania organu wnosi się do:",
+      "opcje": {
+        "A": "Organu wyższego stopnia za pośrednictwem organu prowadzącego postępowanie",
+        "B": "Sądu Rejonowego",
+        "C": "Prokuratury Okręgowej"
+      },
+      "poprawna": "A"
+    },
+    {
+      "id": 633,
+      "pytanie": "Jaka jest rola agregatu prądotwórczego w systemie bezpieczeństwa energetycznego budynku na Słowackiego 6/8?",
+      "opcje": {
+        "A": "Zapewnienie zasilania rezerwowego dla kluczowych obwodów i systemów bezpieczeństwa w przypadku zaniku zasilania z sieci miejskiej",
+        "B": "Służy do ładowania samochodów służbowych",
+        "C": "Obniżanie rachunków za energię w godzinach szczytu"
+      },
+      "poprawna": "A"
+    },
+    {
+      "id": 634,
+      "pytanie": "Pojęcie 'strefy pożarowej' w budynku oznacza:",
+      "opcje": {
+        "A": "Przestrzeń wydzieloną elementami oddzielenia przeciwpożarowego (ściany, strop, drzwi PPOŻ) o określonej klasie odporności ogniowej",
+        "B": "Mjsce wyznaczone do palenia tytoniu przed budynkiem",
+        "C": "Pomieszczenie, w którym przechowywane są gaśnice"
+      },
+      "poprawna": "A"
+    },
+    {
+      "id": 635,
+      "pytanie": "Uchwały Rady Dzielnicy Żoliborz m.st. Warszawy zapadają co do zasady:",
+      "opcje": {
+        "A": "Zwykłą większością głosów w obecności co najmniej połowy ustawowego składu rady, w głosowaniu jawnym",
+        "B": "Bezwzględną większością głosów niezależnie od kworum",
+        "C": "Jednogłośnie w głosowaniu tajnym"
+      },
+      "poprawna": "A"
+    }
+  ]

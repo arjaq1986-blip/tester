@@ -1,0 +1,452 @@
+[
+    {
+        "id": 1,
+        "pytanie": "Który organ jest ustawowym organem wykonawczym w Mieście Stołecznym Warszawa?",
+        "opcje": {
+            "A": "Rada m.st. Warszawy",
+            "B": "Prezydent m.st. Warszawy",
+            "C": "Zarząd Województwa Mazowieckiego"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 2,
+        "pytanie": "Jaki status prawno-organizacyjny posiada Dzielnica Mokotów m.st. Warszawy?",
+        "opcje": {
+            "A": "Jest samodzielną gminą wpisaną do rejestru powiatów",
+            "B": "Jest jednostką pomocniczą Miasta Stołecznego Warszawy",
+            "C": "Jest odrębną osobą prawną z własnym majątkiem i budżetem"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 3,
+        "pytanie": "Kto stoi na czele Zarządu Dzielnicy Mokotów m.st. Warszawy jako Burmistrz Dzielnicy?",
+        "opcje": {
+            "A": "Rafał Miastowski",
+            "B": "Rafał Trzaskowski",
+            "C": "Tomasz Kucharski"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 4,
+        "pytanie": "Gdzie znajduje się główna siedziba Urzędu Dzielnicy Mokotów m.st. Warszawy?",
+        "opcje": {
+            "A": "przy ul. Rakowieckiej 25/27",
+            "B": "przy pl. Bankowym 3/5",
+            "C": "przy ul. Klimczaka 2"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 5,
+        "pytanie": "W jaki sposób wybierany jest Burmistrz Dzielnicy Mokotów?",
+        "opcje": {
+            "A": "W wyborach powszechnych przez mieszkańców Dzielnicy Mokotów",
+            "B": "Przez Radę Dzielnicy Mokotów w głosowaniu tajnym",
+            "C": "W drodze bezpośredniej nominacji przez Wojewodę Mazowieckiego"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 6,
+        "pytanie": "Ile dzielnic wchodzi w skład Miasta Stołecznego Warszawy?",
+        "opcje": {
+            "A": "15",
+            "B": "18",
+            "C": "20"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 7,
+        "pytanie": "Kto jest bezpośrednim pracodawcą dla pracowników zatrudnionych w Urzędzie Dzielnicy Mokotów?",
+        "opcje": {
+            "A": "Urząd Miasta Stołecznego Warszawy",
+            "B": "Urząd Dzielnicy Mokotów jako niezależna jednostka budżetowa",
+            "C": "Ministerstwo Spraw Wewnętrznych i Administracji"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 8,
+        "pytanie": "Który organ stanowi i kontroluje na obszarze Dzielnicy Mokotów w zakresie określonym statusem dzielnicy?",
+        "opcje": {
+            "A": "Sejmik Województwa Mazowieckiego",
+            "B": "Rada Dzielnicy Mokotów",
+            "C": "Zarząd Dzielnicy Mokotów"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 9,
+        "pytanie": "Co określa szczegółową organizację wewnętrzną oraz rozkład zadań w Urzędzie Dzielnicy Mokotów?",
+        "opcje": {
+            "A": "Ustawa o pracownikach samorządowych",
+            "B": "Regulamin Organizacyjny Urzędu m.st. Warszawy",
+            "C": "Kodeks Cywilny"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 10,
+        "pytanie": "Czy Dzielnica Mokotów posiada zdolność do czynności prawnych w sprawach cywilnych we własnym imieniu?",
+        "opcje": {
+            "A": "Tak, we wszystkich sprawach dotyczących jej terenu",
+            "B": "Nie, zdolność prawną posiada wyłącznie miasto stołeczne Warszawa",
+            "C": "Tak, ale tylko w zakresie gospodarki nieruchomościami"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 11,
+        "pytanie": "Zgodnie z KPA, sprawy niewymagające zbierania dowodów powinny być załatwione:",
+        "opcje": {
+            "A": "W terminie 7 dni",
+            "B": "W terminie 14 dni",
+            "C": "Niezwłocznie"
+        },
+        "poprawna": "C"
+    },
+    {
+        "id": 12,
+        "pytanie": "Jaki jest standardowy termin na załatwienie sprawy wymagającej postępowania wyjaśniającego pod rządami KPA?",
+        "opcje": {
+            "A": "Nie później niż w ciągu miesiąca, a sprawy szczególnie skomplikowane - w ciągu dwóch miesięcy",
+            "B": "Zawsze dokładnie 14 dni roboczych",
+            "C": "Do 30 dni roboczych bez możliwości przedłużenia"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 13,
+        "pytanie": "Ile wynosi ustawowy termin na wniesienie odwołania od decyzji administracyjnej wydanej przez organ pierwszej instancji?",
+        "opcje": {
+            "A": "7 dni od dnia doręczenia decyzji",
+            "B": "14 dni od dnia doręczenia lub ogłoszenia decyzji",
+            "C": "30 dni od dnia doręczenia lub ogłoszenia decyzji"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 14,
+        "pytanie": "Ile wynosi termin na wniesienie zażalenia na postanowienie wydane w toku postępowania administracyjnego?",
+        "opcje": {
+            "A": "7 dni od dnia doręczenia postanowienia",
+            "B": "10 dni od dnia doręczenia postanowienia",
+            "C": "14 dni od dnia doręczenia postanowienia"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 15,
+        "pytanie": "Jeżeli koniec terminu do wykonania czynności w KPA przypada na sobotę lub dzień ustawowo wolny od pracy, termin upływa:",
+        "opcje": {
+            "A": "Z upływem ostatniego dnia roboczego poprzedzającego ten dzień",
+            "B": "Z upływem następnego dnia, który nie jest dniem wolnym od pracy ani sobotą",
+            "C": "Dokładnie w tym dniu, bez względu na charakter dnia"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 16,
+        "pytanie": "Które dane musi bezwzględnie zawierać podanie (wniosek) obywatela, aby nie zostało pozostawione bez rozpoznania?",
+        "opcje": {
+            "A": "Wskazanie osoby, od której pochodzi, jej adresu oraz żądania",
+            "B": "Numer PESEL, numer dowodu osobistego oraz adres e-mail",
+            "C": "Wskazanie podstawy prawnej wniosku oraz podpis notarialny"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 17,
+        "pytanie": "Jeżeli podanie nie spełnia wymogów formalnych, organ wzywa wnoszącego do usunięcia braków w terminie nie krótszym niż:",
+        "opcje": {
+            "A": "3 dni pod rygorem zwrotu wniosku",
+            "B": "7 dni z pouczeniem, że nieusunięcie braków spowoduje pozostawienie podania bez rozpoznania",
+            "C": "14 dni pod rygorem ukarania grzywną"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 18,
+        "pytanie": "Kto może być pełnomocnikiem strony w postępowaniu administracyjnym?",
+        "opcje": {
+            "A": "Wyłącznie adwokat lub radca prawny",
+            "B": "Dowolna osoba fizyczna posiadająca pełną zdolność do czynności prawnych",
+            "C": "Wyłącznie członek najbliższej rodziny strony"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 19,
+        "pytanie": "Czy pełnomocnictwo w postępowaniu administracyjnym może być udzielone ustnie?",
+        "opcje": {
+            "A": "Nie, musi być zawsze sporządzone na piśmie",
+            "B": "Tak, do protokołu postępowania",
+            "C": "Tak, pod warunkiem nagrania rozmowy na dyktafon"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 20,
+        "pytanie": "W jakiej formie organ administracji rozstrzyga sprawę co do jej istoty?",
+        "opcje": {
+            "A": "W formie postanowienia",
+            "B": "W formie decyzji administracyjnej",
+            "C": "W formie zarządzenia wewnętrznego"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 21,
+        "pytanie": "Na czym polega fikcja doręczenia w postępowaniu administracyjnym?",
+        "opcje": {
+            "A": "Na uznaniu pisma za doręczone po upływie 14 dni od pierwszego awizowania, mimo jego nieodebrania",
+            "B": "Na wysłaniu wiadomości SMS o nadejściu korespondencji",
+            "C": "Na pozostawieniu pisma w aktach sprawy bez wysyłania go adresatowi"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 22,
+        "pytanie": "W jakiej formie organ administracji orzeka o zawieszeniu postępowania?",
+        "opcje": {
+            "A": "Decyzji",
+            "B": "Obwieszczenia",
+            "C": "Postanowienia"
+        },
+        "poprawna": "C"
+    },
+    {
+        "id": 23,
+        "pytanie": "Czym jest metryka sprawy w urzędzie?",
+        "opcje": {
+            "A": "Skróconym opisem historii życia mieszkańca",
+            "B": "Obowiązkową częścią akt sprawy wskazującą osoby uczestniczące w podejmowaniu czynności",
+            "C": "Dokumentem potwierdzającym tożsamość urzędnika"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 24,
+        "pytanie": "Czy strona postępowania ma prawo wglądu w akta swojej sprawy oraz sporządzania z nich notatek?",
+        "opcje": {
+            "A": "Tak, w każdym stadium postępowania",
+            "B": "Tak, ale dopiero po wydaniu ostatecznej decyzji",
+            "C": "Nie, akta sprawy są objęte bezwzględną tajemnicą skarbową i służbową"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 25,
+        "pytanie": "Który organ jest wyższego stopnia w rozumieniu KPA w stosunku do decyzji wydawanych z upoważnienia Prezydenta m.st. Warszawy przez Zarząd Dzielnicy?",
+        "opcje": {
+            "A": "Samorządowe Kolegium Odwoławcze (SKO) lub właściwy Wojewoda",
+            "B": "Prezydent m.st. Warszawy jako organ nadrzędny",
+            "C": "Minister Cyfryzacji"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 26,
+        "pytanie": "Co oznacza skrót RODO?",
+        "opcje": {
+            "A": "Rządowy Organ Dozoru Obywatelskiego",
+            "B": "Rozporządzenie o Ochronie Danych Osobowych",
+            "C": "Rejestr Ograniczeń Danych Osobowych"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 27,
+        "pytanie": "Kto jest Administratorem Danych Osobowych (ADO) przetwarzanych w Urzędzie Dzielnicy Mokotów m.st. Warszawy?",
+        "opcje": {
+            "A": "Burmistrz Dzielnicy Mokotów",
+            "B": "Prezydent m.st. Warszawy",
+            "C": "Główny Inspektor Ochrony Danych Osobowych"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 28,
+        "pytanie": "Kiedy należy spełnić obowiązek informacyjny wynikający z art. 13 RODO wobec mieszkańca?",
+        "opcje": {
+            "A": "W momencie pozyskiwania jego danych osobowych",
+            "B": "W terminie 30 dni od załatwienia jego sprawy administracyjnej",
+            "C": "Tylko na wyraźny, pisemny wniosek mieszkańca"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 29,
+        "pytanie": "Czy wniosek o dostęp do informacji publicznej może być złożony w formie ustnej?",
+        "opcje": {
+            "A": "Nie, ustawa wymaga wyłącznie formy pisemnej lub elektronicznej",
+            "B": "Tak, jeżeli wnioskowana informacja może być udostępniona niezwłocznie bez pisemnego wniosku",
+            "C": "Tak, ale wyłącznie w obecności radcy prawnego urzędu"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 30,
+        "pytanie": "Jaki jest podstawowy termin na udostępnienie informacji publicznej na wniosek obywatela?",
+        "opcje": {
+            "A": "Bez zbędnej zwłoki, nie później niż w terminie 14 dni od dnia złożenia wniosku",
+            "B": "Zawsze dokładnie 30 dni",
+            "C": "7 dni roboczych"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 31,
+        "pytanie": "Które z poniższych zachowań jest niezgodne z zasadami RODO przy bezpośredniej obsłudze mieszkańca?",
+        "opcje": {
+            "A": "Weryfikacja tożsamości klienta na podstawie dowodu osobistego przed wydaniem dokumentu",
+            "B": "Pozostawienie na biurku dokumentów innego mieszkańca w polu widzenia obsługiwanego klienta",
+            "C": "Pouczenie klienta o prawie do cofnięcia zgody na przetwarzanie danych"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 32,
+        "pytanie": "Czym jest Profil Zaufany?",
+        "opcje": {
+            "A": "Bezpłatnym narzędziem do potwierdzania tożsamości w systemach administracji publicznej online",
+            "C": "Systemem oceny wiarygodności kredytowej obywateli",
+            "B": "Wewnętrznym rejestrem urzędników państwowych"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 33,
+        "pytanie": "Czy pracownik samorządowy może przyjąć od klienta drobny upominek (np. czekoladki) w podziękowaniu za miłą obsługę?",
+        "opcje": {
+            "A": "Tak, jeśli jego wartość nie przekracza kwoty 50 zł",
+            "B": "Nie, pracownikowi samorządowemu nie wolno przyjmować żadnych korzyści w związku z pełnioną funkcją",
+            "C": "Tak, pod warunkiem zgłoszenia tego faktu bezpośredniemu przełożonemu"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 34,
+        "pytanie": "Który system stanowi główną platformę wymiany dokumentów elektronicznych z urzędami w Polsce?",
+        "opcje": {
+            "A": "ePUAP",
+            "B": "CEPBiK",
+            "C": "EKW"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 35,
+        "pytanie": "Jak powinien zachować się referent w przypadku kontaktu z agresywnym lub bardzo wzburzonym mieszkańcem?",
+        "opcje": {
+            "A": "Odpowiedzieć tym samym tonem głosu, aby zdominować klienta",
+            "B": "Zachować spokój, wysłuchać klienta, mówić opanowanym głosem i w razie potrzeby wezwać ochronę",
+            "C": "Odmówić jakiejkolwiek rozmowy i natychmiast opuścić stanowisko bez słowa"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 36,
+        "pytanie": "Która ustawa reguluje prawa, obowiązki oraz zasady nawiązywania stosunku pracy z pracownikami urzędów dzielnicowych?",
+        "opcje": {
+            "A": "Ustawa o pracownikach samorządowych",
+            "B": "Kodeks Pracy (w całości, bez przepisów szczególnych)",
+            "C": "Ustawa o służbie cywilnej"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 37,
+        "pytanie": "Do podstawowych obowiązków pracownika samorządowego należy:",
+        "opcje": {
+            "A": "Dbanie o wykonywanie zadań publicznych z uwzględnieniem interesu państwa oraz społeczności lokalnej",
+            "B": "Wykonywanie poleceń radnych dzielnicy, nawet jeśli są niezgodne z prawem",
+            "C": "Prowadzenie agitacji wyborczej na rzecz aktualnego burmistrza"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 38,
+        "pytanie": "Do czyjej właściwości należy rozpatrzenie skargi na działanie referenta ds. bezpośredniej obsługi mieszkańców?",
+        "opcje": {
+            "A": "Prezydenta m.st. Warszawy lub upoważnionego Burmistrza Dzielnicy",
+            "B": "Prezesa Rady Ministrów",
+            "C": "Wojewody Mazowieckiego"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 39,
+        "pytanie": "W jakim terminie organ powinien załatwić skargę złożoną w trybie przepisów Kodeksu postępowania administracyjnego?",
+        "opcje": {
+            "A": "W terminie 14 dni",
+            "B": "Bez zbędnej zwłoki, nie później jednak niż w ciągu miesiąca",
+            "C": "W ciągu 3 miesięcy"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 40,
+        "pytanie": "Czym jest Karta Usługi (lub Karta Informacyjna) dostępna w Urzędzie Dzielnicy?",
+        "opcje": {
+            "A": "Dokumentem określającym zasady rekrutacji urzędników",
+            "B": "Materiałem informacyjnym dla mieszkańca, jak krok po kroku załatwić daną sprawę, jakie złożyć dokumenty i opłaty",
+            "C": "Wewnętrznym arkuszem oceny pracy referenta"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 41,
+        "pytanie": "Co oznacza skrót PESEL?",
+        "opcje": {
+            "A": "Państwowa Ewidencja Spraw Emigracyjnych i Ludnościowych",
+            "B": "Powszechny Elektroniczny System Ewidencji Ludności",
+            "C": "Podstawowa Ewidencja Samorządowa Emerytów i Ludzi"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 42,
+        "pytanie": "Gdzie rejestrowane są akty urodzeń, małżeństw i zgonów?",
+        "opcje": {
+            "A": "W Rejestrze Stanu Cywilnego (RSC) prowadzonym przez Urzędy Stanu Cywilnego",
+            "B": "W Wydziale Obsługi Mieszkańców",
+            "C": "W Krajowym Rejestrze Sądowym"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 43,
+        "pytanie": "Który dokument tożsamości uprawnia obywatela polskiego do przekraczania granic w strefie Schengen bez paszportu?",
+        "opcje": {
+            "A": "Dowód osobisty",
+            "B": "Legitymacja służbowa",
+            "C": "Prawo jazdy"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 44,
+        "pytanie": "Na podstawie jakiej ustawy rozpatrywane są petycje składane przez mieszkańców do Urzędu?",
+        "opcje": {
+            "A": "Ustawy o petycjach",
+            "B": "Kodeksu karnego",
+            "C": "Ustawy o związkach zawodowych"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 45,
+        "pytanie": "Co jest kluczowym elementem profesjonalizmu podczas bezpośredniej obsługi mieszkańców w urzędzie?",
+        "opcje": {
+            "A": "Udzielanie wymijających odpowiedzi w celu skrócenia czasu wizyty klienta",
+            "B": "Uprzejmość, cierpliwość, rzetelność oraz znajomość procedur prawnych",
+            "C": "Prezentowanie osobistych poglądów politycznych podczas rozmów o sprawach urzędowych"
+        },
+        "poprawna": "B"
+    }
+]

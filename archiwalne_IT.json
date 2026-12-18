@@ -1,0 +1,202 @@
+[
+    {
+      "id": 301,
+      "pytanie": "Zgodnie z ustawą o ustroju miasta stołecznego Warszawy, miasto Warszawa ma status prawny:",
+      "opcje": {
+        "A": "Związku komunalnego dzielnic",
+        "B": "Gminy mającej status miasta na prawach powiatu",
+        "C": "Wojewódzkiego miasta wydzielonego"
+      },
+      "poprawna": "B"
+    },
+    {
+      "id": 302,
+      "pytanie": "Jaka jest struktura organizacyjna Urzędu Dzielnicy Ursynów w świetle przepisów ustrojowych m.st. Warszawy?",
+      "opcje": {
+        "A": "Jest to odrębna, niezależna od Urzędu m.st. Warszawy jednostka budżetowa",
+        "B": "Nie stanowi odrębnego urzędu, lecz jest częścią struktury organizacyjnej jednego Urzędu m.st. Warszawy",
+        "C": "Jest filią Urzędu Wojewódzkiego delegowaną do obsługi dzielnicy"
+      },
+      "poprawna": "B"
+    },
+    {
+      "id": 303,
+      "pytanie": "Zgodnie z ustawą o pracownikach samorządowych, osoba podejmująca po raz pierwszy pracę na stanowisku urzędniczym (w tym IT) ma obowiązek:",
+      "opcje": {
+        "A": "Odbyć służbę przygotowawczą trwającą zazwyczaj do 3 miesięcy i zdać egzamin",
+        "B": "Przepracować rok na umowie zleceniu przed podpisaniem umowy o pracę",
+        "C": "Uzyskać certyfikat poświadczenia bezpieczeństwa ABW w ciągu 30 dni"
+      },
+      "poprawna": "A"
+    },
+    {
+      "id": 304,
+      "pytanie": "Kto jest bezpośrednim kierownikiem Urzędu m.st. Warszawy i zwierzchnikiem służbowym wszystkich pracowników urzędu, w tym w strukturach dzielnicowych?",
+      "opcje": {
+        "A": "Przewodniczący Rady m.st. Warszawy",
+        "B": "Burmistrz właściwej Dzielnicy",
+        "C": "Prezydent miasta stołecznego Warszawy"
+      },
+      "poprawna": "C"
+    },
+    {
+      "id": 305,
+      "pytanie": "Zgodnie z Kodeksem Postępowania Administracyjnego (KPA), jeśli urzędnik wysyła pismo do interesanta przez system e-Doręczeń, po ilu dniach od wystawienia dowodu wysłania pismo uznaje się za doręczone, jeśli adresat go nie odebrał?",
+      "opcje": {
+        "A": "Po 7 dniach",
+        "B": "Po 14 dniach",
+        "C": "Po 30 dniach"
+      },
+      "poprawna": "B"
+    },
+    {
+      "id": 306,
+      "pytanie": "Co dzieje się ze stosunkiem prawnym pracownika samorządowego w przypadku, gdy odmówi on złożenia ślubowania urzędniczego?",
+      "opcje": {
+        "A": "Stosunek pracy wygasa z mocy prawa",
+        "B": "Pracownik zostaje przeniesiony na stanowisko pomocnicze",
+        "C": "Złożenie ślubowania można odłożyć maksymalnie o 6 miesięcy"
+      },
+      "poprawna": "A"
+    },
+    {
+      "id": 307,
+      "pytanie": "W instrukcji kancelaryjnej urzędów, dokumentacja oznaczona symbolem klasyfikacyjnym 'Bc' oznacza:",
+      "opcje": {
+        "A": "Dokumentację o znaczeniu historycznym (wieczystą)",
+        "B": "Dokumentację o krótkotrwałym znaczeniu praktycznym, która może być brakowana (niszczona) po pełnym wykorzystaniu, bez zgody archiwum państwowego",
+        "C": "Dokumentację finansowo-księgową podlegającą audytowi RIO"
+      },
+      "poprawna": "B"
+    },
+    {
+      "id": 308,
+      "pytanie": "Zgodnie z przepisami BHP, pracownikowi wykonującemu pracę przed monitorem ekranowym przysługuje prawo do co najmniej 5-minutowej przerwy, wliczanej do czasu pracy, po każdej:",
+      "opcje": {
+        "A": "Godzinie pracy przy monitorze",
+        "B": "Dwóch godzinach pracy przy monitorze",
+        "C": "Trzech godzinach pracy przy monitorze"
+      },
+      "poprawna": "A"
+    },
+    {
+      "id": 309,
+      "pytanie": "Archiwalne pytanie techniczne: Jaka metoda trwałego usuwania danych z magnetycznych dysków HDD (wycofywanych ze stacji roboczych urzędu) gwarantuje pełne bezpieczeństwo przed odzyskiem informacji?",
+      "opcje": {
+        "A": "Szybki format partycji systemowej NTFS",
+        "B": "Demagnetyzacja (Degaussing) silnym polem magnetycznym lub fizyczne zniszczenie (zmielenie) nośnika",
+        "C": "Usunięcie plików za pomocą kombinacji klawiszy Shift + Delete"
+      },
+      "poprawna": "B"
+    },
+    {
+      "id": 310,
+      "pytanie": "Zasada dwuinstancyjności postępowania administracyjnego zapisana w KPA oznacza, że:",
+      "opcje": {
+        "A": "Sprawę w urzędzie zawsze musi podpisać dwóch urzędników",
+        "B": "Strona niezadowolona z decyzji ma prawo do odwołania się do organu wyższego stopnia (np. od decyzji Prezydenta m.st. Warszawy do SKO)",
+        "C": "Wydanie decyzji wymaga przeprowadzenia dwóch rozpraw administracyjnych"
+      },
+      "poprawna": "B"
+    },
+    {
+      "id": 311,
+      "pytanie": "W strukturze organizacyjnej Urzędu m.st. Warszawy, centralnym organem stanowiącym i kontrolnym (uchwalającym m.in. budżet miasta) jest:",
+      "opcje": {
+        "A": "Rada miasta stołecznego Warszawy",
+        "B": "Kolegium Burmistrzów Dzielnic",
+        "C": "Sejmik Województwa Mazowieckiego"
+      },
+      "poprawna": "A"
+    },
+    {
+      "id": 312,
+      "pytanie": "Który organ stoi bezpośrednio na czele zarządu danej dzielnicy (np. Ursynowa) i kieruje pracą urzędu dzielnicy jako aparatu pomocniczego?",
+      "opcje": {
+        "A": "Dyrektor Generalny Dzielnicy",
+        "B": "Burmistrz Dzielnicy",
+        "C": "Przewodniczący Rady Dzielnicy"
+      },
+      "poprawna": "B"
+    },
+    {
+      "id": 313,
+      "pytanie": "Za naruszenie obowiązków pracowniczych urzędnikowi samorządowemu grozi odpowiedzialność dyscyplinarna. Która z poniższych kar NIE jest karą dyscyplinarną według ustawy?",
+      "opcje": {
+        "A": "Nagana",
+        "B": "Kara pieniężna w wysokości do 5 000 zł",
+        "C": "Wydalenie z pracy w urzędzie"
+      },
+      "poprawna": "B"
+    },
+    {
+      "id": 314,
+      "pytanie": "W jaki sposób zorganizowana jest ochrona danych osobowych (RODO) w strukturze jednego wielkiego Urzędu m.st. Warszawy?",
+      "opcje": {
+        "A": "Każdy wydział i referat ma własnego, niezależnego Inspektora Ochrony Danych",
+        "B": "Wyznaczony jest jeden główny Inspektor Ochrony Danych (IOD) dla całego Urzędu m.st. Warszawy, wspierany przez zastępców lub koordynatorów w dzielnicach",
+        "C": "Funkcję IOD automatycznie pełni Prezydent Miasta"
+      },
+      "poprawna": "B"
+    },
+    {
+      "id": 315,
+      "pytanie": "Zgodnie z ustawą o dostępie do informacji publicznej, podmiot publiczny udostępnia informacje m.in. w oficjalnym publikatorze teleinformatycznym. Jak nazywa się ten system?",
+      "opcje": {
+        "A": "Monitor Polski",
+        "B": "Biuletyn Informacji Publicznej (BIP)",
+        "C": "Dziennik Urzędowy m.st. Warszawy"
+      },
+      "poprawna": "B"
+    },
+    {
+      "id": 316,
+      "pytanie": "W przypadku awarii switcha rdzeniowego w lokalizacji KEN 61, technik IT używa narzędzia 'traceroute' / 'tracert'. Służy ono do:",
+      "opcje": {
+        "A": "Badania zajętości pamięci RAM na przełączniku",
+        "B": "Śledzenia trasy pakietów sieciowych i identyfikacji punktu (routera/hosta), na którym pakiety są porzucane",
+        "C": "Skanowania sieci w poszukiwaniu nielegalnych adresów MAC"
+      },
+      "poprawna": "B"
+    },
+    {
+      "id": 317,
+      "pytanie": "Zgodnie z zarządzeniami wewnętrznymi m.st. Warszawy w zakresie IT, udostępnienie haseł do systemów dziedzinowych (np. księgowych) innym współpracownikom bez zgody administratora jest:",
+      "opcje": {
+        "A": "Dozwolone wyłącznie w przypadku nagłego zastępstwa chorobowego",
+        "B": "Ciężkim naruszeniem podstawowych obowiązków pracowniczych i zasad bezpieczeństwa informacji",
+        "C": "Dozwolone, o ile fakt ten zostanie odnotowany w wewnętrznym arkuszu Excel"
+      },
+      "poprawna": "B"
+    },
+    {
+      "id": 318,
+      "pytanie": "Która technologia sieciowa pozwala na bezpieczną transmisję danych z komputerów pracowników pracujących w terenie (np. architektów sprawdzających infrastrukturę Ursynowa) bezpośrednio do zasobów wewnętrznych sieci urzędu?",
+      "opcje": {
+        "A": "Publiczny serwer proxy",
+        "B": "Szyfrowany tunel VPN (Virtual Private Network)",
+        "C": "Przekierowanie portów DMZ na routerze brzegowym"
+      },
+      "poprawna": "B"
+    },
+    {
+      "id": 319,
+      "pytanie": "Czym różni się Profil Zaufany od Kwalifikowanego Podpisu Elektronicznego w codziennej praktyce administracyjnej?",
+      "opcje": {
+        "A": "Profil Zaufany jest bezpłatny i służy głównie do kontaktu z podmiotami publicznymi (ePUAP); Podpis Kwalifikowany jest komercyjny i ma moc prawną podpisu własnoręcznego w każdym dokumencie",
+        "B": "Profil Zaufany wymaga posiadania fizycznego klucza USB; Podpis Kwalifikowany działa tylko w przeglądarce",
+        "C": "Nie różnią się niczym – to dwie nazwy tego samego rozwiązania"
+      },
+      "poprawna": "A"
+    },
+    {
+      "id": 320,
+      "pytanie": "W przypadku otrzymania przez urząd oficjalnego e-maila zawierającego groźbę paraliżu systemów informatycznych urzędu dzielnicy (cyberatak), do jakiej instytucji państwowej referent IT powinien natychmiast zgłosić incydent krytyczny?",
+      "opcje": {
+        "A": "Wyłącznie do Urzędu Ochrony Danych Osobowych (UODO)",
+        "B": "Do właściwego CSIRT (np. CSIRT NASK lub za pośrednictwem struktur m.st. Warszawy do CSIRT GOV) zgodnie z ustawą o KSC",
+        "C": "Do Państwowej Inspekcji Pracy"
+      },
+      "poprawna": "B"
+    }
+  ]

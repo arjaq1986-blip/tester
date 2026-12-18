@@ -1,0 +1,402 @@
+[
+    {
+        "id": 1,
+        "pytanie": "Kto w m.st. Warszawie jest organem właściwym w sprawach zarządzania kryzysowego na obszarze dzielnicy?",
+        "opcje": {
+            "A": "Wojewoda Mazowiecki",
+            "B": "Prezydent m.st. Warszawy",
+            "C": "Przewodniczący Rady Dzielnicy Żoliborz"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 2,
+        "pytanie": "Kto bezpośrednio przewodniczy Dzielnicowemu Zespołowi Zarządzania Kryzysowego w Dzielnicy Żoliborz?",
+        "opcje": {
+            "A": "Burmistrz Dzielnicy Żoliborz",
+            "B": "Komendant Rejonowy Policji",
+            "C": "Kierownik Referatu Bezpieczeństwa i Zarządzania Kryzysowego dla Dzielnicy Żoliborz"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 3,
+        "pytanie": "Czym w świetle ustawy o zarządzaniu kryzysowym jest 'sytuacja kryzysowa'?",
+        "opcje": {
+            "A": "Każdym stanem nadzwyczajnym wprowadzonym przez Prezydenta RP",
+            "B": "Sytuacją będącą następstwem zagrożenia i prowadzącą do zerwania lub znacznego naruszenia więzów społecznych przy równoczesnym poważnym zakłóceniu funkcjonowania instytucji publicznych, gdy użyte środki nie uzasadniają wprowadzenia stanu nadzwyczajnego",
+            "C": "Wydarzeniem losowym skutkującym wyłącznie stratami materialnymi w mieniu komunalnym powyżej 1 miliona złotych"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 4,
+        "pytanie": "Jakie są cztery fazy zarządzania kryzysowego określone w teorii i praktyce planowania kryzysowego?",
+        "opcje": {
+            "A": "Analiza, planowanie, finansowanie, audyt",
+            "B": "Detekcja, alarmowanie, ewakuacja, dekontaminacja",
+            "C": "Zapobieganie, przygotowanie, reagowanie, odbudowa"
+        },
+        "poprawna": "C"
+    },
+    {
+        "id": 5,
+        "pytanie": "Który dokument szczebla miejskiego określa zadania i procedury postępowania w przypadku wystąpienia zagrożeń na terenie dzielnicy Żoliborz?",
+        "opcje": {
+            "A": "Regulamin Organizacyjny Urzędu Dzielnicy Żoliborz",
+            "B": "Plan Zarządzania Kryzysowego m.st. Warszawy",
+            "C": "Statut m.st. Warszawy"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 6,
+        "pytanie": "Czym jest zgromadzenie spontaniczne w rozumieniu ustawy Prawo o zgromadzeniach?",
+        "opcje": {
+            "A": "Zgromadzeniem, które odbywa się w związku z nagłym i niemożliwym do wcześniejszego przewidzenia wydarzeniem o charakterze publicznym, którego nie można było zgłosić w trybie zwyczajnym",
+            "B": "Zgromadzeniem organizowanym w budynku użyteczności publicznej bez zgody zarządcy",
+            "C": "Każdym zgromadzeniem liczącym mniej niż 5 uczestników, które nie wymaga zgłoszenia"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 7,
+        "pytanie": "Do jakiego organu wnosi się odwołanie od decyzji o zakazie zgromadzenia publicznego wydanej przez organ gminy?",
+        "opcje": {
+            "A": "Do Wojewody Mazowieckiego w terminie 7 dni",
+            "B": "Bezpośrednio do Sądu Okręgowego w terminie 24 godzin od jej udostępnienia w BIP",
+            "C": "Do Samorządowego Kolegium Odwoławczego w Warszawie"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 8,
+        "pytanie": "Zgodnie z ustawą o bezpieczeństwie imprez masowych, imprezą masową artystyczno-rozrywkową na otwartym terenie jest impreza, w której liczba miejsc wynosi nie mniej niż:",
+        "opcje": {
+            "A": "500 miejsc",
+            "B": "1000 miejsc",
+            "C": "3000 miejsc"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 9,
+        "pytanie": "Kto wydaje zezwolenie na przeprowadzenie imprezy masowej na terenie Dzielnicy Żoliborz?",
+        "opcje": {
+            "A": "Prezydent m.st. Warszawy (lub Burmistrz Dzielnicy działający z upoważnienia Prezydenta)",
+            "B": "Komendant Rejonowy Policji Warszawa V",
+            "C": "Dyrektor Biura Bezpieczeństwa i Zarządzania Kryzysowego"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 10,
+        "pytanie": "W jakim terminie organizator imprezy masowej ma obowiązek wystąpić z wnioskiem o wydanie zezwolenia na jej przeprowadzenie?",
+        "opcje": {
+            "A": "Nie później niż na 14 dni przed planowanym terminem rozpoczęcia imprezy",
+            "B": "Nie później niż na 30 dni przed planowanym terminem rozpoczęcia imprezy",
+            "C": "Nie później niż na 7 dni przed planowanym terminem rozpoczęcia imprezy"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 11,
+        "pytanie": "Jaki jest podstawowy, ustawowy termin załatwienia sprawy wymagającej postępowania wyjaśniającego zgodnie z Kodeksem postępowania administracyjnego?",
+        "opcje": {
+            "A": "Nie później niż w ciągu miesiąca, a sprawy szczególnie skomplikowanej – nie później niż w ciągu dwóch miesięcy od dnia wszczęcia postępowania",
+            "B": "Zawsze w ciągu 14 dni od dnia złożenia wniosku",
+            "C": "Zawsze do 7 dni roboczych"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 12,
+        "pytanie": "Na czym polega procedura 'reklamowania od obowiązku pełnienia czynnej służby wojskowej w razie ogłoszenia mobilizacji i w czasie wojny' realizowana przez urząd dzielnicy?",
+        "opcje": {
+            "A": "Na prowadzeniu kampanii promocyjnej zachęcającej do wstępowania do Wojsk Obrony Terytorialnej",
+            "B": "Na wyłączeniu określonych pracowników urzędu z obowiązku powołania do służby wojskowej w celu zapewnienia ciągłości działania administracji publicznej",
+            "C": "Na zwalnianiu z pracy osób, które podlegają obowiązkowi mobilizacyjnemu"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 13,
+        "pytanie": "Jakie podmioty wchodzą w skład Systemu Wykrywania i Alarmowania (SWA) na szczeblu dzielnicowym?",
+        "opcje": {
+            "A": "Wyłącznie jednostki Państwowej Straży Pożarnej i Ochotniczych Straży Pożarnych",
+            "B": "Dzielnicowe punkty obserwacyjne, syreny alarmowe oraz wyznaczone jednostki organizacyjne i służby współdziałające pod kierunkiem burmistrza",
+            "C": "Prywatne agencje ochrony mienia posiadające koncesję MSWiA"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 14,
+        "pytanie": "Jaki sygnał akustyczny emitowany przez syreny alarmowe oznacza ogłoszenie alarmu dla ludności?",
+        "opcje": {
+            "A": "Dźwięk ciągły trwający 3 minuty",
+            "B": "Dźwięk modulowany trwający 3 minuty",
+            "C": "Trzy krótkie dźwięki trwające po 15 sekund każdy, oddzielone 10-sekundową pauzą"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 15,
+        "pytanie": "Jaki sygnał akustyczny emitowany przez syreny alarmowe oznacza odwołanie alarmu?",
+        "opcje": {
+            "A": "Dźwięk ciągły trwający 3 minuty",
+            "B": "Dźwięk modulowany trwający 1 minutę",
+            "C": "Dźwięk ciągły trwający 10 minut"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 16,
+        "pytanie": "Kto ponosi odpowiedzialność za stan ochrony przeciwpożarowej i organizację ewakuacji w budynku Urzędu Dzielnicy Żoliborz?",
+        "opcje": {
+            "A": "Komendant Miejski Państwowej Straży Pożarnej m.st. Warszawy",
+            "B": "Zarządca lub użytkownik budynku (odpowiednio Burmistrz Dzielnicy / kierownik jednostki administracyjnej)",
+            "C": "Najstarszy stopniem funkcjonariusz Straży Miejskiej dyżurujący w budynku"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 17,
+        "pytanie": "Która komórka organizacyjna Urzędu m.st. Warszawy bezpośrednio koordynuje miejski system monitoringu wizyjnego?",
+        "opcje": {
+            "A": "Biuro Bezpieczeństwa i Zarządzania Kryzysowego",
+            "B": "Wydział Infrastruktury i Ochrony Środowiska dla Dzielnicy Żoliborz",
+            "C": "Biuro Cyfryzacji Miasta"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 18,
+        "pytanie": "Zgodnie z ustawą o ochronie informacji niejawnych, klauzulę 'ZASTRZEŻONE' nadaje się informacjom, jeżeli ich nieuprawnione ujawnienie:",
+        "opcje": {
+            "A": "Spowoduje dotkliwą szkodę dla Rzeczypospolitej Polskiej",
+            "B": "Może mieć szkodliwy wpływ na wykonywanie zadań przez organy władzy publicznej lub inne jednostki organizacyjne",
+            "C": "Zagrozi niepodległości lub suwerenności państwa"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 19,
+        "pytanie": "Warunkiem koniecznym do uzyskania dostępu do informacji niejawnych o klauzuli 'POUFNE' lub wyższej przez pracownika urzędu jest posiadanie:",
+        "opcje": {
+            "A": "Jedynie pisemnego upoważnienia od bezpośredniego przełożonego",
+            "B": "Aktualnego poświadczenia bezpieczeństwa wydanego po przeprowadzeniu postępowania sprawdzającego oraz odbycie szkolenia",
+            "C": "Zaświadczenia o niekaralności z Krajowego Rejestru Karnego"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 20,
+        "pytanie": "Co stanowi naruszenie ochrony danych osobowych (RODO) w kontekście codziennej pracy urzędu?",
+        "opcje": {
+            "A": "Przypadkowe lub niezgodne z prawem zniszczenie, utracenie, zmodyfikowanie, nieuprawnione ujawnienie lub nieuprawniony dostęp do danych osobowych",
+            "B": "Przekazanie danych osobowych innemu pracownikowi tego samego wydziału posiadającemu stosowne upoważnienie",
+            "C": "Archiwizacja dokumentów zgodnie z instrukcją kancelaryjną urzędu"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 21,
+        "pytanie": "W jakim czasie od stwierdzenia naruszenia ochrony danych osobowych administrator (np. Prezydent m.st. Warszawy) musi zgłosić to zdarzenie do UODO, o ile istnieje ryzyko naruszenia praw lub wolności osób fizycznych?",
+        "opcje": {
+            "A": "W ciągu 24 godzin",
+            "B": "Bez zbędnej zwłoki, w miarę możliwości nie później niż w 72 godziny",
+            "C": "W ciągu 14 dni"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 22,
+        "pytanie": "W jaki sposób m.st. Warszawa może wesprzeć finansowo Policję (np. w celu sfinansowania dodatkowych patroli na Żoliborzu)?",
+        "opcje": {
+            "A": "Bezpośrednio opłacając faktury wystawiane przez policjantów",
+            "B": "Poprzez przekazanie środków na Fundusz Wsparcia Policji na podstawie porozumienia",
+            "C": "Ustawa o samorządzie gminnym bezwzględnie zabrania finansowania Policji przez samorząd"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 23,
+        "pytanie": "Jak usytuowana jest Straż Miejska m.st. Warszawy w strukturze administracji?",
+        "opcje": {
+            "A": "Jest samorządową formacją umundurowaną podległą Prezydentowi m.st. Warszawy",
+            "B": "Jest formacją rządową podległą Wojewodzie Mazowieckiemu",
+            "C": "Jest wydziałem Komendy Stołecznej Policji"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 24,
+        "pytanie": "Zgodnie z ustawą o ochronie przeciwpożarowej, osoba fizyczna, która zauważy pożar, ma w pierwszej kolejności obowiązek:",
+        "opcje": {
+            "A": "Przystąpić do gaszenia pożaru za pomocą podręcznego sprzętu gaśniczego, bez względu na ryzyko",
+            "B": "Niezwłocznie alarmować osoby przebywające w strefie zagrożenia oraz straż pożarną lub numer alarmowy 112",
+            "C": "Zabezpieczyć dokumentację finansową i mienie ruchome"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 25,
+        "pytanie": "Co stanowi trzon Krajowego Systemu Ratowniczo-Gaśniczego (KSRG) na terenie m.st. Warszawy?",
+        "opcje": {
+            "A": "Wyłącznie jednostki Ochotniczych Straży Pożarnych",
+            "B": "Jednostki ratowniczo-gaśnicze Państwowej Straży Pożarnej oraz włączone do systemu jednostki OSP",
+            "C": "Służba dyżurna Straży Miejskiej m.st. Warszawy"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 26,
+        "pytanie": "Kim jest 'kurier' w ramach procedur Akcji Kurierskiej realizowanej przez Urząd Dzielnicy?",
+        "opcje": {
+            "A": "Pracownikiem firmy doręczającej codzienne przesyłki pocztowe urzędu",
+            "B": "Osobą wyznaczoną do doręczania dokumentów powołania (kart powołania) do czynnej służby wojskowej w trybie natychmiastowego stawiennictwa",
+            "C": "Kierowcą przewożącym materiały wyborcze podczas referendów lokalnych"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 27,
+        "pytanie": "Jaką jawność posiada Plan Operacyjny Funkcjonowania Dzielnicy m.st. Warszawy w warunkach zewnętrznego zagrożenia państwa i w czasie wojny?",
+        "opcje": {
+            "A": "Jest dokumentem jawnym, publikowanym w Biuletynie Informacji Publicznej (BIP)",
+            "B": "Jest dokumentem niejawnym (zazwyczaj o klauzuli ZASTRZEŻONE lub POUFNE)",
+            "C": "Może być udostępniany na wniosek każdego mieszkańca w trybie dostępu do informacji publicznej"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 28,
+        "pytanie": "Który podmiot koordynuje działania antyterrorystyczne w fazie reagowania na terenie RP?",
+        "opcje": {
+            "A": "Szef Agencji Bezpieczeństwa Wewnętrznego przy pomocy Centrum Antyterrorystycznego ABW oraz Policja",
+            "B": "Wojewódzkie zespoły zarządzania kryzysowego",
+            "C": "Straż Graniczna we współpracy ze Strażami Miejskimi"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 29,
+        "pytanie": "Kto na terenie Rzeczypospolitej Polskiej wprowadza stopnie alarmowe (np. ALFA, BRAVO) oraz stopnie alarmowe CRP?",
+        "opcje": {
+            "A": "Prezes Rady Ministrów w drodze zarządzenia",
+            "B": "Wojewoda właściwy dla miejsca zagrożenia",
+            "C": "Minister Obrony Narodowej"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 30,
+        "pytanie": "Kiedy wprowadza się drugi stopień alarmowy (BRAVO)?",
+        "opcje": {
+            "A": "W przypadku zaistnienia zdarzenia o charakterze terrorystycznym",
+            "B": "W przypadku zaistnienia zwiększonego i przewidywalnego zagrożenia wystąpieniem zdarzenia o charakterze terrorystycznym, gdy jednak cel ataku nie został zidentyfikowany",
+            "C": "Gdy brak jest jakichkolwiek informacji o możliwym zagrożeniu, profilaktycznie raz w roku"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 31,
+        "pytanie": "Która z wymienionych formacji bezpieczeństwa NIE podlega pod Ministerstwo Spraw Wewnętrznych i Administracji?",
+        "opcje": {
+            "A": "Służba Kontrwywiadu Wojskowego (SKW)",
+            "B": "Policja",
+            "C": "Państwowa Straż Pożarna"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 32,
+        "pytanie": "Który Oddział Terenowy Straży Miejskiej m.st. Warszawy realizuje zadania na obszarze Dzielnicy Żoliborz?",
+        "opcje": {
+            "A": "V Oddział Terenowy",
+            "B": "I Oddział Terenowy",
+            "C": "III Oddział Terenowy"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 33,
+        "pytanie": "W przypadku odnalezienia przedmiotu przypominającego niewybuch w parku na terenie Żoliborza, urzędnik ds. bezpieczeństwa powinien w pierwszej kolejności:",
+        "opcje": {
+            "A": "Zlecić pracownikom gospodarczym urzędu przeniesienie przedmiotu do magazynu",
+            "B": "Powiadomić Policję w celu zabezpieczenia terenu i wezwania Wojskowego Patrolu Saperskiego",
+            "C": "Zadzwonić bezpośrednio do najbliższego muzeum wojskowego w celu identyfikacji"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 34,
+        "pytanie": "Jaką rolę w strukturze samorządowej m.st. Warszawy pełnią dzielnice (np. Żoliborz)?",
+        "opcje": {
+            "A": "Są samodzielnymi gminami posiadającymi osobowość prawną",
+            "B": "Są jednostkami pomocniczymi m.st. Warszawy",
+            "C": "Są osobnymi powiatami"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 35,
+        "pytanie": "Kto sprawuje nadzór nad działalnością m.st. Warszawy w zakresie spraw finansowych (budżetowych)?",
+        "opcje": {
+            "A": "Regionalna Izba Obrachunkowa w Warszawie",
+            "B": "Wojewoda Mazowiecki",
+            "C": "Ministerstwo Spraw Wewnętrznych i Administracji"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 36,
+        "pytanie": "Co oznacza akronim KRI w kontekście bezpieczeństwa systemów informacyjnych urzędu?",
+        "opcje": {
+            "A": "Krajowe Ramy Interoperacyjności",
+            "B": "Krajowy Rejestr Informacyjny",
+            "C": "Kodeks Reagowania Incydentów"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 37,
+        "pytanie": "Jakie znaczenie dla procedur ewakuacyjnych urzędu ma ustawa o zapewnianiu dostępności osobom ze szczególnymi potrzebami?",
+        "opcje": {
+            "A": "Nakłada obowiązek dostosowania planów ewakuacji i procedur bezpieczeństwa do potrzeb osób z niepełnosprawnościami (np. piktogramy, drogi bezbarierowe, asysta)",
+            "B": "Zwalnia osoby niepełnosprawne z obowiązku ewakuacji podczas alarmów ćwiczebnych",
+            "C": "Nakazuje instalowanie wyłącznie wind jako jedynej drogi ewakuacyjnej"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 38,
+        "pytanie": "Kto wydaje decyzje administracyjne o nałożeniu obowiązku świadczeń osobistych i rzeczowych na rzecz obrony na terenie m.st. Warszawy?",
+        "opcje": {
+            "A": "Prezydent m.st. Warszawy (lub upoważniony Burmistrz Dzielnicy)",
+            "B": "Szef Wojskowego Centrum Rekrutacji",
+            "C": "Wojewoda Mazowiecki"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 39,
+        "pytanie": "Które obiekty, zgodnie z ustawą o ochronie osób i mienia, podlegają obowiązkowej ochronie fizycznej lub technicznej?",
+        "opcje": {
+            "A": "Wszystkie budynki, w których prowadzona jest jakakolwiek działalność gospodarcza",
+            "B": "Obszary, obiekty i urządzenia ważne dla obronności, interesu gospodarczego państwa, bezpieczeństwa publicznego, umieszczone na ewidencji Wojewody",
+            "C": "Wyłącznie budynki administracji rządowej szczebla centralnego"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 40,
+        "pytanie": "W sytuacji wystąpienia zagrożenia radiacyjnego, za dystrybucję preparatów stabilnego jodu (jodku potasu) na poziomie lokalnym odpowiada:",
+        "opcje": {
+            "A": "Wojewoda przy pomocy organów samorządu terytorialnego (w tym Urzędu Dzielnicy)",
+            "B": "Wyłącznie apteki prywatne bez udziału urzędów",
+            "C": "Wojska Obrony Terytorialnej samodzielnie"
+        },
+        "poprawna": "A"
+    }
+]

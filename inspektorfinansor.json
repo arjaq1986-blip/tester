@@ -1,0 +1,502 @@
+[
+    {
+        "id": 1,
+        "pytanie": "Kto obecnie pełni funkcję Burmistrza Dzielnicy Bielany m.st. Warszawy?",
+        "opcje": {
+            "A": "Grzegorz Pietruczuk",
+            "B": "Rafał Trzaskowski",
+            "C": "Tomasz Mencina"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 2,
+        "pytanie": "Przy jakiej ulicy mieści się główna siedziba Urzędu Dzielnicy Bielany m.st. Warszawy?",
+        "opcje": {
+            "A": "ul. S. Żeromskiego 29",
+            "B": "ul. W. Kasprowicza 30",
+            "C": "ul. Marymoncka 15"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 3,
+        "pytanie": "Jaki status prawny ma Dzielnica Bielany m.st. Warszawy w strukturze samorządowej?",
+        "opcje": {
+            "A": "Jest samodzielną gminą z własną osobowością prawną",
+            "B": "Jest jednostką pomocniczą gminy m.st. Warszawa",
+            "C": "Jest odrębnym powiatem grodzkim"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 4,
+        "pytanie": "Załącznik budżetowy dla Dzielnicy Bielany na dany rok budżetowy jest uchwalany przez:",
+        "opcje": {
+            "A": "Radę Dzielnicy Bielany",
+            "B": "Zarząd Dzielnicy Bielany",
+            "C": "Radę m.st. Warszawy"
+        },
+        "poprawna": "C"
+    },
+    {
+        "id": 5,
+        "pytanie": "Zgodnie z art. 54 ustawy o finansach publicznych, głównym księgowym jednostki sektora finansów publicznych jest pracownik, któremu kierownik jednostki powierza obowiązki w zakresie:",
+        "opcje": {
+            "A": "Prowadzenia rachunkowości jednostki oraz wykonywania dyspozycji środkami pieniężnymi",
+            "B": "Wyłącznie przeprowadzenia rocznego audytu wewnętrznego",
+            "C": "Kierowania wydziałem prawnym i organizacyjnym urzędu"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 6,
+        "pytanie": "Jednostka budżetowa w rozumieniu ustawy o finansach publicznych to jednostka organizacyjna sektora finansów publicznych nieposiadająca osobowości prawnej, która:",
+        "opcje": {
+            "A": "Pokrywa swoje wydatki bezpośrednio z budżetu, a pobrane dochody odprowadza na rachunek budżetu",
+            "B": "Zatrzymuje wszystkie uzyskane dochody i przeznacza je na dowolne cele statutowe",
+            "C": "Finansuje się wyłącznie z własnych przychodów ze sprzedaży usług"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 7,
+        "pytanie": "Ile cyfr liczy kod działu w klasyfikacji budżetowej dochodów i wydatków?",
+        "opcje": {
+            "A": "2 cyfry",
+            "B": "3 cyfry",
+            "C": "5 cyfr"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 8,
+        "pytanie": "Kod rozdziału w klasyfikacji budżetowej składa się z:",
+        "opcje": {
+            "A": "3 cyfr",
+            "B": "4 cyfr",
+            "C": "5 cyfr"
+        },
+        "poprawna": "C"
+    },
+    {
+        "id": 9,
+        "pytanie": "Z ilu cyfr zasadniczo składa się kod paragrafu w klasyfikacji budżetowej (bez uwzględnienia czwartej cyfry wagi źródła finansowania)?",
+        "opcje": {
+            "A": "3 cyfr",
+            "B": "4 cyfr",
+            "C": "5 cyfr"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 10,
+        "pytanie": "Sprawozdanie budżetowe Rb-27S to sprawozdanie z wykonania:",
+        "opcje": {
+            "A": "Planu wydatków budżetowych samorządowej jednostki budżetowej",
+            "B": "Planu dochodów budżetowych samorządowej jednostki budżetowej",
+            "C": "Planu finansowego zadań z zakresu administracji rządowej"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 11,
+        "pytanie": "Sprawozdanie budżetowe Rb-28S dotyczy wykonania:",
+        "opcje": {
+            "A": "Planu wydatków budżetowych samorządowej jednostki budżetowej",
+            "B": "Planu dochodów budżetowych samorządowej jednostki budżetowej",
+            "C": "Stanu należności oraz wybranych aktywów finansowych"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 12,
+        "pytanie": "Sprawozdanie Rb-Z jest sprawozdaniem o:",
+        "opcje": {
+            "A": "Stanie zaległości podatkowych",
+            "B": "Stanie zobowiązań według tytułów dłużnych oraz poręczeń i gwarancji",
+            "C": "Zatrudnieniu i wynagrodzeniach w jednostce budżetowej"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 13,
+        "pytanie": "Sprawozdanie Rb-N dotyczy:",
+        "opcje": {
+            "A": "Stanu należności oraz wybranych aktywów finansowych",
+            "B": "Nadwyżki budżetowej jednostki samorządu terytorialnego",
+            "C": "Nieruchomości znajdujących się w zasobie komunalnym"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 14,
+        "pytanie": "Z jaką częstotliwością jednostki budżetowe sporządzają podstawowe sprawozdania budżetowe Rb-27S i Rb-28S?",
+        "opcje": {
+            "A": "Miesięczną",
+            "B": "Kwartalną",
+            "C": "Roczną"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 15,
+        "pytanie": "Zgodnie z ustawą o rachunkowości, roczne sprawozdanie finansowe jednostki sporządza się w terminie do:",
+        "opcje": {
+            "A": "3 miesięcy od dnia bilansowego",
+            "B": "6 miesięcy od dnia bilansowego",
+            "C": "15 dni od dnia bilansowego"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 16,
+        "pytanie": "Roczne sprawozdanie finansowe jednostki podlega zatwierdzeniu przez organ zatwierdzający nie później niż w terminie:",
+        "opcje": {
+            "A": "3 miesięcy od dnia bilansowego",
+            "B": "6 miesięcy od dnia bilansowego",
+            "C": "12 miesięcy od dnia bilansowego"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 17,
+        "pytanie": "Zasada memoriałowa w rachunkowości (art. 6 ust. 1 UoR) oznacza konieczność ujęcia w księgach rachunkowych jednostki:",
+        "opcje": {
+            "A": "Wszystkich osiągniętych, przypadających na jej rzecz przychodów i obciążających ją kosztów dotyczących danego roku obrotowego, niezależnie od terminu ich zapłaty",
+            "B": "Wyłącznie tych operacji gospodarczych, za które zapłata nastąpiła na rachunek bankowy w danym roku",
+            "C": "Tylko zdarzeń gospodarczych o wartości przekraczającej 10 000 zł"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 18,
+        "pytanie": "Zasada kasowa polega na ujmowaniu operacji gospodarczych w księgach rachunkowych w momencie:",
+        "opcje": {
+            "A": "Wystawienia dokumentu księgowego (np. faktury)",
+            "B": "Faktycznego wpływu lub wypływu środków pieniężnych",
+            "C": "Zatwierdzenia planu finansowego"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 19,
+        "pytanie": "Na czym polega zasada ostrożności w rachunkowości?",
+        "opcje": {
+            "A": "Na wycenie poszczególnych składników aktywów i pasywów z zachowaniem rzetelnego, ale nieprzeszacowanego wyniku finansowego (m.in. uwzględnianiu odpisów aktualizujących)",
+            "B": "Na niedokonywaniu wpisów księgowych bez zgody organu nadzorczego",
+            "C": "Na zaokrąglaniu wszystkich kwot w sprawozdaniach do pełnych tysięcy złotych"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 20,
+        "pytanie": "W myśl ustawy o rachunkowości, inwentaryzację środków trwałych znajdujących się na terenie strzeżonym przeprowadza się raz na:",
+        "opcje": {
+            "A": "2 lata",
+            "B": "4 lata",
+            "C": "5 lat"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 21,
+        "pytanie": "Inwentaryzację zapasów materiałów, towarów i produktów gotowych znajdujących się na strzeżonych składowiskach przeprowadza się raz na:",
+        "opcje": {
+            "A": "Rok",
+            "B": "2 lata",
+            "C": "3 lata"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 22,
+        "pytanie": "Jak często należy przeprowadzać inwentaryzację gotówki w kasie jednostki?",
+        "opcje": {
+            "A": "Raz na 2 lata",
+            "B": "Na ostatni dzień każdego roku obrotowego",
+            "C": "Co miesiąc w dniu wypłaty wynagrodzeń"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 23,
+        "pytanie": "W jakiej formie przeprowadza się inwentaryzację wartości niematerialnych i prawnych oraz praw zaliczanych do środków trwałych?",
+        "opcje": {
+            "A": "Spisu z natury",
+            "B": "Porównania danych ksiąg rachunkowych z odpowiednimi dokumentami i weryfikacji ich wartości (metoda weryfikacji)",
+            "C": "Potwierdzenia salda od kontrahenta"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 24,
+        "pytanie": "Termin inwentaryzacji składników majątkowych uważa się za dotrzymany, jeżeli spis z natury rozpoczęto nie wcześniej niż:",
+        "opcje": {
+            "A": "3 miesiące przed końcem roku obrotowego, a zakończono do 15 dnia następnego roku obrotowego",
+            "B": "1 miesiąc przed końcem roku obrotowego, a zakończono do 31 marca następnego roku",
+            "C": "6 miesięcy przed końcem roku obrotowego, a zakończono do 31 grudnia"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 25,
+        "pytanie": "Zatwierdzone roczne sprawozdania finansowe podlegają przechowywaniu przez okres co najmniej:",
+        "opcje": {
+            "A": "5 lat, licząc od początku roku następującego po roku obrotowym, w którym nastąpiło ich zatwierdzenie",
+            "B": "3 lat, licząc od daty sporządzenia",
+            "C": "50 lat w archiwum zakładowym"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 26,
+        "pytanie": "Przez jaki okres przechowywane są dowody księgowe dotyczące środków trwałych w budowie, pożyczek oraz kredytów?",
+        "opcje": {
+            "A": "5 lat od początku roku następującego po roku, w którym operacje zostały ostatecznie rozliczone, spłacone lub przedawnione",
+            "B": "2 lata od momentu ich wystawienia",
+            "C": "1 rok od zakończenia roku obrotowego"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 27,
+        "pytanie": "Kto ustala i wprowadza Zakładowy Plan Kont dla jednostki budżetowej?",
+        "opcje": {
+            "A": "Skarbnik m.st. Warszawy",
+            "B": "Główny Księgowy w porozumieniu z urzędem skarbowym",
+            "C": "Kierownik jednostki w drodze zarządzenia"
+        },
+        "poprawna": "C"
+    },
+    {
+        "id": 28,
+        "pytanie": "Jednostki mogą dokonywać jednorazowych odpisów amortyzacyjnych od środków trwałych oraz wartości niematerialnych i prawnych, których wartość początkowa nie przekracza:",
+        "opcje": {
+            "A": "3 500 zł",
+            "B": "5 000 zł",
+            "C": "10 000 zł"
+        },
+        "poprawna": "C"
+    },
+    {
+        "id": 29,
+        "pytanie": "Odpisów amortyzacyjnych od środka trwałego dokonuje się co do zasady od:",
+        "opcje": {
+            "A": "Dnia zakupu środka trwałego",
+            "B": "Pierwszego dnia miesiąca następującego po miesiącu, w którym środek ten wprowadzono do ewidencji",
+            "C": "Ostatniego dnia roku obrotowego, w którym nastąpiło przyjęcie do użytkowania"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 30,
+        "pytanie": "Kontrola zarządcza w jednostkach sektora finansów publicznych stanowi ogół działań podejmowanych dla zapewnienia realizacji celów i zadań w sposób:",
+        "opcje": {
+            "A": "Zgodny z prawem, efektywny, oszczędny i terminowy",
+            "B": "Gwarantujący brak jakichkolwiek roszczeń ze strony pracowników",
+            "C": "Niezależny od zaleceń organów nadzorczych"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 31,
+        "pytanie": "Kto odpowiada za funkcjonowanie adekwatnej, skutecznej i efektywnej kontroli zarządczej w jednostce sektora finansów publicznych?",
+        "opcje": {
+            "A": "Główny księgowy",
+            "B": "Kierownik jednostki",
+            "C": "Audytor wewnętrzny"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 32,
+        "pytanie": "Oświadczenie o stanie kontroli zarządczej za poprzedni rok kierownik jednostki składa do dnia:",
+        "opcje": {
+            "A": "31 marca",
+            "B": "30 kwietnia",
+            "C": "30 czerwca"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 33,
+        "pytanie": "Rezerwa ogólna w budżecie jednostki samorządu terytorialnego nie może przekraczać:",
+        "opcje": {
+            "A": "1% wydatków budżetu",
+            "B": "3% wydatków budżetu",
+            "C": "5% wydatków budżetu"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 34,
+        "pytanie": "Rezerwa celowa na realizację zadań własnych z zakresu zarządzania kryzysowego tworzona jest w wysokości nie mniejszej niż:",
+        "opcje": {
+            "A": "0,1% wydatków budżetu JST pomniejszonych o wydatki na obsługę długu",
+            "B": "0,5% wydatków budżetu JST pomniejszonych o wydatki na obsługę długu",
+            "C": "1,5% ogólnych przychodów budżetu"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 35,
+        "pytanie": "Organ stanowiący JST ustala wykaz wydatków, które nie wygasają z końcem roku budżetowego, do dnia:",
+        "opcje": {
+            "A": "30 listopada roku budżetowego",
+            "B": "15 grudnia roku budżetowego",
+            "C": "31 grudnia roku budżetowego"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 36,
+        "pytanie": "Ostateczny termin wykonania wydatków ujętych w wykazie wydatków niewygasających upływa z dniem:",
+        "opcje": {
+            "A": "31 marca roku następnego",
+            "B": "30 czerwca roku następnego",
+            "C": "31 sierpnia roku następnego"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 37,
+        "pytanie": "Odpowiedzialności za naruszenie dyscypliny finansów publicznych podlega osoba, która popełniła czyn zabroniony:",
+        "opcje": {
+            "A": "Umyślnie lub nieumyślnie",
+            "B": "Wyłącznie umyślnie z zamiarem bezpośrednim",
+            "C": "Wyłącznie na pisemne polecenie przełożonego"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 38,
+        "pytanie": "Karami za naruszenie dyscypliny finansów publicznych są:",
+        "opcje": {
+            "A": "Upomnienie, nagana, kara pieniężna, zakaz pełnienia funkcji związanych z dysponowaniem środkami publicznymi",
+            "B": "Grzywna kodeksowa, areszt domowy, nagana z wpisem do akt",
+            "C": "Cofnięcie uprawnień zawodowych księgowego, upomnienie, mandat"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 39,
+        "pytanie": "Karalność naruszenia dyscypliny finansów publicznych ustaje, jeżeli od czasu jego popełnienia upłynęło:",
+        "opcje": {
+            "A": "1 rok",
+            "B": "3 lata",
+            "C": "5 lat"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 40,
+        "pytanie": "Karę pieniężną za naruszenie dyscypliny finansów publicznych wymierza się w wysokości od jednokrotnego do:",
+        "opcje": {
+            "A": "Dwukrotnego przeciętnego wynagrodzenia miesięcznego w gospodarce narodowej",
+            "B": "Trzykrotnego przeciętnego wynagrodzenia miesięcznego w gospodarce narodowej",
+            "C": "Pięciokrotnego przeciętnego wynagrodzenia miesięcznego w gospodarce narodowej"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 41,
+        "pytanie": "Audyt wewnętrzny przeprowadza się obligatoryjnie w jednostkach sektora finansów publicznych, jeśli kwota dochodów i przychodów lub wydatków i rozchodów przekracza:",
+        "opcje": {
+            "A": "10 000 tys. zł",
+            "B": "40 000 tys. zł",
+            "C": "100 000 tys. zł"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 42,
+        "pytanie": "Audytor wewnętrzny w jednostce sektora finansów publicznych podlega bezpośrednio:",
+        "opcje": {
+            "A": "Głównemu Księgowemu",
+            "B": "Kierownikowi jednostki",
+            "C": "Skarbnikowi gminy"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 43,
+        "pytanie": "Zgodnie z art. 21 ustawy o rachunkowości, dowód księgowy musi zawierać m.in.:",
+        "opcje": {
+            "A": "Numer PESEL oraz adres zamieszkania sporządzającego",
+            "B": "Określenie rodzaju dowodu, numer identyfikacyjny, strony operacji, treść operacji i jej wartość, datę sporządzenia oraz podpis wystawcy",
+            "C": "Zatwierdzenie przez Regionalną Izbę Obrachunkową"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 44,
+        "pytanie": "Księgi rachunkowe otwiera się na początek każdego kolejnego roku obrotowego w ciągu:",
+        "opcje": {
+            "A": "15 dni od dnia rozpoczęcia tego roku",
+            "B": "30 dni od dnia rozpoczęcia tego roku",
+            "C": "60 dni od dnia rozpoczęcia tego roku"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 45,
+        "pytanie": "Zamknięcie ksiąg rachunkowych na dzień kończący rok obrotowy następuje nie później niż w ciągu:",
+        "opcje": {
+            "A": "1 miesiąca od tego dnia",
+            "B": "3 miesięcy od tego dnia",
+            "C": "6 miesięcy od tego dnia"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 46,
+        "pytanie": "Dowodem dokonania przez głównego księgowego wstępnej kontroli zgodności operacji gospodarczych i finansowych z planem finansowym jest:",
+        "opcje": {
+            "A": "Sporządzenie imiennego protokołu",
+            "B": "Złożenie jego podpisu na dokumentach dotyczących danej operacji",
+            "C": "Wydanie decyzji administracyjnej"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 47,
+        "pytanie": "Zarząd Dzielnicy m.st. Warszawy kieruje sprawami dzielnicy i reprezentuje m.st. Warszawę na podstawie:",
+        "opcje": {
+            "A": "Niezależnych uchwał Rady Dzielnicy",
+            "B": "Pełnomocnictw udzielonych przez Prezydenta m.st. Warszawy",
+            "C": "Zarządzeń Wojewody Mazowieckiego"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 48,
+        "pytanie": "Środki trwałe wycenia się w bilansie według:",
+        "opcje": {
+            "A": "Ceny sprzedaży netto z dnia bilansowego",
+            "B": "Ceny nabycia lub kosztu wytworzenia, pomniejszonych o odpisy umorzeniowe lub amortyzacyjne, a także o odpisy z tytułu trwałej utraty wartości",
+            "C": "Aktualnej wartości szacunkowej podanej przez rzeczoznawcę"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 49,
+        "pytanie": "Wyrażone w walutach obcych operacje gospodarcze ujmuje się w księgach rachunkowych na dzień ich przeprowadzenia po kursie:",
+        "opcje": {
+            "A": "Średnim ogłoszonym dla danej waluty przez Narodowy Bank Polski z dnia poprzedzającego ten dzień (o ile odrębne przepisy nie stanowią inaczej)",
+            "B": "Sztywnym kursie ustalonym na dany rok w polityce rachunkowości",
+            "C": "Kursie z pierwszego dnia danego miesiąca"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 50,
+        "pytanie": "Założenie kontynuacji działalności przyjmowane przy prowadzeniu ksiąg rachunkowych oznacza, że jednostka będzie kontynuować działalność w dającej się przewidzieć przyszłości przez okres co najmniej:",
+        "opcje": {
+            "A": "6 miesięcy od dnia bilansowego",
+            "B": "12 miesięcy od dnia bilansowego",
+            "C": "5 lat od dnia bilansowego"
+        },
+        "poprawna": "B"
+    }
+]

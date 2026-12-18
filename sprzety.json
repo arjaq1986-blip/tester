@@ -1,0 +1,302 @@
+[
+    {
+      "id": 401,
+      "pytanie": "Jaki jest adres sieci dla hosta o adresie IP 192.168.1.55 z maską podsieci 255.255.255.0?",
+      "opcje": {
+        "A": "192.168.1.0",
+        "B": "192.168.1.1",
+        "C": "192.168.1.255"
+      },
+      "poprawna": "A"
+    },
+    {
+      "id": 402,
+      "pytanie": "Ile bitów składa się na strukturę pełnego adresu IPv4?",
+      "opcje": {
+        "A": "16 bitów",
+        "B": "32 bity",
+        "C": "64 bity"
+      },
+      "poprawna": "B"
+    },
+    {
+      "id": 403,
+      "pytanie": "Które z poniższych urządzeń w nomenklaturze podręcznikowej jest klasyfikowane wyłącznie jako urządzenie peryferyjne wejściowe (input device)?",
+      "opcje": {
+        "A": "Monitor",
+        "B": "Skaner płaski",
+        "C": "Urządzenie wielofunkcyjne"
+      },
+      "poprawna": "B"
+    },
+    {
+      "id": 404,
+      "pytanie": "Czym w teorii budowy komputerów jest stacja dokująca (docking station)?",
+      "opcje": {
+        "A": "Zewnętrznym modułem bateryjnym wydłużającym czas pracy laptopa",
+        "B": "Urządzeniem pozwalającym na szybkie połączenie laptopa z peryferiami stacjonarnymi (monitor, sieć, zasilanie) za pomocą jednego złącza",
+        "C": "Specjalną szafą serwerową do montażu dysków twardych hot-swap"
+      },
+      "poprawna": "B"
+    },
+    {
+      "id": 405,
+      "pytanie": "W żargonie informatycznym określenie 'skrętka' odnosi się bezpośrednio do:",
+      "opcje": {
+        "A": "Kabla miedzianego składającego się ze skręconych par przewodów (np. UTP, STP)",
+        "B": "Sposobu układania przewodów w korytach kablowych pod kątem 90 stopni",
+        "C": "Taśmy sygnałowej łączącej dysk twardy ATA z płytą główną"
+      },
+      "poprawna": "A"
+    },
+    {
+      "id": 406,
+      "pytanie": "Jak nazywa się wbudowana w systemy Windows Server technologia (hypervisor) firmy Microsoft służąca do tworzenia i zarządzania maszynami wirtualnymi?",
+      "opcje": {
+        "A": "VirtualBox",
+        "B": "Hyper-V",
+        "C": "VMware vSphere"
+      },
+      "poprawna": "B"
+    },
+    {
+      "id": 407,
+      "pytanie": "Jaki jest adres rozgłoszeniowy (broadcast) dla sieci o adresie 192.168.1.0 i masce 255.255.255.0?",
+      "opcje": {
+        "A": "192.168.1.1",
+        "B": "192.168.1.254",
+        "C": "192.168.1.255"
+      },
+      "poprawna": "C"
+    },
+    {
+      "id": 408,
+      "pytanie": "Który z poniższych adresów IP jest adresem z puli prywatnej (zgodnie z RFC 1918) stosowanym powszechnie w sieciach lokalnych (LAN)?",
+      "opcje": {
+        "A": "8.8.8.8",
+        "B": "10.0.12.45",
+        "C": "212.77.100.101"
+      },
+      "poprawna": "B"
+    },
+    {
+      "id": 409,
+      "pytanie": "Do jakiej kategorii urządzeń zaliczamy monitor komputerowy nieposiadający funkcji dotykowej?",
+      "opcje": {
+        "A": "Urządzenie peryferyjne wyjściowe (output device)",
+        "B": "Urządzenie peryferyjne wejściowe (input device)",
+        "C": "Urządzenie przetwarzania centralnego"
+      },
+      "poprawna": "A"
+    },
+    {
+      "id": 410,
+      "pytanie": "Jaką nazwę nosi technologia firmy Microsoft służąca do centralnego zarządzania tożsamością, uprawnieniami oraz komputerami w strukturze domenowej?",
+      "opcje": {
+        "A": "Active Directory (AD)",
+        "B": "Workgroup Configuration",
+        "C": "Microsoft Endpoint Manager"
+      },
+      "poprawna": "A"
+    },
+    {
+      "id": 411,
+      "pytanie": "Maska podsieci zapisana w notacji CIDR jako /24, w tradycyjnej notacji dziesiętnej ma postać:",
+      "opcje": {
+        "A": "255.255.0.0",
+        "B": "255.255.255.0",
+        "C": "255.255.255.240"
+      },
+      "poprawna": "B"
+    },
+    {
+      "id": 412,
+      "pytanie": "Złącze RJ-45 (Registered Jack 45) jest powszechnie wykorzystywane jako zakończenie przewodu typu:",
+      "opcje": {
+        "A": "Kabel światłowodowy jednomodowy",
+        "B": "Miedziany kabel sieciowy (skrętka)",
+        "C": "Kabel koncentryczny telewizji kablowej"
+      },
+      "poprawna": "B"
+    },
+    {
+      "id": 413,
+      "pytanie": "W żargonie technicznym pojęcie 'pingowanie' oznacza:",
+      "opcje": {
+        "A": "Sprawdzanie łączności sieciowej z danym hostem za pomocą protokołu ICMP",
+        "B": "Zrywanie sesji użytkownika w bazie danych",
+        "C": "Instalowanie poprawek systemowych w tle"
+      },
+      "poprawna": "A"
+    },
+    {
+      "id": 414,
+      "pytanie": "Jak nazywa się narzędzie Microsoftu wbudowane w systemy Windows Pro/Enterprise, służące do szyfrowania całych wolumenów dyskowych (ochrona przed wyciągnięciem dysku)?",
+      "opcje": {
+        "A": "Windows Defender",
+        "B": "BitLocker",
+        "C": "AppLocker"
+      },
+      "poprawna": "B"
+    },
+    {
+      "id": 415,
+      "pytanie": "Ile hostów (użytkowych adresów IP) można maksymalnie zaadresować w podsieci o masce /30 (255.255.255.252)?",
+      "opcje": {
+        "A": "4",
+        "B": "2",
+        "C": "1"
+      },
+      "poprawna": "B"
+    },
+    {
+      "id": 416,
+      "pytanie": "Podręcznikowa definicja pamięci RAM (Random Access Memory) mówi, że jest to pamięć:",
+      "opcje": {
+        "A": "Trwała, której zawartość nie znika po wyłączeniu zasilania",
+        "B": "Ulotna, służąca do przechowywania aktualnie przetwarzanych danych i kodu programów",
+        "C": "Przeznaczona wyłącznie do przechowywania kodu startowego płyty głównej"
+      },
+      "poprawna": "B"
+    },
+    {
+      "id": 417,
+      "pytanie": "Co w żargonie administratorów systemów Windows oznacza skrót 'GPO'?",
+      "opcje": {
+        "A": "General Processor Output - wyjście procesora",
+        "B": "Group Policy Object - Obiekt Zasad Grupy do konfiguracji środowiska",
+        "C": "Global Password Order - globalna kolejność haseł"
+      },
+      "poprawna": "B"
+    },
+    {
+      "id": 418,
+      "pytanie": "Który z poniższych adresów to tzw. adres pętli zwrotnej (loopback/localhost) używany do testowania stosu TCP/IP?",
+      "opcje": {
+        "A": "0.0.0.0",
+        "B": "127.0.0.1",
+        "C": "192.168.0.1"
+      },
+      "poprawna": "B"
+    },
+    {
+      "id": 419,
+      "pytanie": "W specyfikacji okablowania strukturalnego, skrót UTP oznacza przewód:",
+      "opcje": {
+        "A": "Ekranowany folią i siatką (Shielded)",
+        "B": "Nieekranowany (Unshielded Twisted Pair)",
+        "C": "Światłowodowy z pancerzem uniwersalnym"
+      },
+      "poprawna": "B"
+    },
+    {
+      "id": 420,
+      "pytanie": "Jak nazywa się domyślny, nowoczesny system plików stosowany w systemach Windows (od czasów Windows XP/7 do dziś) na dyskach twardych?",
+      "opcje": {
+        "A": "FAT32",
+        "B": "NTFS",
+        "C": "ext4"
+      },
+      "poprawna": "B"
+    },
+    {
+      "id": 421,
+      "pytanie": "Co oznacza skrót CPU w specyfikacji technicznej komputera?",
+      "opcje": {
+        "A": "Central Processing Unit - procesor główny",
+        "B": "Computer Power Supply - zasilacz",
+        "C": "Control Panel Utility - panel sterowania"
+      },
+      "poprawna": "A"
+    },
+    {
+      "id": 422,
+      "pytanie": "Czym jest 'patchcord' w infrastrukturze sieciowej urzędu?",
+      "opcje": {
+        "A": "Oprogramowaniem naprawczym instalowanym na serwerze",
+        "B": "Krótkim kablem połączeniowym (krosowym) łączącym np. komputer z gniazdkiem lub switch z patchpanelem",
+        "C": "Głównym kablem magistralnym biegnącym między piętrami"
+      },
+      "poprawna": "B"
+    },
+    {
+      "id": 423,
+      "pytanie": "Jaki protokół odpowiada za automatyczne przydzielanie adresów IP, maski oraz bramy domyślnej stacjom roboczym w biurach?",
+      "opcje": {
+        "A": "DNS",
+        "B": "DHCP",
+        "C": "FTP"
+      },
+      "poprawna": "B"
+    },
+    {
+      "id": 424,
+      "pytanie": "Jaką nazwę nosi technologia Microsoftu (protokół i aplikacja), która pozwala na zdalne połączenie graficzne z pulpitem innego komputera z systemem Windows?",
+      "opcje": {
+        "A": "SSH",
+        "B": "RDP (Remote Desktop Protocol)",
+        "C": "VNC"
+      },
+      "poprawna": "B"
+    },
+    {
+      "id": 425,
+      "pytanie": "Który z poniższych zapisów adresów IP jest niepoprawny w standardzie IPv4?",
+      "opcje": {
+        "A": "172.16.254.1",
+        "B": "192.168.1.300",
+        "C": "10.10.10.10"
+      },
+      "poprawna": "B"
+    },
+    {
+      "id": 426,
+      "pytanie": "Co to jest 'cienki klient' (thin client) w środowisku sieci urzędowej?",
+      "opcje": {
+        "A": "Komputer o małych gabarytach i ograniczonej mocy obliczeniowej, który większość operacji wykonuje na centralnym serwerze terminalowym",
+        "B": "Pracownik pionu IT o najmniejszym stażu pracy",
+        "C": "Oprogramowanie antywirusowe zużywające minimalne zasoby procesora"
+      },
+      "poprawna": "A"
+    },
+    {
+      "id": 427,
+      "pytanie": "W żargonie sieciowym urządzenie o nazwie 'brama domyślna' (Default Gateway) to najczęściej:",
+      "opcje": {
+        "A": "Serwer bazy danych",
+        "B": "Router, przez który komputery z sieci lokalnej komunikują się z innymi sieciami (np. z Internetem)",
+        "C": "Główny przełącznik na piętrze"
+      },
+      "poprawna": "B"
+    },
+    {
+      "id": 428,
+      "pytanie": "Jak nazywa się podstawowe, tekstowe polecenie systemowe w Windows służące do sprawdzenia konfiguracji kart sieciowych (w tym adresu IP i MAC)?",
+      "opcje": {
+        "A": "ifconfig",
+        "B": "ipconfig",
+        "C": "netstat"
+      },
+      "poprawna": "B"
+    },
+    {
+      "id": 429,
+      "pytanie": "W budowie płyt głównych skrót BIOS/UEFI odnosi się do:",
+      "opcje": {
+        "A": "Głównego chipu pamięci masowej SSD",
+        "B": "Oprogramowania układowego (firmware) odpowiedzialnego za rozruch komputera i test sprzętu (POST)",
+        "C": "Karty dźwiękowej zintegrowanej z procesorem"
+      },
+      "poprawna": "B"
+    },
+    {
+      "id": 430,
+      "pytanie": "Co informatycy potocznie nazywają 'szafą rack'?",
+      "opcje": {
+        "A": "Szafę metalową o standardowej szerokości montażowej 19 cali, przeznaczoną do instalacji serwerów i urządzeń sieciowych",
+        "B": "Magazyn na zużyte tonery i części zamienne",
+        "C": "Obudowę komputera stacjonarnego typu Tower"
+      },
+      "poprawna": "A"
+    }
+  ]

@@ -1,0 +1,302 @@
+[
+    {
+      "id": 501,
+      "pytanie": "Kto pełni funkcję Burmistrza Dzielnicy Bielany m.st. Warszawy?",
+      "opcje": {
+        "A": "Grzegorz Pietruczuk",
+        "B": "Rafał Trzaskowski",
+        "C": "Tomasz Mencina"
+      },
+      "poprawna": "A"
+    },
+    {
+      "id": 502,
+      "pytanie": "Gdzie znajduje się główna siedziba Urzędu Dzielnicy Bielany m.st. Warszawy?",
+      "opcje": {
+        "A": "ul. S. Żeromskiego 29",
+        "B": "ul. Marymoncka 1",
+        "C": "al. Komisji Edukacji Narodowej 61"
+      },
+      "poprawna": "A"
+    },
+    {
+      "id": 503,
+      "pytanie": "Jaki jest status prawny Urzędu Dzielnicy Bielany w strukturze organizacyjnej m.st. Warszawy?",
+      "opcje": {
+        "A": "Jest to samodzielna jednostka budżetowa posiadająca osobną osobowość prawną",
+        "B": "Nie posiada odrębnej osobowości prawnej i stanowi część jednego Urzędu m.st. Warszawy",
+        "C": "Jest spółką komunalną ze 100% udziałem miasta"
+      },
+      "poprawna": "B"
+    },
+    {
+      "id": 504,
+      "pytanie": "Kto wybiera Zarząd Dzielnicy Bielany (w tym Burmistrza Dzielnicy)?",
+      "opcje": {
+        "A": "Mieszkańcy dzielnicy w wyborach bezpośrednich",
+        "B": "Rada Dzielnicy Bielany",
+        "C": "Prezydent m.st. Warszawy"
+      },
+      "poprawna": "B"
+    },
+    {
+      "id": 505,
+      "pytanie": "Kim dla pracowników obsługi kasowej w Urzędzie Dzielnicy Bielany jest Prezydent m.st. Warszawy?",
+      "opcje": {
+        "A": "Zwierzchnikiem służbowym i kierownikiem całego Urzędu m.st. Warszawy",
+        "B": "Organem nadzoru bankowego",
+        "C": "Dyrektorem Izby Administracji Skarbowej"
+      },
+      "poprawna": "A"
+    },
+    {
+      "id": 506,
+      "pytanie": "Co w instrukcji kasowej oznacza pojęcie 'pogotowie kasowe'?",
+      "opcje": {
+        "A": "Maksymalna kwota gotówki, jaka może pozostać w kasie na koniec dnia na zabezpieczenie bieżących wypłat",
+        "B": "Ochrona fizyczna realizowana przez patrol interwencyjny",
+        "C": "Zapas czystych druków ścisłego zarachowania"
+      },
+      "poprawna": "A"
+    },
+    {
+      "id": 507,
+      "pytanie": "W przypadku ujawnienia w kasie banknotu co do którego istnieje podejrzenie sfałszowania, kasjer ma obowiązek:",
+      "opcje": {
+        "A": "Zwrócić banknot wpłacającemu i odmówić przyjęcia wpłaty",
+        "B": "Zatrzymać banknot za pokwitowaniem, sporządzić protokół i powiadomić Policję",
+        "C": "Zniszczyć banknot na miejscu w obecności świadka"
+      },
+      "poprawna": "B"
+    },
+    {
+      "id": 508,
+      "pytanie": "Dowód kasowy KP (Kasa Przyjmie) jest dokumentem stanowiącym:",
+      "opcje": {
+        "A": "Zewnętrzny obcy dowód księgowy",
+        "B": "Wewnętrzny dowód kasowy potwierdzający przyjęcie gotówki do kasy urzędu",
+        "C": "Polecenie przelewu bankowego"
+      },
+      "poprawna": "B"
+    },
+    {
+      "id": 509,
+      "pytanie": "Pełna nazwa skrótu 'KW' używanego przy wypłacie środków z kasy urzędu to:",
+      "opcje": {
+        "A": "Kasa Wypłaci",
+        "B": "Kasa Wyda",
+        "C": "Kwit Wypłaty"
+      },
+      "poprawna": "B"
+    },
+    {
+      "id": 510,
+      "pytanie": "Jak należy postąpić z ujawnioną na koniec dnia niezidentyfikowaną nadwyżką kasową?",
+      "opcje": {
+        "A": "Kasjer zatrzymuje nadwyżkę jako prywatną premię",
+        "B": "Należy zaksięgować ją na dochody budżetowe urzędu po wyjaśnieniu przyczyn",
+        "C": "Pomniejsza się o tę kwotę raport kasowy z dnia następnego"
+      },
+      "poprawna": "B"
+    },
+    {
+      "id": 511,
+      "pytanie": "W przypadku powstania zawinionego niedoboru kasowego, odpowiedzialność za brakujące środki ponosi:",
+      "opcje": {
+        "A": "Urząd Dzielnicy z rezerwy ogólnej",
+        "B": "Kasjer na podstawie podpisanej deklaracji o odpowiedzialności materialnej",
+        "C": "Ochrona budynku urzędu"
+      },
+      "poprawna": "B"
+    },
+    {
+      "id": 512,
+      "pytanie": "Jak często sporządza się i zamyka Raport Kasowy w urzędzie?",
+      "opcje": {
+        "A": "Raz w miesiącu",
+        "B": "Codziennie na koniec dnia pracy kasy (lub za dany okres, jeśli w danym dniu nie było obrotów)",
+        "C": "Raz w roku przed inwentaryzacją roczną"
+      },
+      "poprawna": "B"
+    },
+    {
+      "id": 513,
+      "pytanie": "Czym są 'druki ścisłego zarachowania' w pracy stanowiska kasowego?",
+      "opcje": {
+        "A": "Formularze (np. kwitariusze, dowody KP/KW) podlegające ilościowej i numerowanej ewidencji od wydania do rozliczenia",
+        "B": "Dowolne kartki papieru A4 z pieczątką urzędu",
+        "C": "Instrukcje BHP i ppoż. wiszące w kasie"
+      },
+      "poprawna": "A"
+    },
+    {
+      "id": 514,
+      "pytanie": "Zgodnie z ustawą o opłacie skarbowej, kiedy powstaje obowiązek zapłaty opłaty skarbowej od dokonania czynności urzędowej?",
+      "opcje": {
+        "A": "Z chwilą złożenia wniosku o dokonanie czynności urzędowej",
+        "B": "Po 14 dniach od wydania decyzji",
+        "C": "Na koniec kwartału kalendarzowego"
+      },
+      "poprawna": "A"
+    },
+    {
+      "id": 515,
+      "pytanie": "Który organ jest organem podatkowym właściwym w sprawach podatku od nieruchomości od osób fizycznych na Bielanach?",
+      "opcje": {
+        "A": "Burmistrz Dzielnicy Bielany",
+        "B": "Prezydent m.st. Warszawy",
+        "C": "Naczelnik Urzędu Skarbowego Warszawa-Bielany"
+      },
+      "poprawna": "B"
+    },
+    {
+      "id": 516,
+      "pytanie": "W ilu ratach osoby fizyczne płacą podatek od nieruchomości, jeśli roczna kwota podatku przekracza 100 zł?",
+      "opcje": {
+        "A": "W 4 ratach (do 15 marca, 15 maja, 15 września i 15 listopada)",
+        "B": "Co miesiąc do 10. dnia miesiąca",
+        "C": "W 2 ratach (do 31 marca i 30 września)"
+      },
+      "poprawna": "A"
+    },
+    {
+      "id": 517,
+      "pytanie": "Jeżeli kwota podatku od nieruchomości na dany rok nie przekracza 100 zł, podatek jest płatny:",
+      "opcje": {
+        "A": "W dwóch równych ratach",
+        "B": "Jednorazowo w terminie płatności pierwszej raty (do 15 marca)",
+        "C": "Podatek zostaje umorzony z mocy prawa"
+      },
+      "poprawna": "B"
+    },
+    {
+      "id": 518,
+      "pytanie": "Zgodnie z Ordynacją podatkową, jeżeli termin płatności przypadnie na sobotę lub dzień ustawowo wolny od pracy, za termin płatności uważa się:",
+      "opcje": {
+        "A": "Ostatni dzień roboczy poprzedzający ten dzień",
+        "B": "Pierwszy dzień roboczy następujący po dniu lub dniach wolnych",
+        "C": "Termin ulega wydłużeniu o 14 dni"
+      },
+      "poprawna": "B"
+    },
+    {
+      "id": 519,
+      "pytanie": "Co uważa się za dzień zapłaty podatku lub opłaty w przypadku wpłaty gotówkowej dokonanej w kasie urzędu?",
+      "opcje": {
+        "A": "Dzień wpłacenia kwoty w kasie organu podatkowego",
+        "B": "Dzień przekazania gotówki przez kasjera do banku",
+        "C": "Dzień wpływu środków na rachunek w NBP"
+      },
+      "poprawna": "A"
+    },
+    {
+      "id": 520,
+      "pytanie": "Od jakiego momentu nalicza się odsetki za zwłokę od zaległości podatkowych?",
+      "opcje": {
+        "A": "Od dnia następującego po dniu upływu terminu płatności",
+        "B": "Od pierwszego dnia następnego miesiąca kalendarzowego",
+        "C": "Po wysłaniu drugiego upomnienia do podatnika"
+      },
+      "poprawna": "A"
+    },
+    {
+      "id": 521,
+      "pytanie": "Czy kasjer w kasie urzędu ma prawo odmówić przyjęcia wpłaty w monetach (bilonie)?",
+      "opcje": {
+        "A": "Tak, jeśli wpłata składa się z więcej niż 50 monet",
+        "B": "Nie, polskie znaki pieniężne emitowane przez NBP są prawnym środkiem płatniczym i muszą być przyjmowane",
+        "C": "Tak, w kasie urzędu przyjmuje się wyłącznie banknoty"
+      },
+      "poprawna": "B"
+    },
+    {
+      "id": 522,
+      "pytanie": "Co stanowi oficjalny dowód zapłaty wydawany interesantowi przy wpłacie gotówkowej w kasie urzędu?",
+      "opcje": {
+        "A": "Pokwitowanie z kasy (systemowy wydruk lub kwitariusz z pieczęcią i podpisem kasjera)",
+        "B": "Pisemne oświadczenie własnoręczne interesanta",
+        "C": "Protokół odbioru dokumentów"
+      },
+      "poprawna": "A"
+    },
+    {
+      "id": 523,
+      "pytanie": "Na czym polega inwentaryzacja kasy urzędu?",
+      "opcje": {
+        "A": "Na spisie z natury faktycznego stanu gotówki i papierów wartościowych oraz porównaniu go ze stanem księgowym",
+        "B": "Na wymianie kasy pancernej na nowy model",
+        "C": "Na przesłaniu raportu do Urzędu Skarbowego"
+      },
+      "poprawna": "A"
+    },
+    {
+      "id": 524,
+      "pytanie": "W opłacie komunikacyjnej (np. rejestracja pojazdu) w kasie urzędu pobierana jest także opłata ewidencyjna. Na jaki cel jest przeznaczana?",
+      "opcje": {
+        "A": "Na utrzymanie i rozwój Centralnej Ewidencji Pojazdów i Kierowców (CEPiK)",
+        "B": "Na budowę parkingów na terenie Bielan",
+        "C": "Na zakup sprzętu komputerowego dla stanowisk kasowych"
+      },
+      "poprawna": "A"
+    },
+    {
+      "id": 525,
+      "pytanie": "Na jakiej podstawie kasjer dokonuje wypłaty środków z kasy (np. zwrotu nadpłaty podatku)?",
+      "opcje": {
+        "A": "Na podstawie zatwierdzonego pod względem merytorycznym i formalno-rachunkowym dowodu źródłowego oraz dokumentu KW",
+        "B": "Na podstawie ustnego polecenia interesanta przy okienku",
+        "C": "Na podstawie wiadomości SMS wysłanej przez podatnika"
+      },
+      "poprawna": "A"
+    },
+    {
+      "id": 526,
+      "pytanie": "Jaki charakterystyczny kompleks leśny oraz uczelnia wyższa znajdują się w Dzielnicy Bielany?",
+      "opcje": {
+        "A": "Las Bielański oraz Akademia Wychowania Fizycznego (AWF)",
+        "B": "Park Szczęśliwicki oraz Politechnika Warszawska",
+        "C": "Las Kabacki oraz SGGW"
+      },
+      "poprawna": "A"
+    },
+    {
+      "id": 527,
+      "pytanie": "Na podstawie których przepisów kasjer podpisać musi deklarację odpowiedzialności materialnej za powierzone mienie?",
+      "opcje": {
+        "A": "Kodeksu Pracy",
+        "B": "Ustawy o prawach konsumenta",
+        "C": "Kodeksu Cywilnego (umowa o dzieło)"
+      },
+      "poprawna": "A"
+    },
+    {
+      "id": 528,
+      "pytanie": "Przyjmowanie wpłat kartą płatniczą lub kodem BLIK na stanowisku kasowym w urzędzie określane jest jako:",
+      "opcje": {
+        "A": "Obrót bezgotówkowy",
+        "B": "Obrót towarowy",
+        "C": "Depozyt kasowy"
+      },
+      "poprawna": "A"
+    },
+    {
+      "id": 529,
+      "pytanie": "Kto wydaje zaświadczenie o niezaleganiu w podatkach lokalnych lub stwierdzające stan zaległości (często opłacane w kasie)?",
+      "opcje": {
+        "A": "Właściwy organ podatkowy na wniosek podatnika",
+        "B": "Bank prowadzący obsługę rzutową urzędu",
+        "C": "Komornik sądowy"
+      },
+      "poprawna": "A"
+    },
+    {
+      "id": 530,
+      "pytanie": "Czym charakteryzuje się stanowisko kasowe pod względem bezpieczeństwa fizycznego w urzędzie?",
+      "opcje": {
+        "A": "Musi posiadać zabezpieczenia techniczne (np. szyba atestowana, system alarmowy/przycisk napadowy, bezpieczna kaseta/sejf)",
+        "B": "Może być dowolnym biurkiem na otwartej przestrzeni (Open Space)",
+        "C": "Nie wymaga żadnych środków ochrony, jeśli w budynku jest ochroniarz"
+      },
+      "poprawna": "A"
+    }
+  ]

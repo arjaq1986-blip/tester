@@ -1,0 +1,502 @@
+[
+    {
+      "id": 201,
+      "pytanie": "Zgodnie z Rozporządzeniem w sprawie Krajowych Ram Interoperacyjności (KRI), jak często podmiot publiczny (np. Urząd Dzielnicy) ma obowiązek przeprowadzać okresowy audyt bezpieczeństwa informacji?",
+      "opcje": {
+        "A": "Przynajmniej raz w roku",
+        "B": "Przynajmniej raz na 2 lata",
+        "C": "Przynajmniej raz na 3 lata"
+      },
+      "poprawna": "A"
+    },
+    {
+      "id": 202,
+      "pytanie": "W celu bezpiecznego odizolowania sieci publicznej dla interesantów (Hotspot Wi-Fi) od wewnętrznej sieci urzędowej w lokalizacji KEN 61, administrator powinien wdrożyć mechanizm:",
+      "opcje": {
+        "A": "Agregacji linków (LACP / EtherChannel)",
+        "B": "Wirtualnych sieci lokalnych (VLAN) na przełącznikach warstwy 2/3",
+        "C": "Dynamicznego routingu opartego o protokół OSPF"
+      },
+      "poprawna": "B"
+    },
+    {
+      "id": 203,
+      "pytanie": "Zgodnie z ogólnym rozporządzeniem o ochronie danych (RODO), administrator danych w urzędzie musi zgłosić naruszenie ochrony danych osobowych do UODO bez zbędnej zwłoki, nie później niż w ciągu:",
+      "opcje": {
+        "A": "24 godzin od stwierdzenia naruszenia",
+        "B": "48 godzin od stwierdzenia naruszenia",
+        "C": "72 godzin od stwierdzenia naruszenia"
+      },
+      "poprawna": "C"
+    },
+    {
+      "id": 204,
+      "pytanie": "Które narzędzie w środowisku Active Directory (AD) pozwala na automatyczne wymuszenie polityki złożoności haseł, blokowania kont oraz mapowania dysków sieciowych na stacjach roboczych urzędników?",
+      "opcje": {
+        "A": "Group Policy Object (GPO)",
+        "B": "Active Directory Sites and Services",
+        "C": "Windows Server Update Services (WSUS)"
+      },
+      "poprawna": "A"
+    },
+    {
+      "id": 205,
+      "pytanie": "Zaawansowana strategia backupu systemów urzędowych opiera się na regule 3-2-1. Co ona oznacza w praktyce inżynierskiej?",
+      "opcje": {
+        "A": "3 różne nośniki, 2 kopie lokalne, 1 kopia u zewnętrznego dostawcy",
+        "B": "3 kopie danych, 2 różne rodzaje nośników, 1 kopia w bezpiecznej lokalizacji poza urzędem",
+        "C": "3 dni retencji, 2 serwery produkcyjne, 1 macierz zapasowa"
+      },
+      "poprawna": "B"
+    },
+    {
+      "id": 206,
+      "pytanie": "Jaki rekord w konfiguracji strefy DNS odpowiada bezpośrednio za mapowanie nazwy domenowej urzędu (np. ursynow.um.warszawa.pl) na adres IPv4 serwera?",
+      "opcje": {
+        "A": "Rekord AAAA",
+        "B": "Rekord A",
+        "C": "Rekord CNAME"
+      },
+      "poprawna": "B"
+    },
+    {
+      "id": 207,
+      "pytanie": "W kontekście Ustawy o Krajowym Systemie Cyberbezpieczeństwa (KSC), który zespół pełni rolę CSIRT właściwego dla sektora administracji samorządowej w Polsce?",
+      "opcje": {
+        "A": "CSIRT NASK",
+        "B": "CSIRT GOV (Szef Agencji Bezpieczeństwa Wewnętrznego)",
+        "C": "CSIRT MON"
+      },
+      "poprawna": "B"
+    },
+    {
+      "id": 208,
+      "pytanie": "W systemach telefonii IP (VoIP) wdrożonych w strukturach m.st. Warszawy, protokół SIP (Session Initiation Protocol) odpowiada za:",
+      "opcje": {
+        "A": "Zestawianie, modyfikowanie i kończenie sesji połączeń multimedialnych",
+        "B": "Kodowanie i kompresowanie sygnału analogowego na cyfrowy (kodek)",
+        "C": "Bezpośredni transport strumienia audio w czasie rzeczywistym"
+      },
+      "poprawna": "A"
+    },
+    {
+      "id": 209,
+      "pytanie": "Zgodnie z klasyfikacją budżetową JST, wydatki na zakup licencji, asysty technicznej oraz bieżące wsparcie systemów teleinformatycznych urzędu klasyfikuje się w paragrafie:",
+      "opcje": {
+        "A": "4210 (Zakup materiałów i wyposażenia)",
+        "B": "4300 (Zakup usług pozostałych)",
+        "C": "6060 (Wydatki na zakupy inwestycyjne jednostek budżetowych)"
+      },
+      "poprawna": "B"
+    },
+    {
+      "id": 210,
+      "pytanie": "Maksymalna dopuszczalna długość całego kanału transmisyjnego (channel) dla miedzianego kabla ethernetowego (skrętki UTP Kat. 6) zasilającego stację roboczą wynosi:",
+      "opcje": {
+        "A": "90 metrów",
+        "B": "100 metrów",
+        "C": "150 metrów"
+      },
+      "poprawna": "B"
+    },
+    {
+      "id": 211,
+      "pytanie": "Który z poniższych protokołów jest domyślnie wykorzystywany w architekturze Active Directory do wzajemnego i bezpiecznego uwierzytelniania użytkownika i komputera w domenie?",
+      "opcje": {
+        "A": "NTLMv2",
+        "B": "Kerberos",
+        "C": "LDAP"
+      },
+      "poprawna": "B"
+    },
+    {
+      "id": 212,
+      "pytanie": "Ustawa o dostępności cyfrowej stron internetowych i aplikacji mobilnych podmiotów publicznych nakłada na urzędy dzielnic obowiązek dostosowania systemów WWW do wytycznych standardu:",
+      "opcje": {
+        "A": "WCAG 2.1 na poziomie AA",
+        "B": "WCAG 2.0 na poziomie A",
+        "C": "ISO/IEC 27001"
+      },
+      "poprawna": "A"
+    },
+    {
+      "id": 213,
+      "pytanie": "Podczas diagnostyki sieci LAN w sali 136 referent zauważył adres IP stacji roboczej `169.254.12.34`. O czym świadczy ten stan?",
+      "opcje": {
+        "A": "Stacja poprawnie pobrała adres z serwera DHCP urzędu",
+        "B": "Wystąpił problem z komunikacją z serwerem DHCP i system przypisał adres APIPA",
+        "C": "Adres należy do dedykowanej puli routingu statycznego wewnątrz urzędu"
+      },
+      "poprawna": "B"
+    },
+    {
+      "id": 214,
+      "pytanie": "Które oprogramowanie zaliczamy do tzw. Hypervisorów Typu 1 (bare-metal), stosowanych w profesjonalnych serwerowniach JST do wirtualizacji środowisk sieciowych?",
+      "opcje": {
+        "A": "Oracle VirtualBox / VMware Workstation",
+        "B": "VMware ESXi / Microsoft Hyper-V Server",
+        "C": "Docker Engine / Kubernetes"
+      },
+      "poprawna": "B"
+    },
+    {
+      "id": 215,
+      "pytanie": "Zgodnie z normami bezpieczeństwa fizycznego serwerowni, automatyczny system gaszenia pożaru w głównej węźle teletechnicznym urzędu powinien wykorzystywać:",
+      "opcje": {
+        "A": "Gazy obojętne lub syntetyczne (np. Inergen, Novec 1230)",
+        "B": "Zraszacze wodne o opóźnionym działaniu (Pre-action)",
+        "C": "Proszki gaśnicze typu ABC pod wysokim ciśnieniem"
+      },
+      "poprawna": "A"
+    },
+    {
+        "id": 216,
+        "pytanie": "Który system teleinformatyczny jest obecnie wdrażany jako jednolity standard do elektronicznego zarządzania dokumentacją i obsługi spraw w podmiotach administracji publicznej w Polsce?",
+        "opcje": {
+          "A": "EZD RP",
+          "B": "ePUAP2",
+          "C": "SEAP"
+        },
+        "poprawna": "A"
+      },
+      {
+        "id": 217,
+        "pytanie": "Dla sieciowych drukarek biurowych i urządzeń wielofunkcyjnych na piętrze I urzędu, najlepszą praktyką inżynierską w zakresie adresacji IP jest zastosowanie:",
+        "opcje": {
+          "A": "Pełnego, dynamicznego przydziału z puli DHCP bez żadnych ograniczeń",
+          "B": "Statycznej adresacji IP lub rezerwacji adresu MAC na serwerze DHCP",
+          "C": "Adresacji link-local (APIPA) w celu odizolowania od internetu"
+        },
+        "poprawna": "B"
+      },
+      {
+        "id": 218,
+        "pytanie": "Który poziom macierzy RAID pozwala na bezawaryjną pracę serwera bazy danych urzędu przy jednoczesnym uszkodzeniu maksymalnie dwóch dowolnych dysków twardych?",
+        "opcje": {
+          "A": "RAID 5",
+          "B": "RAID 6",
+          "C": "RAID 10"
+        },
+        "poprawna": "B"
+      },
+      {
+        "id": 219,
+        "pytanie": "Do połączenia głównego punktu dystrybucyjnego (MDF) z piętrowym punktem dystrybucyjnym (IDF) na odległość 80 metrów w celu uzyskania szkieletu sieci 10 Gbps, optymalnym i ekonomicznym wyborem medium będzie światłowód:",
+        "opcje": {
+          "A": "Jednomodowy (SMF)",
+          "B": "Wielomodowy (MMF) klasy OM3 lub OM4",
+          "C": "Dowolny kabel miedziany kat. 5e w technologii PoE"
+        },
+        "poprawna": "B"
+      },
+      {
+        "id": 220,
+        "pytanie": "Który dokument określa ramy prawne i wytyczne dla struktury organizacyjnej oraz bezpieczeństwa systemów IT we wszystkich jednostkach m.st. Warszawy?",
+        "opcje": {
+          "A": "Zarządzenie Prezydenta m.st. Warszawy w sprawie Polityki Bezpieczeństwa Informacji",
+          "B": "Uchwała Rady Dzielnicy Ursynów w sprawie cyfryzacji",
+          "C": "Regulamin Organizacyjny Urzędu Dzielnicy Ursynów"
+        },
+        "poprawna": "A"
+      },
+      {
+        "id": 221,
+        "pytanie": "Integracja systemów dziedzinowych urzędu z platformą ePUAP w celu automatycznego pobierania pism (UPP, UPK) realizowana jest najczęściej za pomocą usług sieciowych opartych o standard:",
+        "opcje": {
+          "A": "SOAP/WSDL z szyfrowaniem WS-Security",
+          "B": "Czysty, nieszyfrowany FTP",
+          "C": "Telnet z autoryzacją CHAP"
+        },
+        "poprawna": "A"
+      },
+      {
+        "id": 222,
+        "pytanie": "Ile adresów IP dla stacji roboczych (hostów) można maksymalnie przydzielić w standardowej podsieci o masce /24 (255.255.255.0)?",
+        "opcje": {
+          "A": "256",
+          "B": "254",
+          "C": "252"
+        },
+        "poprawna": "B"
+      },
+      {
+        "id": 223,
+        "pytanie": "Podczas konfiguracji reguł zapory sieciowej (firewalla) dla bezpiecznego dostępu do portalu pracowniczego przez HTTPS, należy otworzyć ruch na porcie wychodzącym:",
+        "opcje": {
+          "A": "80",
+          "B": "443",
+          "C": "8080"
+        },
+        "poprawna": "B"
+      },
+      {
+        "id": 224,
+        "pytanie": "Które rozwiązanie pozwala na centralizację, korelację i bezpieczne przechowywanie logów zdarzeń z serwerów i przełączników urzędu, spełniając wymogi audytowe KRI?",
+        "opcje": {
+          "A": "Serwer Syslog / system klasy SIEM",
+          "B": "Serwer FTP z rotacją plików tekstowych",
+          "C": "Centralny Rejestr Środków Trwałych"
+        },
+        "poprawna": "A"
+      },
+      {
+        "id": 225,
+        "pytanie": "Aby zabezpieczyć dane na laptopach urzędników pracujących mobilnie przed nieuprawnionym odczytem w przypadku kradzieży sprzętu, należy wdrożyć:",
+        "opcje": {
+          "A": "Szyfrowanie dysków (np. BitLocker) powiązane z modułem TPM",
+          "B": "Silne hasło użytkownika w systemie Windows",
+          "C": "Blokadę mechaniczną Kensington Lock w biosie"
+        },
+        "poprawna": "A"
+      },
+      {
+        "id": 226,
+        "pytanie": "W głównej serwerowni Urzędu Dzielnicy Ursynów krytyczne serwery powinny być zasilane z zasilacza UPS działającego w topologii:",
+        "opcje": {
+          "A": "Offline (VFD)",
+          "B": "Line-interactive (VI)",
+          "C": "Online z podwójną konwersją (VFI)"
+        },
+        "poprawna": "C"
+      },
+      {
+        "id": 227,
+        "pytanie": "Urzędnik zgłasza telefonicznie, że otrzymał e-mail z prośbą o pilną zmianę hasła do systemu kadrowego pod przesłanym linkiem. Jakie działanie referenta IT jest poprawne?",
+        "opcje": {
+          "A": "Nakazanie urzędnikowi natychmiastowego kliknięcia i zmiany hasła",
+          "B": "Zidentyfikowanie wiadomości jako próby phishingu, zablokowanie nadawcy na bramie antyspamowej i zabezpieczenie próbki",
+          "C": "Zignorowanie zgłoszenia, jeśli system antywirusowy nie podniósł alarmu"
+        },
+        "poprawna": "B"
+      },
+      {
+        "id": 228,
+        "pytanie": "Który mechanizm bezpieczeństwa warstwy 2 (Data Link) zapobiega podłączeniu nieautoryzowanego komputera do gniazdka sieciowego w sali konferencyjnej urzędu?",
+        "opcje": {
+          "A": "Uwierzytelnianie 802.1X (Port-based Network Access Control)",
+          "B": "Protokół Spanning Tree (STP)",
+          "C": "Filtrowanie tras w protokole BGP"
+        },
+        "poprawna": "A"
+      },
+      {
+        "id": 229,
+        "pytanie": "W celu centralnego zarządzania, testowania i harmonogramowania instalacji poprawek bezpieczeństwa na systemach Windows w sieci urzędu, stosuje się usługę:",
+        "opcje": {
+          "A": "WSUS (Windows Server Update Services)",
+          "B": "WAPD (Windows Automated Patch Deployment)",
+          "C": "Active Directory Administrative Center"
+        },
+        "poprawna": "A"
+      },
+      {
+        "id": 230,
+        "pytanie": "Narzędzie systemowe `ping` w celu weryfikacji drogi pakietów i dostępności hosta w sieci wykorzystuje komunikaty protokołu:",
+        "opcje": {
+          "A": "TCP",
+          "B": "UDP",
+          "C": "ICMP"
+        },
+        "poprawna": "C"
+      },
+      {
+        "id": 231,
+        "pytanie": "Zasada minimalizacji danych w RODO oznacza w praktyce IT, że systemy informatyczne urzędu powinny:",
+        "opcje": {
+          "A": "Przetwarzać tylko te dane osobowe, które są niezbędne do osiągnięcia celu przetwarzania",
+          "B": "Przechowywać dane osobowe maksymalnie przez okres 12 miesięcy",
+          "C": "Udostępniać wszystkie dane każdemu zalogowanemu pracownikowi urzędu"
+        },
+        "poprawna": "A"
+      },
+      {
+        "id": 232,
+        "pytanie": "Rozszerzenie protokołu DNS znane jako DNSSEC chroni infrastrukturę sieciową urzędu przed:",
+        "opcje": {
+          "A": "Atakami typu DoS/DDoS na pasmo internetowe",
+          "B": "Sfałszowaniem odpowiedzi DNS (DNS spoofing / cache poisoning)",
+          "C": "Nieautoryzowanym transferem strefy przez użytkowników lokalnych"
+        },
+        "poprawna": "B"
+      },
+      {
+        "id": 233,
+        "pytanie": "Nowoczesne zapory sieciowe typu NGFW (Next-Generation Firewall) różnią się od tradycyjnych stanowych firewalli (Stateful) tym, że potrafią filtrować ruch na poziomie:",
+        "opcje": {
+          "A": "Wyłącznie warstwy transportowej (porty TCP/UDP)",
+          "B": "Warstwy aplikacji (L7) oraz identyfikować konkretnych użytkowników i aplikacje",
+          "C": "Wyłącznie warstwy sieciowej (adresy IP źródła i celu)"
+        },
+        "poprawna": "B"
+      },
+      {
+        "id": 234,
+        "pytanie": "Do realizacji bezpiecznych, szyfrowanych połączeń VPN dla pracowników Urzędu Dzielnicy wykonujących pracę zdalną, powszechnie stosuje się protokół:",
+        "opcje": {
+          "A": "IPsec (np. z IKEv2) lub TLS/SSL (np. OpenVPN, AnyConnect)",
+          "B": "PPTP z szyfrowaniem MPPE",
+          "C": "HTTP z uwierzytelnianiem Basic"
+        },
+        "poprawna": "A"
+      },
+      {
+        "id": 235,
+        "pytanie": "Która rola FSMO (Flexible Single Master Operation) w strukturze Active Directory odpowiada za zapewnienie unikalności identyfikatorów SID dla nowo tworzonych kont obiektów w domenie urzędu?",
+        "opcje": {
+          "A": "Schema Master",
+          "B": "PDC Emulator",
+          "C": "RID Master"
+        },
+        "poprawna": "C"
+      },
+      {
+        "id": 236,
+        "pytanie": "W ramach publicznej usługi e-Doręczeń, oficjalnym i prawnie wiążącym adresem do doręczeń elektronicznych dla podmiotów publicznych jest adres typu:",
+        "opcje": {
+          "A": "ADE (Adres Doręczeń Elektronicznych) zarejestrowany w bazie PURDE",
+          "B": "Dowolny adres e-mail w domenie @um.warszawa.pl",
+          "C": "Skrytka ESP na platformie ePUAP starej generacji"
+        },
+        "poprawna": "A"
+      },
+      {
+        "id": 237,
+        "pytanie": "W szafie rack w sali teletechnicznej, panel krosowniczy (patch panel) służy do:",
+        "opcje": {
+          "A": "Zarządzania zasilaniem urządzeń aktywnych",
+          "B": "Zakończenia okablowania strukturalnego biegnącego z gniazdek na korytarzach i w biurach",
+          "C": "Konwersji sygnału światłowodowego na sygnał miedziany"
+        },
+        "poprawna": "B"
+      },
+      {
+        "id": 238,
+        "pytanie": "Aby zapewnić wysoką jakość połączeń głosowych w telefonach VoIP urzędu i zapobiec rwaniu dźwięku podczas pobierania dużych plików przez komputery, należy wdrożyć:",
+        "opcje": {
+          "A": "Mechanizmy QoS (Quality of Service) i priorytetyzację pakietów (np. DSCP / CoS)",
+          "B": "Szybsze dyski twarde SSD w centrali PBX",
+          "C": "Dodatkowe routingi statyczne dla każdego aparatu telefonicznego"
+        },
+        "poprawna": "A"
+      },
+      {
+        "id": 239,
+        "pytanie": "Najbardziej efektywnym sposobem masowego podłączenia nowej sieciowej drukarki departamentowej dla 40 urzędników w domenie Windows jest:",
+        "opcje": {
+          "A": "Osobiste podejście do każdego komputera i ręczna instalacja sterownika z pendrive'a",
+          "B": "Opublikowanie drukarki w Active Directory i jej dystrybucja za pomocą GPO (Group Policy)",
+          "C": "Wysyłanie instrukcji krok po kroku do pracowników za pośrednictwem poczty e-mail"
+        },
+        "poprawna": "B"
+      },
+      {
+        "id": 240,
+        "pytanie": "Na stacji roboczej urzędnika wykryto złośliwe oprogramowanie typu Ransomware, które rozpoczęło szyfrowanie plików na dysku lokalnym. Pierwszym krokiem referenta IT powinno być:",
+        "opcje": {
+          "A": "Fizyczne odłączenie komputera od sieci LAN/Wi-Fi w celu zminimalizowania ryzyka infekcji sieci i udziałów sieciowych",
+          "B": "Uruchomienie pełnego skanowania systemu bez przerywania pracy użytkownika",
+          "C": "Zrestartowanie komputera i zalogowanie się na konto lokalnego Administratora"
+        },
+        "poprawna": "A"
+      },
+      {
+        "id": 241,
+        "pytanie": "Podstawowym zadaniem systemów klasy SIEM w architekturze bezpieczeństwa teleinformatycznego JST jest:",
+        "opcje": {
+          "A": "Automatyczne blokowanie spamu przychodzącego na skrzynki urzędu",
+          "B": "Agregacja, analiza i korelacja w czasie rzeczywistym zdarzeń bezpieczeństwa z wielu różnych źródeł",
+          "C": "Zarządzanie licencjami oprogramowania biurowego"
+        },
+        "poprawna": "B"
+      },
+      {
+        "id": 242,
+        "pytanie": "Norma ISO/IEC 27001, będąca podstawą do budowy Systemu Zarządzania Bezpieczeństwem Informacji (SZBI) w urzędach, opiera się na cyklu ciągłego doskonalenia o nazwie:",
+        "opcje": {
+          "A": "Cykl PDCA (Plan-Do-Check-Act)",
+          "B": "Model kaskadowy (Waterfall)",
+          "C": "Metodyka Agile SCRUM"
+        },
+        "poprawna": "A"
+      },
+      {
+        "id": 243,
+        "pytanie": "W celu zapewnienia najwyższego poziomu bezpieczeństwa sieci bezprzewodowej dla urządzeń służbowych urzędu, należy skonfigurować standard zabezpieczeń:",
+        "opcje": {
+          "A": "WPA2 Personal (PSK)",
+          "B": "WPA3 Enterprise (z uwierzytelnianiem 802.1X/RADIUS)",
+          "C": "WEP z rotacją kluczy 128-bitowych"
+        },
+        "poprawna": "B"
+      },
+      {
+        "id": 244,
+        "pytanie": "Które polecenie w systemach Linux (wykorzystywanych m.in. jako serwery bazodanowe lub sieciowe w urzędach) służy do sprawdzenia zajętości przestrzeni dyskowej w czytelny dla człowieka sposób?",
+        "opcje": {
+          "A": "top -o",
+          "B": "df -h",
+          "C": "ls -la"
+        },
+        "poprawna": "B"
+      },
+      {
+        "id": 245,
+        "pytanie": "W bazach danych MS SQL Server, kopia bezpieczeństwa, która rejestruje wyłącznie zmiany dokonane od momentu wykonania ostatniej pełnej kopii zapasowej, to:",
+        "opcje": {
+          "A": "Kopia różnicowa (Differential Backup)",
+          "B": "Kopia przyrostowa logu transakcji (Transaction Log Backup)",
+          "C": "Kopia pełna (Full Backup)"
+        },
+        "poprawna": "A"
+      },
+      {
+        "id": 246,
+        "pytanie": "Komenda `ipconfig /flushdns` wykonana w wierszu poleceń systemu Windows na stacji roboczej urzędnika służy do:",
+        "opcje": {
+          "A": "Wyczyszczenia pamięci podręcznej programu rozpoznawania nazw DNS na tym komputerze",
+          "B": "Pobrania nowego adresu IP z serwera DHCP",
+          "C": "Zresetowania ustawień karty sieciowej do konfiguracji fabrycznej"
+        },
+        "poprawna": "A"
+      },
+      {
+        "id": 247,
+        "pytanie": "Strona Biuletynu Informacji Publicznej (BIP) Urzędu Dzielnicy, zgodnie z polskim prawem, musi funkcjonować w sposób ciągły, a czas ewentualnej przerwy technicznej powinien być:",
+        "opcje": {
+          "A": "Ograniczony do minimum i planowany najlepiej w godzinach nocnych lub dniach wolnych od pracy",
+          "B": "Zgłaszany każdorazowo do Ministerstwa Cyfryzacji z wyprzedzeniem 30 dni",
+          "C": "Dowolny, o ile na stronie głównej wisi stosowny komunikat tekstowy"
+        },
+        "poprawna": "A"
+      },
+      {
+        "id": 248,
+        "pytanie": "Zgodnie z Krajowymi Ramami Interoperacyjności, dostęp personelu IT do systemów operacyjnych serwerów urzędu o krytycznym znaczeniu powinien być zabezpieczony przy pomocy:",
+        "opcje": {
+          "A": "Uwierzytelniania wieloskładnikowego (MFA / 2FA)",
+          "B": "Hasła składającego się z minimum 6 znaków",
+          "C": "Ukrycia nazwy użytkownika (Administrator) w oknie logowania"
+        },
+        "poprawna": "A"
+      },
+      {
+        "id": 249,
+        "pytanie": "Który interfejs i protokół komunikacyjny pamięci masowych oferuje najniższe opóźnienia i najwyższą wydajność IOPS dla hostów wirtualizacji w serwerowni JST?",
+        "opcje": {
+          "A": "SATA III",
+          "B": "NVMe (PCIe)",
+          "C": "SAS 6G"
+        },
+        "poprawna": "B"
+      },
+      {
+        "id": 250,
+        "pytanie": "W przypadku konieczności nagłego zakupu switcha zarządzalnego do sali 136 o wartości 5 000 zł netto, wydatki te realizuje się najczęściej:",
+        "opcje": {
+          "A": "Z pominięciem ustawy Prawo zamówień publicznych (Pzp), stosując wewnętrzny regulamin udzielania zamówień bagatelnych urzędu m.st. Warszawy",
+          "B": "W trybie przetargu nieograniczonego z publikacją w Biuletynie Zamówień Publicznych",
+          "C": "Wyłącznie za zgodą Rady m.st. Warszawy w formie uchwały budżetowej"
+        },
+        "poprawna": "A"
+      }
+    ]

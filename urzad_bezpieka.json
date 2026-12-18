@@ -1,0 +1,102 @@
+[
+    {
+        "id": 1,
+        "pytanie": "Zgodnie z ustawą o samorządzie gminnym, do zadań własnych gminy w zakresie porządku publicznego i bezpieczeństwa obywateli należy m.in.:",
+        "opcje": {
+            "A": "Prowadzenie dochodzeń w sprawach o przestępstwa przeciwko mieniu na terenie dzielnicy.",
+            "B": "Zaspokajanie zbiorowych potrzeb wspólnoty w obszarze porządku publicznego, bezpieczeństwa obywateli oraz ochrony przeciwpożarowej i przeciwpowodziowej.",
+            "C": "Sprawowanie bezpośredniego nadzoru nad działalnością operacyjną Państwowej Straży Pożarnej."
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 2,
+        "pytanie": "Kto, zgodnie z ustawą o zarządzaniu kryzysowym, przewodniczy Dzielnicowemu Zespołowi Zarządzania Kryzysowego w Dzielnicy Żoliborz m.st. Warszawy?",
+        "opcje": {
+            "A": "Kierownik właściwego komisariatu Policji na Żoliborzu.",
+            "B": "Prezydent m.st. Warszawy (lub z jego upoważnienia Burmistrz Dzielnicy Żoliborz).",
+            "C": "Komendant Miejski Państwowej Straży Pożarnej m.st. Warszawy."
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 3,
+        "pytanie": "Ustawa o obronie Ojczyzny nakłada na organy wykonawcze gmin zadania związane z rejestracją i kwalifikacją wojskową. Kogo wójt (burmistrz, prezydent miasta) wzywa do rejestracji?",
+        "opcje": {
+            "A": "Mężczyzn i kobiety, którzy w danym roku kalendarzowym kończą 18 lat życia, na potrzeby założenia ewidencji wojskowej.",
+            "B": "Wszystkich mieszkańców danej dzielnicy, którzy ukończyli 24. rok życia i nie odbyli dotychczas zasadniczej służby wojskowej.",
+            "C": "Wyłącznie osoby posiadające wykształcenie medyczne lub weterynaryjne bez względu na ich wiek."
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 4,
+        "pytanie": "Aby pracownik Urzędu m.st. Warszawy mógł uzyskać dostęp do informacji niejawnych o klauzuli „ZASTRZEŻONE”, wymagane jest:",
+        "opcje": {
+            "A": "Przejście pełnej procedury sprawdzającej i uzyskanie poświadczenia bezpieczeństwa wydanego przez ABW.",
+            "B": "Wyłącznie odbycie szkolenia w zakresie ochrony informacji niejawnych i uzyskanie pisemnego upoważnienia od kierownika jednostki organizacyjnej.",
+            "C": "Złożenie pisemnego oświadczenia o niekaralności oraz posiadanie wykształcenia wyższego prawniczego."
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 5,
+        "pytanie": "Zgodnie z ustawą - Prawo o zgromadzeniach, organem gminy właściwym do przyjmowania zawiadomień o zamiarze zorganizowania zgromadzenia publicznego na terenie Dzielnicy Żoliborz jest:",
+        "opcje": {
+            "A": "Wojewoda Mazowiecki.",
+            "B": "Burmistrz Dzielnicy Żoliborz.",
+            "C": "Prezydent m.st. Warszawy."
+        },
+        "poprawna": "C"
+    },
+    {
+        "id": 6,
+        "pytanie": "Na mocy ustawy o ochronie przeciwpożarowej, odpowiedzialność za zapewnienie bezpieczeństwa pożarowego w obiektach użyteczności publicznej (np. budynku urzędu dzielnicy) spoczywa na:",
+        "opcje": {
+            "A": "Właścicielu, zarządcy lub użytkowniku danego budynku.",
+            "B": "Komendancie Powiatowym (Miejskim) Państwowej Straży Pożarnej.",
+            "C": "Wyznaczonym pracowniku Straży Miejskiej m.st. Warszawy."
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 7,
+        "pytanie": "Czym jest „sytuacja kryzysowa” w świetle definicji zawartej w ustawie o zarządzaniu kryzysowym?",
+        "opcje": {
+            "A": "Każdym zdarzeniem noszącym znamiona klęski żywiołowej, które powoduje straty materialne przekraczające budżet danej jednostki samorządu terytorialnego.",
+            "B": "Sytuacją wpływającą negatywnie na poziom bezpieczeństwa ludzi, mienia w znacznych rozmiarach lub środowiska, wywołującą znaczne ograniczenia w działaniu właściwych organów administracji publicznej ze względu na nieadekwatność posiadanych sił i środków.",
+            "C": "Zdarzeniem terrorystycznym powodującym konieczność wprowadzenia stanu wyjątkowego na terenie całego województwa."
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 8,
+        "pytanie": "Jaka jest główna rola Straży Miejskiej m.st. Warszawy w systemie bezpieczeństwa wewnętrznego na terenie Dzielnicy Żoliborz?",
+        "opcje": {
+            "A": "Wykonywanie zadań z zakresu ochrony porządku publicznego wynikających z ustaw i przepisów lokalnych, w tym ochrona obiektów komunalnych i urządzeń użyteczności publicznej.",
+            "B": "Prowadzenie postępowań przygotowawczych w sprawach o przestępstwa o charakterze chuligańskim.",
+            "C": "Koordynowanie działań ratowniczych podczas katastrof budowlanych i powodzi jako wiodący podmiot ratowniczy."
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 9,
+        "pytanie": "Plan operacyjny funkcjonowania Dzielnicy Żoliborz m.st. Warszawy w warunkach zewnętrznego zagrożenia państwa i w czasie wojny jest dokumentem:",
+        "opcje": {
+            "A": "W pełni jawnym i publikowanym w Biuletynie Informacji Publicznej (BIP) urzędu.",
+            "B": "Niejawnym, opracowywanym w ramach realizacji zadań obronnych, podlegającym uzgodnieniu z odpowiednimi strukturami nadrzędnymi.",
+            "C": "Opracowywanym wyłącznie na czas bezpośredniego konfliktu zbrojnego przez Dowództwo Operacyjne Rodzajów Sił Zbrojnych."
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 10,
+        "pytanie": "Ewakuacja III stopnia, planowana w ramach zadań obrony cywilnej i ochrony ludności, polega na przemieszczeniu ludności:",
+        "opcje": {
+            "A": "W sposób natychmiastowy z obszarów bezpośrednio zagrożonych miejscowym zdarzeniem (np. pożarem, wybuchem gazu).",
+            "B": "W związku z wystąpieniem wieloobszarowego, przewidywalnego zagrożenia naturalnego (np. powodzi dynamicznej).",
+            "C": "W przypadku wystąpienia zagrożenia bezpieczeństwa państwa i wojny, realizowana w czasie pokoju w celach przygotowawczych lub po ogłoszeniu stanów nadzwyczajnych."
+        },
+        "poprawna": "C"
+    }
+]

@@ -1,0 +1,2462 @@
+[
+    {
+        "id": 1,
+        "typ": "jednokrotny",
+        "pytanie": "Urządzenie techniczne objęte dozorem technicznym może być eksploatowane na podstawie:",
+        "opcje": {
+            "A": "zezwolenia ustnego lub pisemnego wydanego przez upoważnionego konserwatora",
+            "B": "ważnej decyzji zezwalającej na eksploatację wydanej przez organ właściwej jednostki dozoru technicznego",
+            "C": "oznaczenia CE zamieszczonego na urządzeniu",
+            "D": "deklaracji zgodności wystawionej przez wytwórcę"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 2,
+        "typ": "jednokrotny",
+        "pytanie": "Które z wymienionych czynności nie należą do zakresu obowiązków obsługującego UTB:",
+        "opcje": {
+            "A": "wykonywanie niewielkich napraw urządzenia w ramach posiadanego wykształcenia i umiejętności",
+            "B": "przestrzeganie instrukcji eksploatacji w zakresie obsługi UTB",
+            "C": "zapoznanie się z planem pracy i wielkością przenoszonych ładunków",
+            "D": "wszystkie odpowiedzi są poprawne"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 3,
+        "typ": "jednokrotny",
+        "pytanie": "Terminy przeglądów konserwacyjnych urządzeń technicznych:",
+        "opcje": {
+            "A": "są zawarte w instrukcji eksploatacji urządzenia",
+            "B": "określa konserwator urządzenia",
+            "C": "określa w protokole inspektor wykonujący badanie",
+            "D": "wszystkie odpowiedzi są poprawne"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 4,
+        "typ": "jednokrotny",
+        "pytanie": "Dozorem technicznym nazywamy:",
+        "opcje": {
+            "A": "określone ustawą działania zmierzające do zapewnienia bezpiecznego funkcjonowania urządzeń technicznych i urządzeń do odzyskiwania par paliwa oraz działania zmierzające do zapewnienia bezpieczeństwa publicznego w tych obszarach",
+            "B": "instytucje kontrolujące stan techniczny urządzeń",
+            "C": "Urząd Dozoru Technicznego",
+            "D": "UDT, WDT, TDT"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 5,
+        "typ": "jednokrotny",
+        "pytanie": "Dozór techniczny nad urządzeniami technicznymi wykonuje:",
+        "opcje": {
+            "A": "Urząd Dozoru Technicznego oraz specjalistyczne jednostki dozoru technicznego",
+            "B": "Urząd Dozoru Technicznego oraz upoważnione przez UDT organizacje",
+            "C": "Urząd Dozoru Technicznego i zagraniczne jednostki dozoru technicznego",
+            "D": "wszystkie odpowiedzi są poprawne"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 6,
+        "typ": "jednokrotny",
+        "pytanie": "Zmiana parametrów technicznych lub zmiana konstrukcji urządzenia technicznego traktowana jest jako:",
+        "opcje": {
+            "A": "modernizacja urządzenia technicznego",
+            "B": "naprawa urządzenia technicznego",
+            "C": "usuwanie usterek i innych nieprawidłowości urządzenia technicznego",
+            "D": "wytworzenie nowego urządzenia"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 7,
+        "typ": "jednokrotny",
+        "pytanie": "Uzgodnioną naprawę lub modernizację urządzeń technicznych może wykonać:",
+        "opcje": {
+            "A": "naprawiający lub modernizujący, który posiada uprawnienie wydane przez organ właściwej jednostki dozoru technicznego",
+            "B": "eksploatujący urządzenie techniczne posiadający odpowiednie doświadczenie w zakresie napraw lub modernizacji",
+            "C": "konserwator posiadający odpowiednie doświadczenie w zakresie napraw lub modernizacji",
+            "D": "w niewielkim zakresie kompetentny operator"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 8,
+        "typ": "jednokrotny",
+        "pytanie": "Ustawa o dozorze technicznym określa następujące formy dozoru technicznego:",
+        "opcje": {
+            "A": "całkowita, częściowa, ograniczona",
+            "B": "pełna, ograniczona, uproszczona",
+            "C": "pełna, cykliczna, sporadyczna",
+            "D": "UDT, WDT, TDT"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 9,
+        "typ": "jednokrotny",
+        "pytanie": "Decyzję zezwalającą na eksploatację urządzenia technicznego wydaje:",
+        "opcje": {
+            "A": "konserwator po wykonaniu przeglądu z wynikiem pozytywnym",
+            "B": "organ właściwej jednostki dozoru technicznego lub eksploatujący urządzenie techniczne z upoważnienia organu właściwej jednostki dozoru technicznego",
+            "C": "organ właściwej jednostki dozoru technicznego lub organ administracji publicznej z upoważnienia organu właściwej jednostki dozoru technicznego",
+            "D": "organ właściwej jednostki dozoru technicznego"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 10,
+        "typ": "jednokrotny",
+        "pytanie": "Obsługujący urządzenie techniczne może podjąć pracę gdy:",
+        "opcje": {
+            "A": "urządzenie posiada ważną decyzję zezwalającą na eksploatację jeżeli wymagają tego odpowiednie przepisy",
+            "B": "posiada zaświadczenie kwalifikacyjne odpowiedniej kategorii",
+            "C": "urządzenie posiada aktualny pozytywny wynik przeglądu konserwacyjnego",
+            "D": "wszystkie powyższe warunki muszą być spełnione jednocześnie"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 11,
+        "typ": "jednokrotny",
+        "pytanie": "Obsługujący urządzenie techniczne może podjąć pracę gdy:",
+        "opcje": {
+            "A": "urządzenie posiada aktualny wpis w dzienniku konserwacji potwierdzający sprawność urządzenia",
+            "B": "przeszedł odpowiednie szkolenie stanowiskowe",
+            "C": "urządzenie posiada ważną decyzję zezwalającą na eksploatację",
+            "D": "wszystkie powyższe warunki muszą być spełnione jednocześnie"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 12,
+        "typ": "jednokrotny",
+        "pytanie": "W przypadku nieprzestrzegania przez eksploatującego przepisów o dozorze technicznym eksploatujący:",
+        "opcje": {
+            "A": "otrzymuje pisemne upomnienie",
+            "B": "otrzymuje zalecenia pokontrolne",
+            "C": "podlega grzywnie lub karze ograniczenia wolności",
+            "D": "odpowiedź a i b jest prawidłowa"
+        },
+        "poprawna": "C"
+    },
+    {
+        "id": 13,
+        "typ": "jednokrotny",
+        "pytanie": "W przypadku stwierdzenia zagrożenia dla życia lub zdrowia ludzkiego oraz mienia i środowiska inspektor:",
+        "opcje": {
+            "A": "wydaje decyzję wstrzymującą eksploatację urządzenia technicznego",
+            "B": "wystawia mandat karny",
+            "C": "pisemnie poucza eksploatującego",
+            "D": "wszystkie odpowiedzi są poprawne"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 14,
+        "typ": "jednokrotny",
+        "pytanie": "W przypadku niebezpiecznego uszkodzenia urządzenia technicznego lub nieszczęśliwego wypadku eksploatujący:",
+        "opcje": {
+            "A": "niezwłocznie powiadamia UDT o zaistniałym zdarzeniu",
+            "B": "powiadamia producenta urządzenia o przyczynach powstałego zdarzenia",
+            "C": "niezwłocznie dokonuje naprawy urządzenia i przekazuje do dalszej eksploatacji",
+            "D": "zgłasza urządzenie do wykonania naprawy"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 15,
+        "typ": "jednokrotny",
+        "pytanie": "Zaświadczenie kwalifikacyjne do obsługi może zostać cofnięte przez:",
+        "opcje": {
+            "A": "organ właściwej jednostki dozoru technicznego",
+            "B": "eksploatującego urządzenie techniczne",
+            "C": "inspektora bhp",
+            "D": "Państwową Inspekcję Pracy"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 16,
+        "typ": "jednokrotny",
+        "pytanie": "Urządzenia techniczne nieobjęte dozorem technicznym to:",
+        "opcje": {
+            "A": "żurawie o udźwigu do 3,2 t",
+            "B": "wciągniki i wciągarki oraz suwnice",
+            "C": "wózki jezdniowe podnośnikowe oraz podesty ruchome",
+            "D": "zawiesia transportowe"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 17,
+        "typ": "jednokrotny",
+        "pytanie": "Urządzenia techniczne objęte dozorem technicznym to:",
+        "opcje": {
+            "A": "przenośniki kabinowe i krzesełkowe",
+            "B": "układnice magazynowe oraz urządzenia dla osób niepełnosprawnych",
+            "C": "wyciągi towarowe i wyciągi statków",
+            "D": "wszystkie odpowiedzi są poprawne"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 18,
+        "typ": "jednokrotny",
+        "pytanie": "Niebezpieczne uszkodzenie urządzenia technicznego to:",
+        "opcje": {
+            "A": "każda usterka UTB",
+            "B": "nieprzewidziane uszkodzenie, w wyniku którego urządzenie nadaje się do częściowej eksploatacji",
+            "C": "nieprzewidziane uszkodzenie, w wyniku którego nadaje się do eksploatacji tylko przy obniżonych parametrach",
+            "D": "nieprzewidziane uszkodzenie, w wyniku którego urządzenie nie nadaje się do eksploatacji lub jego dalsza eksploatacja stanowi zagrożenie"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 19,
+        "typ": "jednokrotny",
+        "pytanie": "Nieszczęśliwy wypadek to:",
+        "opcje": {
+            "A": "nagłe zdarzenie, które spowodowało obrażenia ciała lub śmierć",
+            "B": "nagłe zdarzenie, które spowodowało przerwę w pracy",
+            "C": "nagłe zdarzenie, które skutkuje wyłączeniem urządzenia technicznego z eksploatacji",
+            "D": "każda usterka UTB spowodowana przyczyną losową"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 20,
+        "typ": "jednokrotny",
+        "pytanie": "Podnoszenie i przenoszenie osób przez urządzenie techniczne przeznaczone wyłącznie do transportu ładunków wymaga:",
+        "opcje": {
+            "A": "uzgodnienia z organem właściwej jednostki dozoru technicznego",
+            "B": "uzgodnienia z przełożonym",
+            "C": "uzgodnienia ze służbą BHP",
+            "D": "jest możliwe przy zachowaniu szczególnej ostrożności i pod nadzorem inspektora"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 21,
+        "typ": "jednokrotny",
+        "pytanie": "Odpowiedzialnym za zapewnienie właściwej obsługi i konserwacji urządzenia technicznego jest:",
+        "opcje": {
+            "A": "eksploatujący urządzenie techniczne",
+            "B": "organ właściwej jednostki dozoru technicznego",
+            "C": "Państwowa Inspekcja Pracy",
+            "D": "inspektor UDT"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 22,
+        "typ": "jednokrotny",
+        "pytanie": "Wymagane przepisami prawa przeglądy konserwacyjne wykonuje:",
+        "opcje": {
+            "A": "osoba posiadająca zaświadczenie kwalifikacyjne do konserwacji",
+            "B": "pracownik autoryzowanego serwisu producenta urządzenia (pod warunkiem posiadania zaświadczeń kwalifikacyjnych do konserwacji)",
+            "C": "zakładowe służby utrzymania ruchu",
+            "D": "odpowiedź a i b jest prawidłowa"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 23,
+        "typ": "jednokrotny",
+        "pytanie": "Dziennik konserwacji urządzenia technicznego prowadzi:",
+        "opcje": {
+            "A": "inspektor UDT w księdze rewizyjnej urządzenia",
+            "B": "uprawniony operator",
+            "C": "wyznaczony pracownik eksploatującego",
+            "D": "konserwator urządzenia technicznego"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 24,
+        "typ": "jednokrotny",
+        "pytanie": "Badania odbiorcze przeprowadza się dla urządzeń technicznych:",
+        "opcje": {
+            "A": "w terminach zgodnych z zapisami rozporządzenia w sprawie warunków technicznych dozoru technicznego",
+            "B": "przed wydaniem pierwszej decyzji zezwalającej na eksploatacje",
+            "C": "po naprawie urządzenia technicznego",
+            "D": "po każdej zmianie eksploatującego"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 25,
+        "typ": "jednokrotny",
+        "pytanie": "Badania okresowe przeprowadza się dla urządzeń technicznych objętych dozorem:",
+        "opcje": {
+            "A": "ograniczonym",
+            "B": "pełnym",
+            "C": "uproszczonym",
+            "D": "wszystkie odpowiedzi są poprawne"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 26,
+        "typ": "jednokrotny",
+        "pytanie": "Nieobecność konserwującego na badaniu urządzenia technicznego wymaga min.:",
+        "opcje": {
+            "A": "wcześniejszego uzgodnienia tego faktu z organem właściwej jednostki dozoru technicznego",
+            "B": "przedstawienia pisemnego usprawiedliwienia nieobecności konserwatora",
+            "C": "przedstawienia zwolnienia lekarskiego potwierdzającego niezdolność konserwatora do pracy",
+            "D": "wszystkie odpowiedzi są prawidłowe"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 27,
+        "typ": "jednokrotny",
+        "pytanie": "Kandydat na obsługującego urządzenie techniczne musi:",
+        "opcje": {
+            "A": "mieć ukończone 18 lat",
+            "B": "posiadać przynajmniej wykształcenie zawodowe",
+            "C": "posiadać przynajmniej 1 rok stażu pracy",
+            "D": "wszystkie odpowiedzi są prawidłowe"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 28,
+        "typ": "jednokrotny",
+        "pytanie": "Obsługujący urządzenie techniczne ma obowiązek przerwać pracę gdy:",
+        "opcje": {
+            "A": "jego stan fizyczny i psychiczny w dniu pracy jest nieodpowiedni",
+            "B": "stwierdzi, że dalsza praca urządzeniem stwarza zagrożenie",
+            "C": "urządzenie jest niesprawne",
+            "D": "wszystkie odpowiedzi są prawidłowe"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 29,
+        "typ": "jednokrotny",
+        "pytanie": "Terminy przeglądów konserwacyjnych urządzenia mogą być określone:",
+        "opcje": {
+            "A": "w instrukcji eksploatacji urządzenia",
+            "B": "w ustawie o dozorze technicznym",
+            "C": "w rozporządzeniu określającym warunki techniczne dozoru technicznego",
+            "D": "odpowiedź a i c jest prawidłowa"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 30,
+        "typ": "jednokrotny",
+        "pytanie": "Terminy badań okresowych i doraźnych kontrolnych UTB określone są:",
+        "opcje": {
+            "A": "w ustawie o dozorze technicznym",
+            "B": "w rozporządzeniu określającym warunki techniczne dozoru technicznego",
+            "C": "w dokumentacji konstrukcyjnej urządzenia",
+            "D": "w dzienniku konserwacji"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 31,
+        "typ": "jednokrotny",
+        "pytanie": "Obowiązkiem obsługującego urządzenie techniczne jest:",
+        "opcje": {
+            "A": "przestrzeganie instrukcji eksploatacji w zakresie obsługi urządzenia",
+            "B": "przestrzeganie instrukcji eksploatacji w zakresie konserwacji urządzenia",
+            "C": "wykonywanie napraw urządzenia",
+            "D": "wszystkie odpowiedzi są poprawne"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 32,
+        "typ": "jednokrotny",
+        "pytanie": "Urządzenie techniczne można eksploatować na podstawie:",
+        "opcje": {
+            "A": "aktualnej naklejki organu właściwej jednostki dozoru technicznego określającej termin kolejnego badania",
+            "B": "aktualnego wpisu konserwatora urządzenia w dzienniku konserwacji",
+            "C": "ważnej decyzji zezwalającej na eksploatację wydanej przez organ właściwej jednostki dozoru technicznego",
+            "D": "pozytywnego protokołu z badania okresowego lub odbiorczego"
+        },
+        "poprawna": "C"
+    },
+    {
+        "id": 33,
+        "typ": "jednokrotny",
+        "pytanie": "Po wykonanych czynnościach przy urządzeniu technicznym inspektor sporządza:",
+        "opcje": {
+            "A": "instrukcję eksploatacji urządzenia",
+            "B": "decyzję i protokół z wykonanych czynności",
+            "C": "deklarację zgodności CE",
+            "D": "wszystkie odpowiedzi są poprawne"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 34,
+        "typ": "jednokrotny",
+        "pytanie": "Naprawę i modernizację urządzenia technicznego wykonuje:",
+        "opcje": {
+            "A": "operator w ramach posiadanych umiejętności",
+            "B": "konserwator",
+            "C": "zakład uprawniony",
+            "D": "eksploatujący"
+        },
+        "poprawna": "C"
+    },
+    {
+        "id": 35,
+        "typ": "jednokrotny",
+        "pytanie": "Bezpośrednio odpowiedzialnym za bezpieczną eksploatację urządzenia technicznego jest:",
+        "opcje": {
+            "A": "obsługujący urządzenie",
+            "B": "producent urządzenia",
+            "C": "zakładowy inspektor BHP",
+            "D": "inspektor UDT"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 36,
+        "typ": "jednokrotny",
+        "pytanie": "Informacje dotyczące zasad bezpiecznej obsługi urządzenia są zawarte w:",
+        "opcje": {
+            "A": "instrukcji eksploatacji urządzenia",
+            "B": "ustawie o dozorze technicznym",
+            "C": "dzienniku konserwacji",
+            "D": "protokole z badania wykonanego przez inspektora UDT"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 37,
+        "typ": "jednokrotny",
+        "pytanie": "W ramach czynności przed rozpoczęciem pracy obsługujący:",
+        "opcje": {
+            "A": "sprawdza stan techniczny urządzenia poprzez oględziny",
+            "B": "wykonuje próby statyczną i dynamiczną",
+            "C": "wykonuje próby ruchowe urządzenia",
+            "D": "odpowiedź a i c jest prawidłowa"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 38,
+        "typ": "jednokrotny",
+        "pytanie": "Zaświadczenia kwalifikacyjne do obsługi urządzeń technicznych podlegających dozorowi technicznemu wydaje:",
+        "opcje": {
+            "A": "firma szkoleniowa po pozytywnym wyniku egzaminu sprawdzającego",
+            "B": "inspektor BHP na podstawie zaświadczenia o ukończeniu kursu",
+            "C": "pracodawca na podstawie zdanego egzaminu",
+            "D": "organ właściwej jednostki dozoru technicznego"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 39,
+        "typ": "jednokrotny",
+        "pytanie": "Przeciążanie UTB w trakcie pracy:",
+        "opcje": {
+            "A": "jest zabronione",
+            "B": "jest dopuszczalne",
+            "C": "jest dopuszczalne ale tylko do 125% udźwigu nominalnego",
+            "D": "jest dopuszczalne ale tylko do 110% udźwigu nominalnego"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 40,
+        "typ": "jednokrotny",
+        "pytanie": "Badania doraźne eksploatacyjne wykonuje się m.in.:",
+        "opcje": {
+            "A": "po każdym usunięciu usterki przez konserwatora",
+            "B": "po wymianie cięgien nośnych",
+            "C": "raz na rok",
+            "D": "po wypadku na urządzeniu"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 41,
+        "typ": "jednokrotny",
+        "pytanie": "Obowiązki obsługującego określone są:",
+        "opcje": {
+            "A": "w instrukcji eksploatacji urządzenia",
+            "B": "w dzienniku konserwacji",
+            "C": "w ustawie o dozorze technicznym",
+            "D": "wszystkie odpowiedzi są poprawne"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 42,
+        "typ": "jednokrotny",
+        "pytanie": "Badania okresowe urządzenia technicznego są wykonywane przez:",
+        "opcje": {
+            "A": "konserwatora posiadającego odpowiednie zaświadczenie kwalifikacyjne",
+            "B": "inspektora organu właściwej jednostki dozoru technicznego",
+            "C": "pracownika serwisu producenta",
+            "D": "operatora"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 43,
+        "typ": "jednokrotny",
+        "pytanie": "Jednostką dozoru technicznego jest:",
+        "opcje": {
+            "A": "Urząd Dozoru Technicznego",
+            "B": "Wojskowy Dozór techniczny",
+            "C": "Transportowy dozór Techniczny",
+            "D": "wszystkie odpowiedzi są prawidłowe"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 44,
+        "typ": "jednokrotny",
+        "pytanie": "Zaświadczenia kwalifikacyjne uprawniające do obsługi urządzeń technicznych ważne są na terenie:",
+        "opcje": {
+            "A": "Rzeczypospolitej Polskiej",
+            "B": "Unii Europejskiej",
+            "C": "nie mają określonego obszaru ważności",
+            "D": "krajów strefy Schengen"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 45,
+        "typ": "jednokrotny",
+        "pytanie": "Obowiązek stosowania środków ochrony indywidualnej przez operatorów urządzeń technicznych wynika z:",
+        "opcje": {
+            "A": "instrukcji eksploatacji producenta",
+            "B": "przepisów BHP",
+            "C": "przepisów wewnątrzzakładowych",
+            "D": "wszystkie odpowiedzi są poprawne"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 46,
+        "typ": "jednokrotny",
+        "pytanie": "Zgodnie z rozporządzeniem Rady Ministrów w sprawie rodzajów urządzeń technicznych podlegających dozorowi technicznemu przepisom dozoru technicznego podlegają:",
+        "opcje": {
+            "A": "dźwigi, żurawie, suwnice, wciągarki i wciągniki",
+            "B": "wózki jezdniowe podnośnikowe z mechanicznym napędem podnoszenia, podesty ruchome",
+            "C": "dźwignice linotorowe, przenośniki kabinowe i krzesełkowe",
+            "D": "wszystkie odpowiedzi są poprawne"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 47,
+        "typ": "jednokrotny",
+        "pytanie": "Instrukcja eksploatacji może nie zawierać:",
+        "opcje": {
+            "A": "informacji o terminach i zakresie przeglądów konserwacyjnych UTB",
+            "B": "podstawowych parametrów i przeznaczenia UTB",
+            "C": "terminów badań technicznych wykonywanych przez jednostkę inspekcyjną",
+            "D": "informacji o sposobie obsługi urządzenia"
+        },
+        "poprawna": "C"
+    },
+    {
+        "id": 48,
+        "typ": "jednokrotny",
+        "pytanie": "Księga rewizyjna urządzenia musi zawierać:",
+        "opcje": {
+            "A": "zbiór protokołów z badań wykonywanych przez jednostkę inspekcyjną",
+            "B": "dokument, w którym odnotowywane są przeglądy konserwacyjne",
+            "C": "treść aktualnych aktów prawnych",
+            "D": "wykaz uprawnionych operatorów"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 49,
+        "typ": "jednokrotny",
+        "pytanie": "Decyzja wydana przez UDT:",
+        "opcje": {
+            "A": "nie podlega odwołaniu",
+            "B": "może zostać zmieniona przez inspektora PIP",
+            "C": "podlega możliwości odwołania się przez eksploatującego",
+            "D": "każda odpowiedź jest niepoprawna"
+        },
+        "poprawna": "C"
+    },
+    {
+        "id": 50,
+        "typ": "jednokrotny",
+        "pytanie": "Do egzaminu sprawdzającego kwalifikacje może przystąpić osoba, która:",
+        "opcje": {
+            "A": "złożyła wniosek o sprawdzenie kwalifikacji",
+            "B": "ukończyła 18 lat",
+            "C": "nie ma przeciwwskazań zdrowotnych do obsługi urządzeń technicznych",
+            "D": "wszystkie odpowiedzi są poprawne"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 51,
+        "typ": "jednokrotny",
+        "pytanie": "Po zakończonym badaniu technicznym z wynikiem pozytywnym inspektor UDT:",
+        "opcje": {
+            "A": "przedłuża ważność świadectwa kwalifikacji operatora",
+            "B": "oznakowuje urządzenie naklejką, która jest zezwoleniem na użytkowanie urządzenia",
+            "C": "informuje użytkownika pisemnie w dzienniku konserwacji, że wyraża zgodę na eksploatację urządzenia",
+            "D": "sporządza protokół z wykonanych czynności i wydaje decyzję administracyjną zezwalającą na eksploatację"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 52,
+        "typ": "jednokrotny",
+        "pytanie": "Zaświadczenia kwalifikacyjne:",
+        "opcje": {
+            "A": "są ważne bezterminowo",
+            "B": "są terminowe z okresem ważności uzależnionym od ilości uzyskanych punktów na egzaminie",
+            "C": "są terminowe z okresem ważności zgodnym z zapisami rozporządzenia w sprawie trybu sprawdzenia kwalifikacji",
+            "D": "są ważne przez okres 15 lat"
+        },
+        "poprawna": "C"
+    },
+    {
+        "id": 53,
+        "typ": "jednokrotny",
+        "pytanie": "Dokonujący przeróbek urządzenia technicznego bez uzgodnienia z organem właściwej jednostki dozoru technicznego:",
+        "opcje": {
+            "A": "podlega karze grzywny lub ograniczenia wolności",
+            "B": "podlega ukaraniu mandatem karnym",
+            "C": "nie podlega karze",
+            "D": "wszystkie odpowiedzi są niepoprawne"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 54,
+        "typ": "jednokrotny",
+        "pytanie": "Kto dopuszcza do eksploatacji urządzenie techniczne bez ważnej decyzji zezwalającej na eksploatację:",
+        "opcje": {
+            "A": "podlega karze grzywny lub ograniczenia wolności",
+            "B": "nie podlega karze, jeżeli nie dojdzie do wypadku",
+            "C": "podlega wyłącznie karze grzywny",
+            "D": "podlega karze więzienia"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 55,
+        "typ": "jednokrotny",
+        "pytanie": "Instrukcja eksploatacji to:",
+        "opcje": {
+            "A": "zbiór informacji niezbędnych do bezpiecznej eksploatacji urządzenia udostępniany przez producenta",
+            "B": "zbiór zaleceń wydawanych przez Urząd Dozoru Technicznego",
+            "C": "instrukcja, którą musi stworzyć użytkownik urządzenia",
+            "D": "wszystkie odpowiedzi są poprawne"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 56,
+        "typ": "jednokrotny",
+        "pytanie": "Zaświadczeń kwalifikacyjnych do obsługi nie wymaga się:",
+        "opcje": {
+            "A": "jeżeli urządzenie jest obsługiwane przez jego właściciela",
+            "B": "jeżeli wszystkie mechanizmy urządzenia mają napęd ręczny",
+            "C": "jeśli urządzenie jest wykorzystywane do celów prywatnych, nie zarobkowych",
+            "D": "od osób po 60 roku życia"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 57,
+        "typ": "jednokrotny",
+        "pytanie": "Osoba posiadająca zaświadczenia kwalifikacyjne może obsługiwać:",
+        "opcje": {
+            "A": "tylko urządzenia wymienione w zakresie uprawnienia",
+            "B": "wszystkie urządzenia podlegające dozorowi technicznemu",
+            "C": "inne urządzenia podlegające dozorowi technicznemu za zgoda pracodawcy",
+            "D": "wszystkie UTB o udźwigu do 3,2 t"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 58,
+        "typ": "jednokrotny",
+        "pytanie": "Obowiązkiem obsługującego urządzenie techniczne jest:",
+        "opcje": {
+            "A": "odmówić obsługi urządzenia, jeżeli wygasła decyzja zezwalająca na eksploatację tego urządzenia",
+            "B": "zawsze stosować się do poleceń przełożonego nakazujących eksploatację urządzenia",
+            "C": "stosować się do zapisów zawartych w instrukcji eksploatacji",
+            "D": "odpowiedź a i c jest prawidłowa"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 59,
+        "typ": "jednokrotny",
+        "pytanie": "Zaświadczenie kwalifikacyjne do obsługi urządzeń technicznych są:",
+        "opcje": {
+            "A": "ważne na terenie Unii Europejskiej",
+            "B": "ważne z dowodem tożsamości",
+            "C": "bezterminowe",
+            "D": "wszystkie odpowiedzi są poprawne"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 60,
+        "typ": "jednokrotny",
+        "pytanie": "Obsługujący który jest świadkiem wypadku ma obowiązek:",
+        "opcje": {
+            "A": "udzielić pomocy ofierze (lub ofiarom) wypadku",
+            "B": "zabezpieczyć miejsce zdarzenia",
+            "C": "powiadomić przełożonego",
+            "D": "wszystkie odpowiedzi są poprawne"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 61,
+        "typ": "jednokrotny",
+        "pytanie": "Obsługującemu nie wolno:",
+        "opcje": {
+            "A": "podnosić ładunków, których masy nie potrafi określić",
+            "B": "kontrolować stanu technicznego urządzenia",
+            "C": "stosować się do zapisów zawartych w instrukcji eksploatacji",
+            "D": "dokonywać oględzin zewnętrznych urządzenia"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 62,
+        "typ": "jednokrotny",
+        "pytanie": "Formami dozoru technicznego są:",
+        "opcje": {
+            "A": "dozór pełny, dozór uproszczony, dozór ograniczony",
+            "B": "badanie odbiorcze, badanie okresowe i badanie doraźne",
+            "C": "UDT, TDT, WDT",
+            "D": "wszystkie odpowiedzi są poprawne"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 63,
+        "typ": "jednokrotny",
+        "pytanie": "Podnoszenie osób urządzeniami, które zostały zaprojektowane i wykonane wyłącznie do podnoszenia ładunków:",
+        "opcje": {
+            "A": "jest dopuszczalne, po zapewnieniu odpowiedniego poziomu bezpieczeństwa",
+            "B": "jest zabronione",
+            "C": "jest dopuszczalne, po uzgodnieniu z organem właściwej jednostki dozoru technicznego szczegółowych warunków eksploatacji",
+            "D": "jest dopuszczalne jednorazowo na pisemne polecenie przełożonego"
+        },
+        "poprawna": "C"
+    },
+    {
+        "id": 64,
+        "typ": "jednokrotny",
+        "pytanie": "Podnoszenie ładunków za pomocą dwóch lub więcej UTB:",
+        "opcje": {
+            "A": "jest dopuszczalne, pod warunkiem opracowania przez eksploatującego szczegółowych warunków eksploatacji, opisujących czynności organizacyjno-techniczne minimalizujące ryzyko",
+            "B": "jest zawsze dopuszczalne jeżeli masa ładunku nie przekracza sumy udźwigów wykorzystywanych urządzeń",
+            "C": "jest dopuszczalne jeżeli masa ładunku nie przekracza połowy udźwigu każdego z wykorzystanych urządzeń",
+            "D": "nie jest nigdy dopuszczalna"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 65,
+        "typ": "jednokrotny",
+        "pytanie": "Przebywanie osób pod ładunkiem przenoszonym jest:",
+        "opcje": {
+            "A": "zawsze niedozwolone",
+            "B": "dozwolone dla osób kontrolującej spód ładunku",
+            "C": "dozwolone jeżeli współczynnik bezpieczeństwa cięgien wynosi nie mniej niż 5",
+            "D": "dozwolone jeżeli współczynnik bezpieczeństwa cięgien wynosi nie mniej niż 7"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 66,
+        "typ": "jednokrotny",
+        "pytanie": "Przenoszenia ładunków nad osobami jest:",
+        "opcje": {
+            "A": "dozwolone pod warunkiem uzyskania pisemnego zezwolenia od osoby kierującej transportem",
+            "B": "dozwolone, po zapewnieniu współczynników bezpieczeństwa dla cięgien i urządzeń chwytnych większych niż 10",
+            "C": "dozwolone pod warunkiem powiadomienia osób i wyposażeniu ich w środki ochrony indywidualnej",
+            "D": "wszystkie odpowiedzi są niepoprawne"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 67,
+        "typ": "jednokrotny",
+        "pytanie": "Zaświadczenia kwalifikacyjne do obsługi urządzeń technicznych podlegających dozorowi technicznemu wydaje:",
+        "opcje": {
+            "A": "właściciel urządzenia",
+            "B": "UDT, TDT, WDT",
+            "C": "PIP",
+            "D": "wszystkie odpowiedzi są niepoprawne"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 68,
+        "typ": "jednokrotny",
+        "pytanie": "Komisja egzaminacyjna powiadamia osobę zainteresowaną o wyniku egzaminu:",
+        "opcje": {
+            "A": "w ciągu 7 dni po egzaminie w formie pisemnej",
+            "B": "bezpośrednio po egzaminie",
+            "C": "w ciągu 14 dni po egzaminie w formie elektronicznej",
+            "D": "listem poleconym lub pocztą elektroniczną po upływie 30 dni roboczych od daty egzaminu"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 69,
+        "typ": "jednokrotny",
+        "pytanie": "Dziennik konserwacji powinien być prowadzony:",
+        "opcje": {
+            "A": "tylko w formie papierowej",
+            "B": "w formie elektronicznej lub papierowej",
+            "C": "tylko w formie elektronicznej",
+            "D": "przez obsługującego"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 70,
+        "typ": "jednokrotny",
+        "pytanie": "Instrukcja stanowiskowa:",
+        "opcje": {
+            "A": "jest zawsze dostarczana wraz z instrukcją obsługi przez producenta urządzenia",
+            "B": "stanowi niepisany zbiór zwyczajów przyjętych w zakładzie pracy",
+            "C": "jest wydawana przez pracodawcę i zawiera szczegółowe wskazówki dotyczące bhp na stanowisku pracy",
+            "D": "nie dotyczy operatorów urządzeń mobilnych"
+        },
+        "poprawna": "C"
+    },
+    {
+        "id": 71,
+        "typ": "jednokrotny",
+        "pytanie": "Po upływie terminu ważności zaświadczenia kwalifikacyjnego do obsługi urządzenia obsługujący:",
+        "opcje": {
+            "A": "może obsługiwać UTB o ile kontynuuje pracę u tego samego pracodawcy",
+            "B": "może obsługiwać UTB o ile złoży wniosek o wydanie kolejnego zaświadczenia",
+            "C": "może obsługiwać UTB dopiero po uzyskaniu nowego zaświadczenia kwalifikacyjnego",
+            "D": "składa wniosek o przedłużenie terminu ważności zaświadczenia kwalifikacyjnego"
+        },
+        "poprawna": "C"
+    },
+    {
+        "id": 72,
+        "typ": "jednokrotny",
+        "pytanie": "Przedłużenie ważności zaświadczenia kwalifikacyjnego następuje:",
+        "opcje": {
+            "A": "na pisemny wniosek obsługującego",
+            "B": "automatycznie po upływie terminu ważności zaświadczenia",
+            "C": "na pisemne zgłoszenie pracodawcy obsługującego",
+            "D": "po wcześniejszym zgłoszeniu telefonicznym"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 73,
+        "typ": "jednokrotny",
+        "pytanie": "Udźwig UTB to parametr urządzenia bezpośrednio związany z:",
+        "opcje": {
+            "A": "maksymalną wysokością podnoszonego ładunku",
+            "B": "maksymalną objętością podnoszonego ładunku",
+            "C": "maksymalną masą podnoszonego ładunku",
+            "D": "iloczynem masy i objętości podnoszonego ładunku"
+        },
+        "poprawna": "C"
+    },
+    {
+        "id": 74,
+        "typ": "jednokrotny",
+        "pytanie": "Masa netto 1000 l wody wynosi ok:",
+        "opcje": {
+            "A": "800 kg",
+            "B": "900 kg",
+            "C": "1000 kg",
+            "D": "1100 kg"
+        },
+        "poprawna": "C"
+    },
+    {
+        "id": 75,
+        "typ": "jednokrotny",
+        "pytanie": "Masa ładunku składającego się z 40 opakowań po 25 kg każdy wynosi:",
+        "opcje": {
+            "A": "800 kg",
+            "B": "1000 kg",
+            "C": "1100 kg",
+            "D": "900 kg"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 76,
+        "typ": "jednokrotny",
+        "pytanie": "Masa 60 kartonów po 20 kg każdy wynosi:",
+        "opcje": {
+            "A": "800 kg",
+            "B": "1000 kg",
+            "C": "1100 kg",
+            "D": "1200 kg"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 77,
+        "typ": "jednokrotny",
+        "pytanie": "Masę podnoszonego ładunku można określić na podstawie:",
+        "opcje": {
+            "A": "zawieszki zbiorczej znajdującej się na transportowanym ładunku",
+            "B": "przeliczając uwzględniając ciężar właściwy i objętość",
+            "C": "dokumentacji przewozowej i magazynowej",
+            "D": "wszystkie odpowiedzi są prawidłowe"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 78,
+        "typ": "jednokrotny",
+        "pytanie": "Informacja dotycząca udźwigu urządzenia może być zawarta:",
+        "opcje": {
+            "A": "w instrukcji eksploatacji",
+            "B": "na tabliczce znamionowej",
+            "C": "na urządzeniu technicznym",
+            "D": "wszystkie odpowiedzi są prawidłowe"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 79,
+        "typ": "jednokrotny",
+        "pytanie": "Prawidłowe określenie jednostki udźwigu to:",
+        "opcje": {
+            "A": "kg",
+            "B": "Pa",
+            "C": "mth",
+            "D": "mm"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 80,
+        "typ": "jednokrotny",
+        "pytanie": "Które z elementów nie wchodzą w skład układu hydraulicznego wózka jezdniowego podnośnikowego?",
+        "opcje": {
+            "A": "pompa, zamek hydrauliczny, filtr oleju",
+            "B": "rozrusznik, potencjometr, silnik elektryczny",
+            "C": "manometr, zawór zwrotny, odpowietrznik",
+            "D": "wszystkie odpowiedzi są nieprawidłowe"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 81,
+        "typ": "jednokrotny",
+        "pytanie": "Zamek hydrauliczny zapewnia ochronę przed:",
+        "opcje": {
+            "A": "nadmiernym wzrostem ciśnienia w układzie hydraulicznym",
+            "B": "skutkami pęknięcia przewodu hydraulicznego",
+            "C": "nieautoryzowanym uruchomieniem urządzenia",
+            "D": "dzieleniem strumienia na poszczególne obwody układu hydraulicznego"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 82,
+        "typ": "jednokrotny",
+        "pytanie": "Elementem przekształcającym ciśnienie oleju hydraulicznego w ruch mechaniczny jest:",
+        "opcje": {
+            "A": "pompa tłoczkowa",
+            "B": "siłownik hydrauliczny",
+            "C": "rozdzielacz hydrauliczny",
+            "D": "zawór przelewowy"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 83,
+        "typ": "jednokrotny",
+        "pytanie": "Elementem wytwarzającym ciśnienie w układzie hydraulicznym wózka jezdniowego podnośnikowego jest:",
+        "opcje": {
+            "A": "silnik hydrauliczny",
+            "B": "pompa hydrauliczna",
+            "C": "kompresor",
+            "D": "sprężarka"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 84,
+        "typ": "jednokrotny",
+        "pytanie": "Zawór przelewowy instalowany w układzie hydraulicznym wózków jezdniowych podnośnikowych ma za zadanie:",
+        "opcje": {
+            "A": "utrzymanie stałego ciśnienia w układzie hydraulicznym",
+            "B": "utrzymanie siłownika w stałej pozycji",
+            "C": "zabezpieczenie układu podnoszenia przed opadaniem",
+            "D": "zasilanie układ hydraulicznego"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 85,
+        "typ": "jednokrotny",
+        "pytanie": "Bezpieczny sposób sprawdzenia działania zaworu przelewowego przeprowadza się:",
+        "opcje": {
+            "A": "z ładunkiem nominalnym na wysokości ok 1/3 wysokości podnoszenia",
+            "B": "z włączonym silnikiem bez ładunku",
+            "C": "wychylając i przytrzymując dźwignię mechanizmu aż do momentu uzyskania przez układ skrajnego położenia",
+            "D": "odpowiedz b i c jest prawidłowa"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 86,
+        "typ": "jednokrotny",
+        "pytanie": "Rozdzielacz hydrauliczny instalowany jest w układzie w celu:",
+        "opcje": {
+            "A": "dławienia ciśnienia w poszczególnych obwodach",
+            "B": "zabezpieczenia układ przed nadmiernym wzrostem ciśnienia",
+            "C": "kierowania przepływem oleju hydraulicznego do poszczególnych obwodów",
+            "D": "wszystkie odpowiedzi są nieprawidłowe"
+        },
+        "poprawna": "C"
+    },
+    {
+        "id": 87,
+        "typ": "jednokrotny",
+        "pytanie": "Elementem wykonawczym w układzie hydraulicznym wózka jezdniowego podnośnikowego jest:",
+        "opcje": {
+            "A": "siłownik mechanizmu podnoszenia",
+            "B": "silnik hydrauliczny",
+            "C": "siłownik mechanizmu przechyłu",
+            "D": "wszystkie odpowiedzi są poprawne"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 88,
+        "typ": "jednokrotny",
+        "pytanie": "Elementem chroniącym układ hydrauliczny przed nadmiernym wzrostem ciśnienia jest:",
+        "opcje": {
+            "A": "zamek hydrauliczny",
+            "B": "zawór dławiący",
+            "C": "rozdzielacz hydrauliczny",
+            "D": "zawór bezpieczeństwa"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 89,
+        "typ": "jednokrotny",
+        "pytanie": "Zawór zwrotno-dławiący montowany w układzie podnoszenia wózka jezdniowego podnośnikowego ma na celu:",
+        "opcje": {
+            "A": "zmniejszenie ciśnienia oleju",
+            "B": "zabezpieczenie pompy hydraulicznej przed uszkodzeniem",
+            "C": "spowolnienie prędkości opuszczania podniesionego ładunku, podczas pęknięcia przewodu hydraulicznego",
+            "D": "zablokowanie opuszczania siłownika podczas pęknięcia przewodu hydraulicznego"
+        },
+        "poprawna": "C"
+    },
+    {
+        "id": 90,
+        "typ": "jednokrotny",
+        "pytanie": "Zawór bezpieczeństwa w układzie hydraulicznym wózka jezdniowego podnośnikowego:",
+        "opcje": {
+            "A": "utrzymuje nurnik siłownika podnoszenia w stałym położeniu",
+            "B": "jest elementem ograniczającym udźwig",
+            "C": "zabezpiecza pompę hydrauliczną przed uszkodzeniem",
+            "D": "ogranicza prędkość opuszczania podniesionego ładunku, w przypadku pęknięcia węża hydraulicznego"
+        },
+        "poprawna": "C"
+    },
+    {
+        "id": 91,
+        "typ": "jednokrotny",
+        "pytanie": "W przypadku wzrostu ciśnienia nadmiar oleju odprowadzany jest:",
+        "opcje": {
+            "A": "z powrotem do zbiornika oleju",
+            "B": "na zewnątrz wózka",
+            "C": "do innej sekcji rozdzielacza",
+            "D": "do siłownika"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 92,
+        "typ": "jednokrotny",
+        "pytanie": "Kryteria i warunki poprawnego wykonania prób układu hydraulicznego określa:",
+        "opcje": {
+            "A": "wytwórca urządzenia",
+            "B": "konserwator",
+            "C": "operator",
+            "D": "inspektor UDT"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 93,
+        "typ": "jednokrotny",
+        "pytanie": "Akumulatory w elektrycznym wózku podnośnikowym:",
+        "opcje": {
+            "A": "są źródłem zasilania układów",
+            "B": "zapewniają stateczność wózka",
+            "C": "decydują o prędkości ruchów roboczych",
+            "D": "odpowiedź a i b jest prawidłowa"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 94,
+        "typ": "jednokrotny",
+        "pytanie": "Parametry podane przez producenta na tabliczce znamionowej akumulatorów to:",
+        "opcje": {
+            "A": "napięcie znamionowe [V]",
+            "B": "pojemność [Ah]",
+            "C": "masa własna [kg]",
+            "D": "wszystkie odpowiedzi są poprawne"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 95,
+        "typ": "jednokrotny",
+        "pytanie": "Wyłącznik bezpieczeństwa STOP jest:",
+        "opcje": {
+            "A": "zabezpieczony przed przypadkowym zadziałaniem",
+            "B": "umieszczony blisko operatora",
+            "C": "koloru czerwonego",
+            "D": "odpowiedź b i c jest prawidłowa"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 96,
+        "typ": "jednokrotny",
+        "pytanie": "Wyłącznik bezpieczeństwa STOP:",
+        "opcje": {
+            "A": "wyłącza działanie mechanizmów jazdy",
+            "B": "wyłącza działanie mechanizmów podnoszenia",
+            "C": "uruchamia sygnalizację ostrzegawczą",
+            "D": "odpowiedź a i b jest prawidłowa"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 97,
+        "typ": "jednokrotny",
+        "pytanie": "Jakiego rodzaju ogumienie stosowane jest w wózkach jezdniowych podnośnikowych:",
+        "opcje": {
+            "A": "pełne",
+            "B": "superelastyczne",
+            "C": "pneumatyczne",
+            "D": "wszystkie odpowiedzi są prawidłowe"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 98,
+        "typ": "jednokrotny",
+        "pytanie": "Kto decyduje o rodzaju i wielkość opon zastosowanych w wózkach:",
+        "opcje": {
+            "A": "producent opon",
+            "B": "konserwator",
+            "C": "producent wózka",
+            "D": "inspektor UDT"
+        },
+        "poprawna": "C"
+    },
+    {
+        "id": 99,
+        "typ": "jednokrotny",
+        "pytanie": "Graniczne zużycie opon superelastycznych (w przypadku braku innych wytycznych) to:",
+        "opcje": {
+            "A": "minimalna wartość bieżnika 1,6 mm",
+            "B": "zmniejszenie grubości opony o 25% lub do wskaźnika wyznaczającego graniczne zużycie",
+            "C": "brak bieżnika",
+            "D": "minimalna wartość bieżnika 2 mm"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 100,
+        "typ": "jednokrotny",
+        "pytanie": "Jaki rodzaj zużycia wyklucza opony pełne z dalszej eksploatacji:",
+        "opcje": {
+            "A": "wszelkie przecięcia i rozwarstwienia gumy, uszkodzenia mechaniczne",
+            "B": "brak bieżnika",
+            "C": "zmniejszenie grubości opony poniżej wskaźnika wyznaczającego graniczne zużycie",
+            "D": "odpowiedź a i c jest prawidłowa"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 101,
+        "typ": "jednokrotny",
+        "pytanie": "Świecąca się kontrolka ciśnienia oleju może świadczyć o:",
+        "opcje": {
+            "A": "niskim poziomie oleju",
+            "B": "podwyższonej temperaturze silnika",
+            "C": "zbyt niskim ciśnieniu oleju",
+            "D": "odpowiedź a i c jest prawidłowa"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 106,
+        "typ": "jednokrotny",
+        "pytanie": "Wózki jezdniowe podnośnikowe czołowe z fotelem dla operatora muszą być wyposażone w:",
+        "opcje": {
+            "A": "hamulec zasadniczy",
+            "B": "hamulec postojowy",
+            "C": "mechanizm ryglujący koła jezdne",
+            "D": "odpowiedź a i b jest prawidłowa"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 107,
+        "typ": "jednokrotny",
+        "pytanie": "Hamowanie jazdy wózka prowadzonego może być realizowane przez:",
+        "opcje": {
+            "A": "pedał hamulca nożnego",
+            "B": "zwolnienie nacisku na dźwignię sterującą jazdę wózka",
+            "C": "wychylenie dyszla prowadzącego w skrajne górne i dolne położenie",
+            "D": "odpowiedź b i c jest prawidłowa"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 108,
+        "typ": "jednokrotny",
+        "pytanie": "W skład układu mechanizmu podnoszenia wchodzi:",
+        "opcje": {
+            "A": "siłowniki układu podnoszenia",
+            "B": "łańcuchy nośne",
+            "C": "karetka",
+            "D": "wszystkie odpowiedzi są prawidłowe"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 109,
+        "typ": "jednokrotny",
+        "pytanie": "Wózki jezdniowe podnośnikowe czołowe z fotelem dla operatora mogą być wyposażone w maszt typu:",
+        "opcje": {
+            "A": "duplex",
+            "B": "triplex",
+            "C": "maszt z wolnym skokiem",
+            "D": "wszystkie odpowiedzi są prawidłowe"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 110,
+        "typ": "jednokrotny",
+        "pytanie": "Jakie elementy bezpieczeństwa chronią operatora w przypadku utraty stateczności wózka podnośnikowego czołowego?",
+        "opcje": {
+            "A": "łącznik STOP",
+            "B": "kabina wózka, pas bezpieczeństwa",
+            "C": "podpory",
+            "D": "przeciwwaga"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 111,
+        "typ": "jednokrotny",
+        "pytanie": "Jakie elementy maja wpływ na stateczność wózka podnośnikowego czołowego?",
+        "opcje": {
+            "A": "kabina wózka, pas bezpieczeństwa",
+            "B": "łącznik STOP",
+            "C": "stan zużycia opon",
+            "D": "wszystkie odpowiedzi są prawidłowe"
+        },
+        "poprawna": "C"
+    },
+    {
+        "id": 112,
+        "typ": "jednokrotny",
+        "pytanie": "Do zasilania wózków podnośnikowych spalinowych stosowane są butle gazowe:",
+        "opcje": {
+            "A": "z kołnierzem",
+            "B": "koloru czerwonego",
+            "C": "wykorzystywane do zasilania kuchenek gazowych",
+            "D": "odpowiedź a i b jest prawidłowa"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 113,
+        "typ": "jednokrotny",
+        "pytanie": "W wózkach podnośnikowych, łańcuch mechanizmu podnoszenia, jest:",
+        "opcje": {
+            "A": "cięgnem nośnym",
+            "B": "cięgnem przeciwślizgowym",
+            "C": "cięgnem napędowym",
+            "D": "żadnym z powyższych"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 118,
+        "typ": "jednokrotny",
+        "pytanie": "Zapalona lub migająca lampka kontrolna:",
+        "opcje": {
+            "A": "oznacza przekroczenie okresu serwisowego lub awarię urządzenia",
+            "B": "oznacza konieczność regulacji naciągu cięgien nośnych",
+            "C": "powinna być zapalona podczas pracy silnika",
+            "D": "wszystkie odpowiedzi są nieprawidłowe"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 119,
+        "typ": "jednokrotny",
+        "pytanie": "Pracując wózkiem z osprzętem wymiennym operator powinien:",
+        "opcje": {
+            "A": "przestrzegać zapisów instrukcji eksploatacji wózka oraz instrukcji osprzętu wymiennego",
+            "B": "przestrzegać przepisów zakładowych",
+            "C": "stosować się do właściwego diagramu udźwigu",
+            "D": "wszystkie odpowiedzi są prawidłowe"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 120,
+        "typ": "jednokrotny",
+        "pytanie": "Osprzęt wymienny może być zainstalowany do wózka przez:",
+        "opcje": {
+            "A": "konserwatora wózków jezdniowych",
+            "B": "operatora wózków jezdniowych",
+            "C": "producenta osprzętu wymiennego",
+            "D": "wszystkie odpowiedzi są prawidłowe"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 121,
+        "typ": "jednokrotny",
+        "pytanie": "Jaki wpływ na udźwig wózka ma zamontowany dodatkowy osprzęt wymienny:",
+        "opcje": {
+            "A": "zwiększa udźwig wózka",
+            "B": "zmniejsza udźwig wózka",
+            "C": "nie ma wpływu",
+            "D": "wszystkie odpowiedzi są niepoprawne"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 122,
+        "typ": "jednokrotny",
+        "pytanie": "Po montażu osprzętu wymiennego przewidzianego przez wytwórcę wózka:",
+        "opcje": {
+            "A": "urządzenie należy zgłosić do badania w UDT",
+            "B": "urządzenie można eksploatować bez dodatkowych badań w UDT",
+            "C": "operator wykonuje próby z przeciążeniem",
+            "D": "operator dokonuje wpisu w dzienniku konserwacji"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 124,
+        "typ": "jednokrotny",
+        "pytanie": "Praca wózkiem z zamontowanymi przedłużkami do wideł jest dozwolona w przypadku gdy:",
+        "opcje": {
+            "A": "wytwórca nie zabronił takiej pracy",
+            "B": "urządzenie jest wyposażone w stosowny diagram udźwigu",
+            "C": "montaż przedłużek został wykonany zgodnie z zaleceniami wytwórcy",
+            "D": "wszystkie odpowiedzi są prawidłowe"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 125,
+        "typ": "jednokrotny",
+        "pytanie": "Zabezpieczenie elektryczne montowane na zakończeniu dyszla wózka jezdniowego prowadzonego to:",
+        "opcje": {
+            "A": "łącznik STOP",
+            "B": "łącznik brzuszny",
+            "C": "kontakt zluzowania łańcucha nośnego",
+            "D": "wszystkie odpowiedzi są prawidłowe"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 126,
+        "typ": "jednokrotny",
+        "pytanie": "Który z elementów wyposażenia zabezpiecza przed uruchomieniem urządzenia przez osoby niepowołane?",
+        "opcje": {
+            "A": "łącznik STOP",
+            "B": "stacyjka",
+            "C": "klawiatura kodów dostępu",
+            "D": "odpowiedź b i c jest prawidłowa"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 127,
+        "typ": "jednokrotny",
+        "pytanie": "Cecha 1500x500 znajdująca się na widle nośnej oznacza:",
+        "opcje": {
+            "A": "maksymalny udźwig jednej widły wynoszący 1,5 t w odległości 500 mm od czoła widły",
+            "B": "maksymalny udźwig pary wideł wynoszący 1,5 t w odległości 500 mm od czoła wideł",
+            "C": "wymiary zewnętrzne widły nośnej",
+            "D": "symbol kontroli jakości"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 128,
+        "typ": "jednokrotny",
+        "pytanie": "Maksymalny ładunek jaki można podnieść na parze wideł oznaczonych 2500x500 każda wynosi:",
+        "opcje": {
+            "A": "0,5 t",
+            "B": "2,5 t",
+            "C": "5,0 t",
+            "D": "12,0 t"
+        },
+        "poprawna": "C"
+    },
+    {
+        "id": 129,
+        "typ": "jednokrotny",
+        "pytanie": "Praca wózkiem jezdniowym podnośnikowym ze zbyt niskim poziomem oleju w układzie hydraulicznym może objawiać się:",
+        "opcje": {
+            "A": "\"skokowym\", przerywanym ruchem siłownika do góry",
+            "B": "brakiem realizacji wykonania zadanych ruchów mechanizmu podnoszenia",
+            "C": "głośną pracą pompy hydraulicznej",
+            "D": "wszystkie odpowiedzi są prawidłowe"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 130,
+        "typ": "jednokrotny",
+        "pytanie": "\"Skokowy\" ruch mechanizmu podnoszenia do góry może być spowodowany:",
+        "opcje": {
+            "A": "zbyt niskim poziomem oleju w układzie hydraulicznym",
+            "B": "nadmierną korozja łańcucha układu podnoszenia",
+            "C": "uszkodzoną rolka prowadzącą masztu",
+            "D": "uszkodzonym przewodem hydraulicznym zasilającym siłownik podnoszenia"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 131,
+        "typ": "jednokrotny",
+        "pytanie": "Nieszczelność w układzie hydraulicznym wózka jezdniowego podnośnikowego może się objawiać:",
+        "opcje": {
+            "A": "wyciekiem zewnętrznym",
+            "B": "niekontrolowanym opadaniem ładunku",
+            "C": "\"skokowym\", przerywanym ruchem siłownika do góry",
+            "D": "odpowiedz a i b jest prawidłowa"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 132,
+        "typ": "jednokrotny",
+        "pytanie": "Gęstość oleju hydraulicznego w temperaturze ujemnej:",
+        "opcje": {
+            "A": "maleje",
+            "B": "wzrasta",
+            "C": "temperatura nie ma wpływu na gęstość oleju",
+            "D": "pozostaje bez zmian"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 133,
+        "typ": "jednokrotny",
+        "pytanie": "Stan poziomu oleju w układzie hydraulicznym operator sprawdza:",
+        "opcje": {
+            "A": "zawsze przed rozpoczęciem i po zakończeniu pracy",
+            "B": "zawsze 1 raz w miesiącu",
+            "C": "zgodnie z zaleceniami zawartymi w instrukcji eksploatacji",
+            "D": "zgodnie z zaleceniami zawartymi w protokole z badań okresowych"
+        },
+        "poprawna": "C"
+    },
+    {
+        "id": 134,
+        "typ": "jednokrotny",
+        "pytanie": "O ile wytwórca nie określi inaczej, maksymalne odchylenie od pionowego położenia masztu obciążonego ciężarem nominalnym, spowodowane wewnętrznym przeciekiem w układzie wychyłu nie powinno przekroczyć:",
+        "opcje": {
+            "A": "5% w czasie 10 min",
+            "B": "5° w czasie 10 min",
+            "C": "10° w czasie 10 min",
+            "D": "brak ustalonych wytycznych"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 135,
+        "typ": "jednokrotny",
+        "pytanie": "O ile wytwórca nie określi inaczej, składowa opadania mechanizmu podnoszenia wózka o udźwigu do 10 t obciążonego ciężarem nominalnym nie powinna przekroczyć:",
+        "opcje": {
+            "A": "100 mm w ciągu pierwszych 10 min",
+            "B": "50% długości siłownika w ciągu pierwszych 10 min",
+            "C": "200 mm w ciągu pierwszych 10 min",
+            "D": "wszystkie odpowiedzi są niepoprawne"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 136,
+        "typ": "jednokrotny",
+        "pytanie": "O ile wytwórca nie określi inaczej, składowa opadania mechanizmu podnoszenia wózka o udźwigu powyżej 10 t obciążonego ciężarem nominalnym nie powinna przekroczyć:",
+        "opcje": {
+            "A": "100 mm w ciągu pierwszych 10 min",
+            "B": "50% długości siłownika w ciągu pierwszych 10 min",
+            "C": "200 mm w ciągu pierwszych 10 min",
+            "D": "wszystkie odpowiedzi są niepoprawne"
+        },
+        "poprawna": "C"
+    },
+    {
+        "id": 137,
+        "typ": "jednokrotny",
+        "pytanie": "Optymalne obciążenie potrzebne do przeprowadzenia próby szczelności wewnętrznej układu hydraulicznego wynosi:",
+        "opcje": {
+            "A": "50% obciążenia nominalnego",
+            "B": "100% obciążenia nominalnego",
+            "C": "110% obciążenia nominalnego",
+            "D": "125% obciążenia nominalnego"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 138,
+        "typ": "jednokrotny",
+        "pytanie": "O ile wytyczne producenta nie stanowią inaczej, minimalna wysokość na jaką należy podnieść ładunek podczas próby szczelności wewnętrznej układu wychyłu masztu wynosi:",
+        "opcje": {
+            "A": "100 mm",
+            "B": "500 mm",
+            "C": "2500 mm",
+            "D": "próby nie wykonuje się"
+        },
+        "poprawna": "C"
+    },
+    {
+        "id": 139,
+        "typ": "jednokrotny",
+        "pytanie": "Sprawdzenie w bezpieczny sposób działania zaworu przelewowego należy wykonać:",
+        "opcje": {
+            "A": "z obciążeniem nominalnym",
+            "B": "z obciążeniem 50% nominalnego",
+            "C": "bez obciążenia",
+            "D": "z obciążeniem 125% nominalnego"
+        },
+        "poprawna": "C"
+    },
+    {
+        "id": 140,
+        "typ": "jednokrotny",
+        "pytanie": "Sprawdzenie układu hydraulicznego w wózkach podnośnikowych obejmuje:",
+        "opcje": {
+            "A": "próbę szczelności wewnętrznej",
+            "B": "próbę zaworu przelewowego",
+            "C": "ocenę szczelności zewnętrznej",
+            "D": "wszystkie odpowiedzi są poprawne"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 141,
+        "typ": "jednokrotny",
+        "pytanie": "Sprawdzenie poprawności działania dźwigni sterowniczych należy wykonać:",
+        "opcje": {
+            "A": "sprawdzając zgodność realizowanych ruchów z oznaczeniami",
+            "B": "bez obciążenia",
+            "C": "wychylając dźwignie sterownicze we wszystkie przewidziane przez wytwórcę kierunki",
+            "D": "wszystkie odpowiedzi są prawidłowe"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 142,
+        "typ": "jednokrotny",
+        "pytanie": "Zakres przeprowadzonych prób wózków jezdniowych podnośnikowych wyposażonych w hydrauliczny osprzęt dodatkowy obejmuje:",
+        "opcje": {
+            "A": "całe wyposażenia hydrauliczne wózka wraz z osprzętem dodatkowym",
+            "B": "osprzęt nie stanowi wyposażenia wózka i nie podlega kontroli przez operatora",
+            "C": "próby sprawdzające poprawność działania wykonuje tylko konserwator",
+            "D": "próbę z obciążeniem 125%"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 143,
+        "typ": "jednokrotny",
+        "pytanie": "Akumulatory kwasowe można ładować:",
+        "opcje": {
+            "A": "w każdym pomieszczeniu niezależnie od przeznaczenia",
+            "B": "tylko w pomieszczeniu klimatyzowanym",
+            "C": "w miejscu specjalnie do tego przeznaczonym",
+            "D": "wyłącznie w pomieszczeniach ogrzewanych"
+        },
+        "poprawna": "C"
+    },
+    {
+        "id": 144,
+        "typ": "jednokrotny",
+        "pytanie": "Pomieszczenie, w którym odbywa się ładowanie akumulatorów wózka:",
+        "opcje": {
+            "A": "nie musi posiadać wentylacji, ale musi być ogrzewane",
+            "B": "musi być ogrzewane i musi posiadać wentylację",
+            "C": "musi posiadać wentylację",
+            "D": "brak jednoznacznych wytycznych"
+        },
+        "poprawna": "C"
+    },
+    {
+        "id": 145,
+        "typ": "jednokrotny",
+        "pytanie": "Obowiązkiem operatora wózków jezdniowych podnośnikowych jest:",
+        "opcje": {
+            "A": "sprawdzenie stopnia naładowania akumulatora",
+            "B": "sprawdzenie poziomu elektrolitu",
+            "C": "sprawdzenie poprawności zamocowania akumulatora",
+            "D": "wszystkie odpowiedzi są prawidłowe"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 146,
+        "typ": "jednokrotny",
+        "pytanie": "Osoba dokonująca wymiany rozładowanych akumulatorów powinna:",
+        "opcje": {
+            "A": "posiadać uprawnienia elektryczne SEP",
+            "B": "przestrzegać wytycznych zawartych w instrukcji",
+            "C": "posiadać zaświadczenie kwalifikacyjne do konserwacji wózków",
+            "D": "posiadać zaświadczenie kwalifikacyjne do obsługi wózków"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 147,
+        "typ": "jednokrotny",
+        "pytanie": "Łącznik bezpieczeństwa \"STOP\" służy do:",
+        "opcje": {
+            "A": "awaryjnego zatrzymania pracy wózka",
+            "B": "normalnego zatrzymania pracy silnika",
+            "C": "zabezpiecza przed uruchomieniem wózka przez osoby nieuprawnione",
+            "D": "wszystkie odpowiedzi są niepoprawne"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 148,
+        "typ": "jednokrotny",
+        "pytanie": "W przypadku stwierdzenia sytuacji niebezpiecznej operator wózka ma obowiązek:",
+        "opcje": {
+            "A": "zatrzymać wózek",
+            "B": "przerwać pracę",
+            "C": "opuścić ładunek (pod warunkiem nie zwiększenia zagrożenia)",
+            "D": "wszystkie odpowiedzi są prawidłowe"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 149,
+        "typ": "jednokrotny",
+        "pytanie": "Sprawdzenie poprawności działania łącznika bezpieczeństwa STOP należy wykonać:",
+        "opcje": {
+            "A": "tylko podczas przeglądów konserwacyjnych",
+            "B": "tylko w ramach przeglądów specjalnych",
+            "C": "zawsze przed rozpoczęciem pracy",
+            "D": "nie ma konieczności sprawdzania poprawności działania"
+        },
+        "poprawna": "C"
+    },
+    {
+        "id": 150,
+        "typ": "jednokrotny",
+        "pytanie": "Graniczne wartości zużycia ogumienia zawiera:",
+        "opcje": {
+            "A": "deklaracja zgodności CE",
+            "B": "instrukcja eksploatacji wózka",
+            "C": "protokół z badań UDT",
+            "D": "dyrektywa maszynowa"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 151,
+        "typ": "jednokrotny",
+        "pytanie": "Ciśnienie w oponach powinno być dostosowane do:",
+        "opcje": {
+            "A": "zaleceń instrukcji eksploatacji wózka",
+            "B": "wyłącznie warunków panujących w miejscu eksploatacji",
+            "C": "preferencji operatora",
+            "D": "wymagań właściciela terenu"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 152,
+        "typ": "jednokrotny",
+        "pytanie": "Nierówne ciśnienie w oponach na jednej osi może spowodować:",
+        "opcje": {
+            "A": "poprawę właściwości jezdnych wózka",
+            "B": "zmniejszenie stateczności wózka podczas transportu ładunków",
+            "C": "nie ma żadnego wpływu na stateczność wózka",
+            "D": "wszystkie odpowiedzi są niepoprawne"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 153,
+        "typ": "jednokrotny",
+        "pytanie": "Wpływ na przyspieszone zużycie opon pneumatycznych ma:",
+        "opcje": {
+            "A": "gwałtowne hamowanie, najeżdżanie na przeszkody z dużą prędkością",
+            "B": "jazda ze zbyt niskim ciśnieniem",
+            "C": "manewrowanie wózkiem na małej przestrzeni",
+            "D": "wszystkie odpowiedzi są poprawne"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 154,
+        "typ": "jednokrotny",
+        "pytanie": "Nierównomierne zużycie opon pełnych znajdujących się na wspólnej osi:",
+        "opcje": {
+            "A": "poprawia właściwości jezdne wózka",
+            "B": "nie ma żadnego wpływu na bezpieczną eksploatację",
+            "C": "może spowodować utratę stateczności wózka",
+            "D": "wszystkie odpowiedzi są niepoprawne"
+        },
+        "poprawna": "C"
+    },
+    {
+        "id": 155,
+        "typ": "jednokrotny",
+        "pytanie": "Ocenę stanu technicznego ogumienia przeprowadza:",
+        "opcje": {
+            "A": "konserwator podczas przeglądów konserwacyjnych",
+            "B": "operator w ramach czynności przed rozpoczęciem pracy",
+            "C": "inspektor UDT w trakcie wykonywanych czynności",
+            "D": "wszystkie odpowiedzi są prawidłowe"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 156,
+        "typ": "jednokrotny",
+        "pytanie": "W przypadku stwierdzenia uszkodzeń mechanicznych ogumienia, mających wpływ na bezpieczną eksploatację, operator wózka:",
+        "opcje": {
+            "A": "powiadamia przełożonego o stwierdzonej niezgodności, ale nie przerywa pracy",
+            "B": "wstrzymuje pracę urządzenia i powiadamia przełożonego o stwierdzonej niezgodności",
+            "C": "kontynuuje pracę zmniejszając prędkość jazdy",
+            "D": "kontynuuje pracę zmniejszając prędkości poruszania się"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 157,
+        "typ": "jednokrotny",
+        "pytanie": "Operator po zauważeniu podczas jazdy palącej się lampki kontrolnej ciśnienia oleju silnika powinien:",
+        "opcje": {
+            "A": "zjechać w bezpieczne miejsce, opuścić ładunek, wyłączyć silnik",
+            "B": "może kontynuować jazdę jeśli stan oleju jest prawidłowy",
+            "C": "nie musi podejmować żadnych działań",
+            "D": "odpowiedź b i c jest prawidłowa"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 158,
+        "typ": "jednokrotny",
+        "pytanie": "Po zakończeniu pracy operator powinien:",
+        "opcje": {
+            "A": "upewnić się, że widły są opuszczone, wózek jest w miejscu stałego postoju i nie stwarza zagrożenia",
+            "B": "uruchomić hamulec postojowy",
+            "C": "wcisnąć łącznik STOP",
+            "D": "odpowiedź a i b jest prawidłowa"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 159,
+        "typ": "jednokrotny",
+        "pytanie": "Sprawne dźwignie sterujące:",
+        "opcje": {
+            "A": "po zwolnieniu nacisku powinny samoczynnie wracać do pozycji neutralnych",
+            "B": "mogą nie mieć oznaczeń gdy operator wie do czego służą",
+            "C": "powinny realizować kierunki ruchów zgodne z oznaczeniami",
+            "D": "odpowiedź a i c jest prawidłowa"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 160,
+        "typ": "jednokrotny",
+        "pytanie": "Opis próby sprawdzenia poprawności działania hamulca zasadniczego opisuje:",
+        "opcje": {
+            "A": "instrukcja obsługi wózka",
+            "B": "ustawa o dozorze technicznym",
+            "C": "dyrektywa maszynowa",
+            "D": "wewnętrzne przepisy zakładowe"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 161,
+        "typ": "jednokrotny",
+        "pytanie": "Informacje dotyczące sposobu sprawdzania poprawności działania hamulca pomocniczego są zawarte w:",
+        "opcje": {
+            "A": "rozporządzeniu w sprawie eksploatacji urządzeń transportu bliskiego",
+            "B": "instrukcji obsługi wózka",
+            "C": "ustawie o dozorze technicznym",
+            "D": "wytycznych inspektora BHP"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 162,
+        "typ": "jednokrotny",
+        "pytanie": "Podczas próby hamulca zasadniczego maszt powinien być w pozycji:",
+        "opcje": {
+            "A": "pozycja masztu nie ma znaczenia",
+            "B": "przechylony „na siebie\"",
+            "C": "przechylony „od siebie\"",
+            "D": "pionowej"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 163,
+        "typ": "jednokrotny",
+        "pytanie": "Próbę hamulca zasadniczego należy przeprowadzać:",
+        "opcje": {
+            "A": "z ładunkiem 110% udźwigu urządzenia",
+            "B": "z ładunkiem 125% udźwigu urządzenia",
+            "C": "bez ładunku",
+            "D": "bez ładunku a następnie z ładunkiem nominalnym"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 164,
+        "typ": "jednokrotny",
+        "pytanie": "Jeżeli w czasie próby hamulca pomocniczego operator uzna, że jego działanie jest nieprawidłowe, powinien:",
+        "opcje": {
+            "A": "wstrzymać eksploatację urządzenia",
+            "B": "poinformować przełożonego",
+            "C": "kontynuować pracę ze zmniejszoną prędkością jazdy",
+            "D": "odpowiedź a i b jest prawidłowa"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 165,
+        "typ": "jednokrotny",
+        "pytanie": "W przypadku stwierdzenia awarii układu hamulcowego, operator powinien:",
+        "opcje": {
+            "A": "w ramach posiadanych kompetencji wykonać naprawę hamulca",
+            "B": "wstrzymać eksploatację urządzenia",
+            "C": "poinformować Urząd Dozoru Technicznego",
+            "D": "kontynuować pracę z zachowaniem szczególnej ostrożności"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 166,
+        "typ": "jednokrotny",
+        "pytanie": "W przypadku stwierdzenia wycieku płynu hamulcowego, operator powinien:",
+        "opcje": {
+            "A": "uzupełnić płyn hamulcowy i kontynuować jazdę do zakończenia pracy",
+            "B": "wstrzymać eksploatację urządzenia i powiadomić przełożonego",
+            "C": "wstrzymać eksploatację urządzenia i powiadomić inspektora UDT",
+            "D": "odpowiedź b i c jest prawidłowa"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 167,
+        "typ": "jednokrotny",
+        "pytanie": "W przypadku stwierdzenia niewłaściwego działania hamulca pomocniczego, operator:",
+        "opcje": {
+            "A": "na wyraźne polecenie przełożonego dokonuje jego naprawy",
+            "B": "zgłasza awarię do UDT",
+            "C": "wstrzymuje eksploatację urządzenia i powiadamia przełożonego",
+            "D": "wszystkie odpowiedzi są poprawne"
+        },
+        "poprawna": "C"
+    },
+    {
+        "id": 168,
+        "typ": "jednokrotny",
+        "pytanie": "Hamulec zasadniczy należy sprawdzać jadąc wózkiem podnośnikowym i hamując:",
+        "opcje": {
+            "A": "do przodu",
+            "B": "do tyłu",
+            "C": "w obu kierunkach",
+            "D": "hamulec sprawdza tylko konserwator"
+        },
+        "poprawna": "C"
+    },
+    {
+        "id": 169,
+        "typ": "jednokrotny",
+        "pytanie": "Operator powinien przeprowadzić sprawdzenie hamulców:",
+        "opcje": {
+            "A": "zgodnie z terminami zawartymi w instrukcji konserwacji",
+            "B": "raz na miesiąc",
+            "C": "raz na tydzień",
+            "D": "zawsze przed rozpoczęciem pracy"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 170,
+        "typ": "jednokrotny",
+        "pytanie": "Schodząc z fotela operatora, obsługujący wózek powinien:",
+        "opcje": {
+            "A": "zawsze załączyć hamulec postojowy",
+            "B": "załączyć hamulec postojowy tylko w przypadku postoju wózka na wzniesieniu",
+            "C": "unieść widły na maksymalną wysokość",
+            "D": "przechylić maszt w pozycję \"na siebie\""
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 171,
+        "typ": "jednokrotny",
+        "pytanie": "Zakres czynności kontrolnych masztu wózka podnośnikowego obejmuje:",
+        "opcje": {
+            "A": "sprawdzenie czy nie wystąpiły pęknięcia",
+            "B": "sprawdzenie stanu rolek prowadzących",
+            "C": "sprawdzenie ogranicznika krańcowego położenia karetki",
+            "D": "wszystkie odpowiedzi są prawidłowe"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 172,
+        "typ": "jednokrotny",
+        "pytanie": "Podczas jazdy wózkiem podnośnikowym z ładunkiem na widłach należy:",
+        "opcje": {
+            "A": "manipulować pochyłem masztu w zależności od ukształtowania terenu",
+            "B": "poruszać się z masztem przechylonym „na siebie\"",
+            "C": "transportować ładunek w dowolny wybrany przez operatora sposób",
+            "D": "manipulować pochyłem masztu w zależności od prędkości poruszania się"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 173,
+        "typ": "jednokrotny",
+        "pytanie": "Ładunek należy transportować:",
+        "opcje": {
+            "A": "na wysokości powyżej linii wzroku operatora, jeżeli poprawia to widoczność",
+            "B": "na wysokości około 20-30 cm nad poziomem podłoża",
+            "C": "na dowolnej wysokości",
+            "D": "na wysokości ok 90 cm"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 174,
+        "typ": "jednokrotny",
+        "pytanie": "Podczas zjazdu z pochyłej rampy wózkiem czołowym podnośnikowym wraz z ładunkiem, operator:",
+        "opcje": {
+            "A": "porusza się przodem",
+            "B": "porusza się tyłem",
+            "C": "zachowuje szczególną ostrożność",
+            "D": "odpowiedź b i c jest prawidłowa"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 175,
+        "typ": "jednokrotny",
+        "pytanie": "Podczas wjazdu na pochyłą rampę wózkiem jezdniowym podnośnikowym z ładunkiem ograniczającym widoczność, operator:",
+        "opcje": {
+            "A": "korzysta z pomocy drugiej osoby",
+            "B": "porusza się przodem",
+            "C": "porusza się tyłem",
+            "D": "odpowiedź a i b jest prawidłowa"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 176,
+        "typ": "jednokrotny",
+        "pytanie": "Poruszanie się wózkiem w poprzek pochyłej rampy jest:",
+        "opcje": {
+            "A": "zabronione",
+            "B": "dozwolone",
+            "C": "dopuszczalne pod warunkiem zachowania szczególnej ostrożności",
+            "D": "dopuszczalne pod warunkiem obciążenia wózka ładunkiem uniesionym na minimalną wysokość"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 177,
+        "typ": "jednokrotny",
+        "pytanie": "Poruszając się wózkiem z ładunkiem ograniczającym widoczność operator powinien:",
+        "opcje": {
+            "A": "jechać tyłem",
+            "B": "jechać przodem, z pomocą osoby informującej o zagrożeniach",
+            "C": "poruszać się z bezpieczną prędkością",
+            "D": "wszystkie odpowiedzi są prawidłowe"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 178,
+        "typ": "jednokrotny",
+        "pytanie": "Podczas jazdy wózkiem jezdniowym podnośnikowym z ładunkiem należy:",
+        "opcje": {
+            "A": "unikać gwałtownych skrętów",
+            "B": "przewozić ładunek na wysokości transportowej",
+            "C": "dostosować prędkość jazdy do panujących warunków",
+            "D": "wszystkie odpowiedzi są prawidłowe"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 179,
+        "typ": "jednokrotny",
+        "pytanie": "Wylot zaworu butli gazowej powinien być skierowany:",
+        "opcje": {
+            "A": "w dół",
+            "B": "w górę",
+            "C": "poziomo",
+            "D": "pozycja nie ma znaczenia"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 180,
+        "typ": "jednokrotny",
+        "pytanie": "Szczelność instalacji gazowej sprawdza się przy pomocy:",
+        "opcje": {
+            "A": "detektora gazu",
+            "B": "specjalnego środka",
+            "C": "wody mydlanej",
+            "D": "wszystkie odpowiedzi są prawidłowe"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 181,
+        "typ": "jednokrotny",
+        "pytanie": "Eksploatacja wózka jezdniowego w temperaturze poniżej -10°C:",
+        "opcje": {
+            "A": "jest dozwolona pod warunkiem wyposażenia wózka w ogrzewanie kabiny operatora",
+            "B": "jest dozwolona jeśli instrukcja eksploatacji na to zezwala",
+            "C": "jest zabroniona z uwagi na możliwości utraty przyczepności",
+            "D": "jest zabroniona z uwagi na zmianę parametrów technicznych oleju hydraulicznego"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 182,
+        "typ": "jednokrotny",
+        "pytanie": "Eksploatacja wózka jezdniowego w temperaturze powyżej 30°C:",
+        "opcje": {
+            "A": "jest zabroniona z uwagi na pogorszenie warunków pracy operatora",
+            "B": "jest dozwolona pod warunkiem wyposażenia wózka w klimatyzowaną kabinę operatora",
+            "C": "jest zabroniona z uwagi na zmianę parametrów technicznych oleju hydraulicznego",
+            "D": "jest dozwolona jeśli instrukcja eksploatacji na to zezwala"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 185,
+        "typ": "jednokrotny",
+        "pytanie": "Odstawiając ładunek na regał magazynowy operator powinien znać:",
+        "opcje": {
+            "A": "masę towaru i obciążenie maksymalne gniazda regału",
+            "B": "masę towaru i obciążenie minimalne ramy regału",
+            "C": "wymiary zewnętrzne transportowanego ładunku",
+            "D": "odpowiedź a i c jest prawidłowa"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 186,
+        "typ": "jednokrotny",
+        "pytanie": "Podczas transportu ładunków wielkogabarytowych operator powinien:",
+        "opcje": {
+            "A": "jechać tyłem",
+            "B": "jechać przodem wychylając się poza obrys wózka",
+            "C": "jechać przodem korzystając z pomocy drugiej osoby",
+            "D": "odpowiedź a i c jest prawidłowa"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 187,
+        "typ": "jednokrotny",
+        "pytanie": "Na co powinien zwrócić uwagę operator podczas wymiany baterii trakcyjnych?",
+        "opcje": {
+            "A": "na masę i wymiary baterii",
+            "B": "na pojemność baterii",
+            "C": "na dane adresowe producenta baterii",
+            "D": "odpowiedzi a i b są prawidłowe"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 188,
+        "typ": "jednokrotny",
+        "pytanie": "Przyczyną utraty stateczności wózka może być:",
+        "opcje": {
+            "A": "zbyt niskie ciśnienie w oponach",
+            "B": "szybka jazda w zakrętach",
+            "C": "gwałtowne hamowanie przy jeździe z ładunkiem",
+            "D": "wszystkie odpowiedzi są prawidłowe"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 189,
+        "typ": "jednokrotny",
+        "pytanie": "Dopuszczalna prędkość jazdy wózka jest określona:",
+        "opcje": {
+            "A": "w ustawie o dozorze technicznym",
+            "B": "w protokole badania wystawym przez UDT",
+            "C": "w decyzji zezwalającej na eksploatację",
+            "D": "wszystkie odpowiedzi są niepoprawne"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 190,
+        "typ": "jednokrotny",
+        "pytanie": "Przed rozpoczęciem pracy wózkiem należy sprawdzić funkcjonowanie:",
+        "opcje": {
+            "A": "układu hydraulicznego",
+            "B": "układu hamulcowego",
+            "C": "układu kierowniczego",
+            "D": "wszystkie odpowiedzi są prawidłowe"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 191,
+        "typ": "jednokrotny",
+        "pytanie": "Po zamontowaniu dodatkowego osprzętu wymiennego należy:",
+        "opcje": {
+            "A": "zapoznać się z właściwym diagramem udźwigu",
+            "B": "zgłosić do UDT w celu wykonania badania technicznego",
+            "C": "sprawdzić, czy zakres posiadanych uprawnień do obsługi obejmuje zamontowany osprzęt",
+            "D": "wszystkie odpowiedzi są prawidłowe"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 192,
+        "typ": "jednokrotny",
+        "pytanie": "Przed wjazdem wózkiem na rampę załadowczą operator powinien sprawdzić:",
+        "opcje": {
+            "A": "kąt nachylenia rampy, oraz zdolność wózka do pokonywania wzniesień",
+            "B": "nośność rampy",
+            "C": "ciężar ładunku oraz masę własną wózka",
+            "D": "wszystkie odpowiedzi są prawidłowe"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 193,
+        "typ": "jednokrotny",
+        "pytanie": "Podczas jazdy wózkiem podnośnikowym należy:",
+        "opcje": {
+            "A": "przestrzegać przepisów BHP",
+            "B": "stosować się do znaków, oznaczeń i symboli umieszczonych w obszarze pracy wózka",
+            "C": "przestrzegać instrukcji obsługi wózka",
+            "D": "wszystkie odpowiedzi są prawidłowe"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 194,
+        "typ": "jednokrotny",
+        "pytanie": "Gdzie znajduje się informacja dotycząca udźwigu wózka:",
+        "opcje": {
+            "A": "w instrukcji eksploatacji wózka",
+            "B": "na tabliczce znamionowej wózka",
+            "C": "na diagramie udźwigu",
+            "D": "wszystkie odpowiedzi są prawidłowe"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 195,
+        "typ": "jednokrotny",
+        "pytanie": "Przed rozpoczęciem pracy wózkiem należy:",
+        "opcje": {
+            "A": "zapoznać się z zakresem pracy",
+            "B": "określić masę transportowanego ładunku",
+            "C": "sprawdzić, czy osprzęt wózka jest właściwie dobrany do ładunku",
+            "D": "wszystkie odpowiedzi są prawidłowe"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 196,
+        "typ": "jednokrotny",
+        "pytanie": "Praca wózka z koszem do podnoszenia osób zakładanym na widły:",
+        "opcje": {
+            "A": "jest dozwolona wyłącznie po uzgodnieniu szczegółowych warunków eksploatacji z UDT",
+            "B": "jest dozwolona bez dodatkowych wymagań",
+            "C": "jest zabroniona",
+            "D": "jest dozwolona za zgodą właściciela zakładu bez dodatkowych wymagań"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 197,
+        "typ": "jednokrotny",
+        "pytanie": "W przypadku kiedy wózek traci stateczność, operator:",
+        "opcje": {
+            "A": "stara się opuścić kabinę wózka (przed jego wywróceniem się)",
+            "B": "pozostaje w kabinie",
+            "C": "utrzymuje pozycję siedzącą trzymając się mocno kierownicy",
+            "D": "odpowiedź b i c jest prawidłowa"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 198,
+        "typ": "jednokrotny",
+        "pytanie": "W chwili wywracania się wózka należy:",
+        "opcje": {
+            "A": "niezwłocznie wyskoczyć z kabiny",
+            "B": "ostro zahamować",
+            "C": "skręcić gwałtownie koła w kierunku przechylenia, by spróbować zapobiec wywróceniu",
+            "D": "wszystkie odpowiedzi są niepoprawne"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 199,
+        "typ": "jednokrotny",
+        "pytanie": "Wózek może stracić stateczność na skutek:",
+        "opcje": {
+            "A": "podnoszenia ładunku o ciężarze większym niż udźwig wózka",
+            "B": "wykonywania gwałtownych skrętów kół podczas jazdy",
+            "C": "zawracania wózkiem na wzniesieniu",
+            "D": "wszystkie powyżej są prawidłowe"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 200,
+        "typ": "jednokrotny",
+        "pytanie": "Jeżeli instrukcja wózka nie stanowi inaczej, następujące w toku eksploatacji maksymalne wydłużenie łańcucha nośnego może wynosić:",
+        "opcje": {
+            "A": "3 cm",
+            "B": "3 mm",
+            "C": "3%",
+            "D": "10%"
+        },
+        "poprawna": "C"
+    },
+    {
+        "id": 201,
+        "typ": "jednokrotny",
+        "pytanie": "Jeżeli instrukcja wózka nie stanowi inaczej, dopuszczalna ilość pękniętych płytek łańcucha nośnego (konstrukcji Flyera) wynosi:",
+        "opcje": {
+            "A": "3% całkowitej ilości płytek",
+            "B": "6 sztuk na długości 30 ogniw",
+            "C": "1 sztuka na każdy metr łańcucha",
+            "D": "0"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 202,
+        "typ": "jednokrotny",
+        "pytanie": "Jeżeli instrukcja wózka nie stanowi inaczej, minimalna dopuszczalna grubość poziomej części wideł zmierzona w pobliżu ich naroża (pięty) wynosi:",
+        "opcje": {
+            "A": "25 mm przy grubości nominalnej 30 mm",
+            "B": "57 mm przy grubości nominalnej 60 mm",
+            "C": "36 mm przy grubości nominalnej 40 mm",
+            "D": "zawsze wynosi 50% grubości nominalnej wideł"
+        },
+        "poprawna": "C"
+    },
+    {
+        "id": 203,
+        "typ": "jednokrotny",
+        "pytanie": "Jeżeli instrukcja wózka nie stanowi inaczej, minimalna dopuszczalna grubość poziomej części wideł zmierzona w pobliżu ich naroża (pięty) wynosi:",
+        "opcje": {
+            "A": "27 mm przy grubości nominalnej 30 mm",
+            "B": "57 mm przy grubości nominalnej 60 mm",
+            "C": "25 mm przy grubości nominalnej 30 mm",
+            "D": "zawsze wynosi 50% grubości nominalnej wideł"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 204,
+        "typ": "jednokrotny",
+        "pytanie": "Jeżeli instrukcja wózka nie stanowi inaczej, minimalna dopuszczalna grubość poziomej części wideł zmierzona w pobliżu ich naroża (pięty) wynosi:",
+        "opcje": {
+            "A": "25 mm przy grubości nominalnej 30 mm",
+            "B": "55 mm przy grubości nominalnej 60 mm",
+            "C": "40 mm przy grubości nominalnej 60 mm",
+            "D": "zawsze wynosi 50% grubości nominalnej wideł"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 205,
+        "typ": "jednokrotny",
+        "pytanie": "Jeżeli instrukcja wózka nie stanowi inaczej, minimalna dopuszczalna grubość poziomej części wideł zmierzona w pobliżu ich naroża (pięty) wynosi:",
+        "opcje": {
+            "A": "25 mm przy grubości nominalnej 30 mm",
+            "B": "45 mm przy grubości nominalnej 50 mm",
+            "C": "50 mm przy grubości nominalnej 60 mm",
+            "D": "zawsze wynosi 50% grubości nominalnej wideł"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 206,
+        "typ": "jednokrotny",
+        "pytanie": "Jeżeli instrukcja wózka nie stanowi inaczej, maksymalne dopuszczalne rozgięcie widły względem wartości oryginalnej (zwykle 90 stopni), wynosi:",
+        "opcje": {
+            "A": "1 cm",
+            "B": "3%",
+            "C": "3 stopnie",
+            "D": "0 stopni"
+        },
+        "poprawna": "C"
+    },
+    {
+        "id": 207,
+        "typ": "jednokrotny",
+        "pytanie": "Sprawdzenie poprawności działania układu hydraulicznego w wózkach ze zmiennym wysięgiem obejmuje min.:",
+        "opcje": {
+            "A": "próbę szczelności wewnętrznej",
+            "B": "próbę zaworu przelewowego",
+            "C": "próbę zamka hydraulicznego",
+            "D": "wszystkie odpowiedzi są poprawne"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 208,
+        "typ": "jednokrotny",
+        "pytanie": "Minimalna bezpieczna odległość pracy wózka przy wykopie uzależniona jest od:",
+        "opcje": {
+            "A": "kategorii gruntu",
+            "B": "brak jednoznacznych wartości",
+            "C": "głębokości wykopu",
+            "D": "odpowiedź a i c jest prawidłowa"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 210,
+        "typ": "jednokrotny",
+        "pytanie": "Urządzeniem zabezpieczającym wózek ze zmiennym wysięgiem przed wywróceniem jest:",
+        "opcje": {
+            "A": "ogranicznik obciążenia",
+            "B": "kabina operatora",
+            "C": "pasy opasające operatora",
+            "D": "wszystkie odpowiedzi są poprawne"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 211,
+        "typ": "jednokrotny",
+        "pytanie": "Poprawnie działający ogranicznik obciążenia w wózkach ze zmiennym wysięgiem powoduje:",
+        "opcje": {
+            "A": "załączenie sygnalizacji dźwiękowej",
+            "B": "w niektórych rozwiązaniach konstrukcyjnych wyłączenie mechanizmu teleskopowania w kierunku zwiększenia wysięgu",
+            "C": "w niektórych rozwiązaniach konstrukcyjnych wyłączenie mechanizmu podnoszenia w kierunku dół",
+            "D": "wszystkie odpowiedzi są poprawne"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 212,
+        "typ": "jednokrotny",
+        "pytanie": "W przypadku awarii układu hydraulicznego przy podniesionej kabinie i braku możliwości awaryjnego opuszczenia kabiny operator powinien:",
+        "opcje": {
+            "A": "opuścić kabinę schodząc po regale",
+            "B": "opuścić kabinę schodząc po konstrukcji wózka",
+            "C": "ewakuować się z kabiny wykorzystując zestaw ratowniczy dostępny w kabinie",
+            "D": "wezwać inspektora UDT"
+        },
+        "poprawna": "C"
+    },
+    {
+        "id": 213,
+        "typ": "jednokrotny",
+        "pytanie": "W przypadku awarii wózka, przy podniesionej kabinie operator powinien:",
+        "opcje": {
+            "A": "powiadomić UDT",
+            "B": "zejść po konstrukcji regałów magazynowych zachowując szczególną ostrożność",
+            "C": "opuścić kabinę przy pomocy systemu awaryjnego opuszczania",
+            "D": "wezwać straż pożarną"
+        },
+        "poprawna": "C"
+    },
+    {
+        "id": 214,
+        "typ": "jednokrotny",
+        "pytanie": "Urządzeniem zabezpieczającym operatora przed przygnieceniem lub wypadnięciem instalowanym w wózkach z operatorem podnoszonym wraz z ładunkiem może być:",
+        "opcje": {
+            "A": "czujnik fotela operatora",
+            "B": "czujnik zajętości obu rąk",
+            "C": "łącznik barier wejściowych",
+            "D": "wszystkie odpowiedzi są prawidłowe"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 215,
+        "typ": "jednokrotny",
+        "pytanie": "Elementem mającym na celu zapewnienie prawidłowej pozycji obsługującego wózek z operatorem podnoszonym wraz z ładunkiem, może być:",
+        "opcje": {
+            "A": "czujnik zajętości obu rąk",
+            "B": "czujnik zajętości fotela operatora",
+            "C": "szelki zabezpieczające operatora przed upadkiem z wysokości",
+            "D": "odpowiedzi a i b są prawidłowe"
+        },
+        "poprawna": "D"
+    },
+    {
+        "id": 216,
+        "typ": "jednokrotny",
+        "pytanie": "Zabezpieczenia elektryczne charakterystyczne dla wózka z operatorem podnoszonym wraz z ładunkiem to:",
+        "opcje": {
+            "A": "łącznik brzuszny, ogranicznik przeciążenia",
+            "B": "czujnik zajętości obu rąk, kontakt zluzowania łańcucha, kontakty barier kabiny",
+            "C": "łącznik STOP, kontakt rozłożenia podpór",
+            "D": "wszystkie odpowiedzi są prawidłowe"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 276,
+        "typ": "jednokrotny",
+        "pytanie": "Świecąca się kontrolka ciśnienia oleju może świadczyć o:",
+        "opcje": {
+            "A": "zbyt niskim poziomie płynu hamulcowego",
+            "B": "podwyższonej temperaturze silnika",
+            "C": "zbyt niskim ciśnieniu oleju",
+            "D": "wszystkie odpowiedzi są poprawne"
+        },
+        "poprawna": "C"
+    }
+]

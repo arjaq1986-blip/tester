@@ -1,0 +1,502 @@
+[
+    {
+        "id": 1,
+        "pytanie": "Zgodnie z ustawą o ustroju m.st. Warszawy, dzielnice m.st. Warszawy są:",
+        "opcje": {
+            "A": "jednostkami pomocniczymi m.st. Warszawy",
+            "B": "samodzielnymi gminami o statusie miejskim",
+            "C": "delegaturami urzędów wojewódzkich"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 2,
+        "pytanie": "Gdzie znajduje się sala widowiskowa Urzędu Dzielnicy Wilanów m.st. Warszawy?",
+        "opcje": {
+            "A": "W budynku „A” na parterze przy ul. F. Klimczaka 2",
+            "B": "W budynku „B” na pierwszym piętrze przy ul. F. Klimczaka 2",
+            "C": "W budynku głównym przy ul. Kolegiackiej 1"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 3,
+        "pytanie": "Kto wchodzi w skład Zarządu Dzielnicy m.st. Warszawy?",
+        "opcje": {
+            "A": "Burmistrz (jako przewodniczący), jego zastępca lub zastępcy oraz pozostali członkowie",
+            "B": "Wyłącznie Burmistrz i Przewodniczący Rady Dzielnicy",
+            "C": "Prezydent Miasta Stołecznego Warszawy i Burmistrz Dzielnicy"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 4,
+        "pytanie": "Przez kogo wybierany jest Zarząd Dzielnicy?",
+        "opcje": {
+            "A": "Przez Radę Dzielnicy w głosowaniu tajnym",
+            "B": "Bezpośrednio przez mieszkańców dzielnicy w wyborach samorządowych",
+            "C": "Przez Prezydenta m.st. Warszawy na wniosek Burmistrza"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 5,
+        "pytanie": "W jakim terminie od dnia ogłoszenia wyników wyborów Rada Dzielnicy powinna dokonać wyboru Zarządu Dzielnicy?",
+        "opcje": {
+            "A": "W ciągu 30 dni",
+            "B": "W ciągu 3 miesięcy",
+            "C": "W ciągu 14 dni"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 6,
+        "pytanie": "Kto zwołuje posiedzenia Zarządu Dzielnicy Wilanów?",
+        "opcje": {
+            "A": "Burmistrz Dzielnicy",
+            "B": "Przewodniczący Rady Dzielnicy",
+            "C": "Prezydent m.st. Warszawy"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 7,
+        "pytanie": "Do podstawowych obowiązków specjalisty ds. obsługi zarządu dzielnicy należy:",
+        "opcje": {
+            "A": "Merytoryczna i organizacyjno-techniczna obsługa posiedzeń zarządu oraz sporządzanie protokołów",
+            "B": "Reprezentowanie zarządu na zewnątrz i podpisywanie umów handlowych",
+            "C": "Kontrola finansowa wydziałów merytorycznych i rozliczanie budżetu"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 8,
+        "pytanie": "Co dzieje się z uchwałami podjętymi przez Zarząd Dzielnicy po ich podpisaniu?",
+        "opcje": {
+            "A": "Są natychmiast publikowane w Dzienniku Ustaw",
+            "B": "Są przekazywane do właściwych wydziałów Urzędu Dzielnicy w celu realizacji",
+            "C": "Są wysyłane do zatwierdzenia przez Wojewodę Mazowieckiego"
+        },
+        "poprawna": "B"
+    },
+    {
+        "id": 9,
+        "pytanie": "Zgodnie z ustawą o ustroju m.st. Warszawy, organem wykonawczym m.st. Warszawy jest:",
+        "opcje": {
+            "A": "Prezydent m.st. Warszawy",
+            "B": "Rada m.st. Warszawy",
+            "C": "Zarząd m.st. Warszawy"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 10,
+        "pytanie": "W przypadku gdy Rada Dzielnicy nie wybierze Zarządu Dzielnicy w ustawowym terminie, uprawnienie to przechodzi na:",
+        "opcje": {
+            "A": "Prezydenta m.st. Warszawy",
+            "B": "Wojewodę Mazowieckiego",
+            "C": "Sejmik Województwa Mazowieckiego"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 11,
+        "pytanie": "Z ilu członków składa się Zarząd Dzielnicy Wilanów, zgodnie ze statutem dzielnicy?",
+        "opcje": {
+            "A": "Od 3 do 5 członków",
+            "B": "Zawsze z 7 członków",
+            "C": "Z 2 członków (Burmistrza i Zastępcy)"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 12,
+        "pytanie": "Kto podpisuje protokół z posiedzenia Zarządu Dzielnicy?",
+        "opcje": {
+            "A": "Osoba przewodnicząca posiedzeniu oraz protokolant",
+            "B": "Wszyscy obecni na posiedzeniu mieszkańcy dzielnicy",
+            "C": "Wyłącznie najstarszy stażem członek zarządu"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 13,
+        "pytanie": "Który dokument określa zasady i tryb funkcjonowania oraz kompetencje Rady i Zarządu Dzielnicy m.st. Warszawy?",
+        "opcje": {
+            "A": "Statut Dzielnicy nadany uchwałą Rady m.st. Warszawy",
+            "B": "Kodeks Cywilny",
+            "C": "Regulamin Pracy Urzędu Wojewódzkiego"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 14,
+        "pytanie": "Który z poniższych składników płacowych przysługuje pracownikowi samorządowemu na mocy ustawy o pracownikach samorządowych?",
+        "opcje": {
+            "A": "Dodatek stażowy oraz dodatkowe wynagrodzenie roczne (tzw. trzynastka)",
+            "B": "Ryczałt za korzystanie z prywatnego telefonu bez limitu kwotowego",
+            "C": "Premia uznaniowa wypłacana w formie gotówkowej co tydzień"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 15,
+        "pytanie": "Co oznacza skrót KPA w kontekście procedur administracyjnych realizowanych w urzędzie?",
+        "opcje": {
+            "A": "Kodeks postępowania administracyjnego",
+            "B": "Krajowy Program Archiwalny",
+            "C": "Kodeks postępowań apolitycznych"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 16,
+        "pytanie": "Głównym zadaniem przygotowania porządku obrad posiedzenia Zarządu Dzielnicy jest:",
+        "opcje": {
+            "A": "Ustalenie harmonogramu tematów i projektów uchwał, które będą rozpatrywane na posiedzeniu",
+            "B": "Ewidencjonowanie obecności pracowników fizycznych urzędu",
+            "C": "Wycena kosztów cateringu na czas trwania obrad"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 17,
+        "pytanie": "Czy Zarząd Dzielnicy może wydawać decyzje administracyjne?",
+        "opcje": {
+            "A": "Tak, w sprawach indywidualnych z zakresu administracji publicznej, na podstawie upoważnienia udzielonego przez Prezydenta m.st. Warszawy",
+            "B": "Nie, wyłącznie Rada m.st. Warszawy może wydawać takie decyzje",
+            "C": "Tak, ale tylko w sprawach dotyczących wywozu odpadów komunalnych"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 18,
+        "pytanie": "Zgodnie z zasadami biurowości, protokół z posiedzenia Zarządu Dzielnicy powinien być sporządzony:",
+        "opcje": {
+            "A": "Z każdego posiedzenia, odzwierciedlając jego rzeczywisty przebieg, podjęte ustalenia i wyniki głosowań",
+            "B": "Tylko wtedy, gdy na posiedzeniu podjęto co najmniej 10 uchwał",
+            "C": "Raz na kwartał jako podsumowanie wszystkich spotkań"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 19,
+        "pytanie": "W jaki sposób udostępnia się informacje o terminie i porządku obrad posiedzenia zarządu, które mają charakter jawny?",
+        "opcje": {
+            "A": "Poprzez publikację w Biuletynie Informacji Publicznej (BIP) oraz na tablicy ogłoszeń urzędu",
+            "B": "Wysyłając listy polecone do wszystkich mieszkańców dzielnicy",
+            "C": "Ogłaszając to w lokalnej telewizji komercyjnej"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 20,
+        "pytanie": "Co stanowi kworum niezbędne do podejmowania ważnych uchwał przez Zarząd Dzielnicy?",
+        "opcje": {
+            "A": "Obecność co najmniej połowy składu Zarządu Dzielnicy, o ile statut nie stanowi inaczej",
+            "B": "Obecność wyłącznie Burmistrza Dzielnicy",
+            "C": "Obecność wszystkich powołanych członków zarządu bez wyjątku"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 21,
+        "pytanie": "Kto sprawuje nadzór nad działalnością dzielnic m.st. Warszawy?",
+        "opcje": {
+            "A": "Prezydent m.st. Warszawy oraz Rada m.st. Warszawy w zakresie swoich kompetencji",
+            "B": "Minister Spraw Wewnętrznych i Administracji bezpośrednio",
+            "C": "Marszałek Województwa Mazowieckiego"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 22,
+        "pytanie": "Jakie dane osobowe członków zarządu i zaproszonych gości powinny znaleźć się w protokole z posiedzenia zarządu?",
+        "opcje": {
+            "A": "Imię, nazwisko oraz pełniona funkcja / rola w posiedzeniu",
+            "B": "Adres zameldowania, numer PESEL i stan cywilny",
+            "C": "Wykształcenie, numer telefonu prywatnego i numer konta bankowego"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 23,
+        "pytanie": "Która z poniższych spraw NIE leży w kompetencjach Zarządu Dzielnicy m.st. Warszawy?",
+        "opcje": {
+            "A": "Uchwalanie budżetu m.st. Warszawy i stawek podatków lokalnych",
+            "B": "Gospodarowanie mieniem komunalnym przekazanym dzielnicy do korzystania",
+            "C": "Kierowanie bieżącymi sprawami dzielnicy"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 24,
+        "pytanie": "Przygotowując salę widowiskową w budynku „A” na parterze na posiedzenie zarządu, specjalista ds. obsługi odpowiada za:",
+        "opcje": {
+            "A": "Aspekty organizacyjno-techniczne, w tym przygotowanie materiałów, nagłośnienia oraz miejsc dla uczestników",
+            "B": "Osobiste przygotowanie cateringu i posiłków gorących dla radnych",
+            "C": "Prowadzenie ochrony fizycznej obiektu i legitymowanie wchodzących osób"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 25,
+        "pytanie": "Zgodnie z instrukcją kancelaryjną, jak klasyfikuje się i przechowuje uchwały Zarządu Dzielnicy?",
+        "opcje": {
+            "A": "W oryginalnych zbiorach akt według jednolitego rzeczowego wykazu akt, jako dokumentację o znaczeniu historycznym (kat. A)",
+            "B": "Są niszczone bezpośrednio po zakończeniu roku budżetowego",
+            "C": "Przechowuje się je wyłącznie w formie nieoficjalnych notatek na komputerze burmistrza"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 26,
+        "pytanie": "Do jakiego organu przekazuje się uchwały Zarządu Dzielnicy w celu zbadania ich zgodności z prawem (nadzór)?",
+        "opcje": {
+            "A": "Do Prezydenta m.st. Warszawy",
+            "B": "Do Sądu Rejonowego dla Warszawy-Mokotowa",
+            "C": "Do Trybunału Konstytucyjnego"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 27,
+        "pytanie": "Ustawa o pracownikach samorządowych dzieli stanowiska w urzędach na:",
+        "opcje": {
+            "A": "Urzędnicze (w tym kierownicze urzędnicze), doradców i asystentów oraz pomocnicze i obsługi",
+            "B": "Polityczne, społeczne oraz techniczne",
+            "C": "Państwowe, samorządowe i prywatne"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 28,
+        "pytanie": "W jakim terminie pracownik samorządowy ma prawo złożyć odwołanie od oceny okresowej, jeśli się z nią nie zgadza?",
+        "opcje": {
+            "A": "W terminie 7 dni od dnia doręczenia oceny",
+            "B": "W terminie 14 dni od dnia doręczenia oceny",
+            "C": "W terminie 30 dni od dnia doręczenia oceny"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 29,
+        "pytanie": "Zgodnie z ustawą o dodatkowym wynagrodzeniu rocznym, tzw. 'trzynastka' przysługuje w pełnej wysokości pracownikowi, który przepracował u danego pracodawcy:",
+        "opcje": {
+            "A": "Cały rok kalendarzowy",
+            "B": "Co najmniej 3 miesiące w roku kalendarzowym",
+            "C": "Dokładnie 5 lat bez przerw"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 30,
+        "pytanie": "Kto dokonuje podziału zadań i kompetencji pomiędzy członków Zarządu Dzielnicy?",
+        "opcje": {
+            "A": "Burmistrz Dzielnicy w drodze zarządzenia",
+            "B": "Rada Dzielnicy w drodze uchwały",
+            "C": "Wojewoda Mazowiecki"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 31,
+        "pytanie": "Czym jest uchwała w systemie pracy Zarządu Dzielnicy?",
+        "opcje": {
+            "A": "Formą rozstrzygnięcia o charakterze kolegialnym, podejmowaną w sprawach należących do właściwości zarządu",
+            "B": "Ustnym zaleceniem burmistrza dla podległych pracowników",
+            "C": "Prośbą skierowaną przez mieszkańców do Rady m.st. Warszawy"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 32,
+        "pytanie": "Gdzie w strukturze Urzędu m.st. Warszawy usytuowany jest Urząd Dzielnicy Wilanów?",
+        "opcje": {
+            "A": "Jako część jednej, jednolitej struktury Urzędu m.st. Warszawy",
+            "B": "Jako całkowicie odrębna jednostka budżetowa, niezależna prawnie od m.st. Warszawy",
+            "C": "Jako filia Urzędu Wojewódzkiego ds. rekreacji"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 33,
+        "pytanie": "Podstawowym aktem prawnym regulującym ustrój samorządu gminnego w Polsce jest:",
+        "opcje": {
+            "A": "Ustawa o samorządzie gminnym",
+            "B": "Ustawa o samorządzie powiatowym",
+            "C": "Konstytucja RP jako jedyny obowiązujący akt"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 34,
+        "pytanie": "Co należy zrobić w przypadku, gdy projekt uchwały skierowany na posiedzenie zarządu nie spełnia wymogów formalno-prawnych?",
+        "opcje": {
+            "A": "Zwrócić projekt do właściwego wydziału merytorycznego w celu uzupełnienia braków formalnych",
+            "B": "Zignorować braki i poddać projekt pod głosowanie zarządu",
+            "C": "Samodzielnie przepisać projekt uchwały bez konsultacji z radcą prawnym"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 35,
+        "pytanie": "Nagrody jubileuszowe dla pracowników samorządowych są wypłacane:",
+        "opcje": {
+            "A": "Po osiągnięciu określonego wieloletniego stażu pracy (począwszy od 20 lat pracy)",
+            "B": "Co roku każdemu pracownikowi przed świętami Bożego Narodzenia",
+            "C": "Wyłącznie po przejściu pracownika na emeryturę"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 36,
+        "pytanie": "W jakim celu sporządza się wyciąg z protokołu posiedzenia Zarządu Dzielnicy?",
+        "opcje": {
+            "A": "Aby przekazać zainteresowanemu wydziałowi wyłącznie tę część ustaleń, która bezpośrednio dotyczy jego zadań",
+            "B": "W celu ukrycia pełnej treści protokołu przed organami nadzorczymi",
+            "C": "Do celów prywatnych członków zarządu"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 37,
+        "pytanie": "Kto ma prawo brać udział w posiedzeniach Zarządu Dzielnicy?",
+        "opcje": {
+            "A": "Członkowie zarządu oraz osoby zaproszone przez Burmistrza (np. naczelnicy wydziałów, eksperci)",
+            "B": "Dowolna osoba bez wcześniejszego zgłoszenia i zgody burmistrza",
+            "C": "Wyłącznie posłowie na Sejm RP"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 38,
+        "pytanie": "Dodatek stażowy (za wieloletnią pracę) przysługuje pracownikowi samorządowemu po roku pracy w wysokości 5% miesięcznego wynagrodzenia zasadniczego i wzrasta o 1% za każdy rok do osiągnięcia:",
+        "opcje": {
+            "A": "20% wynagrodzenia zasadniczego",
+            "B": "50% wynagrodzenia zasadniczego",
+            "C": "30% wynagrodzenia zasadniczego"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 39,
+        "pytanie": "Jak określa się system archiwizowania dokumentów, w którym każdemu pismu wpływającemu nadaje się unikalny numer w roku kalendarzowym?",
+        "opcje": {
+            "A": "Systemem dziennikowym",
+            "B": "Systemem kancelaryjnym bezdziennikowym",
+            "C": "Systemem wolnego przepływu dokumentów"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 40,
+        "pytanie": "Jeżeli członek zarządu zgłasza zdanie odrębne (votum separatum) do podjętej uchwały, to:",
+        "opcje": {
+            "A": "Fakt ten wraz z uzasadnieniem odnotowuje się w protokole z posiedzenia",
+            "B": "Uchwała staje się automatycznie nieważna",
+            "C": "Posiedzenie musi zostać przerwane i powtórzone w innym terminie"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 41,
+        "pytanie": "Który wydział urzędu odpowiada bezpośrednio za obsługę finansowo-budżetową Dzielnicy Wilanów?",
+        "opcje": {
+            "A": "Wydział Budżetowo-Księgowy dla Dzielnicy Wilanów",
+            "B": "Wydział Obsługi Zarządu Dzielnicy",
+            "C": "Wydział Spraw Społecznych i Zdrowia"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 42,
+        "pytanie": "Jaki jest podstawowy cel merytorycznej obsługi Zarządu Dzielnicy przez dedykowanego specjalistę?",
+        "opcje": {
+            "A": "Zapewnienie sprawności proceduralnej, zgodności z prawem obrotu dokumentów oraz kompletności akt",
+            "B": "Samodzielne podejmowanie decyzji o charakterze polityczno-gospodarczym",
+            "C": "Zastępowanie burmistrza podczas oficjalnych wystąpień i konferencji prasowych"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 43,
+        "pytanie": "Zgodnie z Kodeksem postępowania administracyjnego, pismo doręcza się stronie za pokwitowaniem przez:",
+        "opcje": {
+            "A": "Operatora pocztowego, pracowników organu administracji lub inne uprawnione osoby/systemy (np. ePUAP)",
+            "B": "Wyłącznie kuriera prywatnego wybranego przez stronę",
+            "C": "Pozostawienie go na progu mieszkania bez wymogu podpisu"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 44,
+        "pytanie": "W urzędach administracji publicznej dokumentacja spraw zakończonych jest ostatecznie przekazywana do:",
+        "opcje": {
+            "A": "Archiwum zakładowego",
+            "B": "Sądu Okręgowego",
+            "C": "Zewnętrznej firmy utylizacyjnej bezpośrednio po zakończeniu roku"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 45,
+        "pytanie": "Jaki organ m.st. Warszawy uchwala budżet miasta, w tym załączniki dzielnicowe (plany finansowe dzielnic)?",
+        "opcje": {
+            "A": "Rada m.st. Warszawy",
+            "B": "Rada Dzielnicy Wilanów",
+            "C": "Zarząd Dzielnicy Wilanów"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 46,
+        "pytanie": "Jakie znaczenie ma podpisanie listy obecności na posiedzeniu Zarządu Dzielnicy?",
+        "opcje": {
+            "A": "Potwierdza obecność członków zarządu i zaproszonych gości, co służy m.in. weryfikacji kworum",
+            "B": "Jest podstawą do wypłaty dodatkowej premii godzinowej dla uczestników",
+            "C": "Nie ma żadnego znaczenia formalnego i jest całkowicie dobrowolne"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 47,
+        "pytanie": "Zgodnie z ustawą o ustroju m.st. Warszawy, dzielnica m.st. Warszawy realizuje zadania na podstawie:",
+        "opcje": {
+            "A": "Uchwał Rady m.st. Warszawy oraz pełnomocnictw i upoważnień udzielonych przez Prezydenta m.st. Warszawy",
+            "B": "Własnej, niezależnej od miasta Wilanowskiej Konstytucji Samorządowej",
+            "C": "Wytycznych Sejmiku Województwa Mazowieckiego"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 48,
+        "pytanie": "W jaki sposób najczęściej oznacza się uchwały Zarządu Dzielnicy Wilanów?",
+        "opcje": {
+            "A": "Kolejnym numerem uchwały, rokiem podjęcia oraz skrótem nazwy organu (np. Nr XXX/YYYY/ZDWilanów)",
+            "B": "Losowym ciągiem znaków alfanumerycznych",
+            "C": "Imieniem i nazwiskiem urzędującego Burmistrza Dzielnicy"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 49,
+        "pytanie": "Kto sprawuje bezpośredni nadzór nad pracą specjalisty ds. obsługi zarządu dzielnicy?",
+        "opcje": {
+            "A": "Kierownik właściwego referatu / Naczelnik Wydziału Obsługi Rady i Zarządu Dzielnicy",
+            "B": "Przewodniczący Rady m.st. Warszawy",
+            "C": "Wszyscy mieszkańcy dzielnicy Wilanów w ramach demokracji bezpośredniej"
+        },
+        "poprawna": "A"
+    },
+    {
+        "id": 50,
+        "pytanie": "Która z wymienionych korzyści pozapłacowych oferowanych przez pracodawcę bezpośrednio wspiera podnoszenie kwalifikacji pracownika?",
+        "opcje": {
+            "A": "Możliwość rozwoju zawodowego i udziału w szkoleniach merytorycznych",
+            "B": "Służbowy samochód do celów wyłącznie prywatnych",
+            "C": "Dodatkowy urlop bezpłatny trwający 6 miesięcy każdego roku"
+        },
+        "poprawna": "A"
+    }
+]
